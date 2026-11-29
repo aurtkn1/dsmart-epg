@@ -397,6 +397,46 @@
     <title lang="tr">Ağrı&apos;ya Dönüş</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
+  <programme start="20261204070000 +0300" stop="20261204083000 +0300" channel="MSCL">
+    <title lang="tr">Yalancı</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261204083000 +0300" stop="20261204104000 +0300" channel="MSCL">
+    <title lang="tr">Yuvasız Kuşlar</title>
+    <desc lang="tr">Ferdi, babası hastalanınca ailesine bakmak zorunda kalır. Üstelik babasının, patronu Hilmi&apos;ye yüklü miktarda borcu vardır. Borcunu ödemek için Hilmi&apos;nin giyim mağazasında çalışan Ferdi bir yandan da küçük mekânlarda canlı müzik icra etmektedir. O sırada tatil yapmak üzere şehre gelen Tuğba adında bir turist rastlantı sonucu Ferdi ile tanışır.</desc>
+  </programme>
+  <programme start="20261204104000 +0300" stop="20261204115000 +0300" channel="MSCL">
+    <title lang="tr">Fatma Bacı</title>
+    <desc lang="tr">Hayatın zorluklarına direnen güçlü bir kadının mücadelesini ve aile bağlarının önemini konu alan etkileyici bir dram.</desc>
+  </programme>
+  <programme start="20261204115000 +0300" stop="20261204133000 +0300" channel="MSCL">
+    <title lang="tr">Kaderimin Oyunu</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261204133000 +0300" stop="20261204145000 +0300" channel="MSCL">
+    <title lang="tr">Hayatımın Erkeği</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261204145000 +0300" stop="20261204161000 +0300" channel="MSCL">
+    <title lang="tr">Kılıç Bey</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261204161000 +0300" stop="20261204175000 +0300" channel="MSCL">
+    <title lang="tr">Gelin Oy</title>
+    <desc lang="tr">İki aile arasında yıllarca süren bir mülk kavgasının yol açtığı dram. Babası öldükten sonra bir başına kalan Hatice&apos;nin, babasının mallarına çökmeye çalışan ağa ve köylüllere karşı verdiği amansız mücadele.</desc>
+  </programme>
+  <programme start="20261204175000 +0300" stop="20261204195000 +0300" channel="MSCL">
+    <title lang="tr">Gurbetçi Şaban</title>
+    <desc lang="tr">Almanya&apos;ya çalışmaya giden saf köylü Şaban&apos;ın zorluklar karşısında verdiği mücadele, Gurbetçi Şaban&apos;da eğlenceli bir dille anlatılıyor.</desc>
+  </programme>
+  <programme start="20261204195000 +0300" stop="20261204213000 +0300" channel="MSCL">
+    <title lang="tr">Son Hıçkırık</title>
+    <desc lang="tr">Kenan ve Nalan&apos;ın aşkı, takıntılı İlhami&apos;nin cinayetiyle yarım kalır. Yıllar sonra Kenan&apos;ın evlat edindiği Handan, katil İlhami&apos;nin oğluna aşık olunca eski defterler ve acılar yeniden açılır.</desc>
+  </programme>
+  <programme start="20261204213000 +0300" stop="20261204230000 +0300" channel="MSCL">
+    <title lang="tr">Kalbimin Sahibi</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
   <programme start="20261128235000 +0300" stop="20261129013000 +0300" channel="MSTK">
     <title lang="tr">Çakallarla Dans 5</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
@@ -2053,6 +2093,150 @@
     <title lang="tr">Cico ile Moco</title>
     <desc lang="tr">Cico ve Moco, her gün yeni şeyler keşfeden iki sevimli dosttur. Eğlenceli oyunlar, küçük sürprizler ve neşeli maceralarla öğrenmeyi keyifli hale getirirler.</desc>
   </programme>
+  <programme start="20261204060000 +0300" stop="20261204063000 +0300" channel="COCUK">
+    <title lang="tr">Homur ve Gumur</title>
+    <desc lang="tr">Homur ve Gumur, inşaat araçlarının dostluk ve iş birliği dolu maceralarını renkli ve eğlenceli bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204063000 +0300" stop="20261204070000 +0300" channel="COCUK">
+    <title lang="tr">Canavar Avcısı Kulübü</title>
+    <desc lang="tr">Canavar Avcısı Kulübü, gizli canavarları yakalayan genç kahramanların dostluk ve cesaret dolu maceralarını anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204070000 +0300" stop="20261204073000 +0300" channel="COCUK">
+    <title lang="tr">Kukuli</title>
+    <desc lang="tr">Kukuli ve arkadaşları, eğlenceli ve öğretici şarkılarla miniklere neşeli, kahkaha dolu maceralar sunuyor.</desc>
+  </programme>
+  <programme start="20261204073000 +0300" stop="20261204080000 +0300" channel="COCUK">
+    <title lang="tr">Extreme Football</title>
+    <desc lang="tr">Extreme Football, akrobatik hareketler ve hızlı maçlarla takım ruhu ve cesareti eğlenceli bir şekilde anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204080000 +0300" stop="20261204083000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204083000 +0300" stop="20261204090000 +0300" channel="COCUK">
+    <title lang="tr">Kody Kapow</title>
+    <desc lang="tr">Kung fu temalı bu animasyon, bir çocuğun eğlenceli ve öğretici maceralarını anlatır.</desc>
+  </programme>
+  <programme start="20261204090000 +0300" stop="20261204093000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204093000 +0300" stop="20261204100000 +0300" channel="COCUK">
+    <title lang="tr">Mondo Yan</title>
+    <desc lang="tr">Mondo Yan, renkli dünyası ve enerjik hikâyeleriyle dostluk, paylaşma ve hayal gücünü eğlenceli maceralarla anlatan bir animasyon dizisidir.</desc>
+  </programme>
+  <programme start="20261204100000 +0300" stop="20261204103000 +0300" channel="COCUK">
+    <title lang="tr">Kody Kapow</title>
+    <desc lang="tr">Kung fu temalı bu animasyon, bir çocuğun eğlenceli ve öğretici maceralarını anlatır.</desc>
+  </programme>
+  <programme start="20261204103000 +0300" stop="20261204110000 +0300" channel="COCUK">
+    <title lang="tr">Kukuli</title>
+    <desc lang="tr">Kukuli ve arkadaşları, eğlenceli ve öğretici şarkılarla miniklere neşeli, kahkaha dolu maceralar sunuyor.</desc>
+  </programme>
+  <programme start="20261204110000 +0300" stop="20261204113000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204113000 +0300" stop="20261204120000 +0300" channel="COCUK">
+    <title lang="tr">Extreme Football</title>
+    <desc lang="tr">Extreme Football, akrobatik hareketler ve hızlı maçlarla takım ruhu ve cesareti eğlenceli bir şekilde anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204120000 +0300" stop="20261204123000 +0300" channel="COCUK">
+    <title lang="tr">Homur ve Gumur</title>
+    <desc lang="tr">Homur ve Gumur, inşaat araçlarının dostluk ve iş birliği dolu maceralarını renkli ve eğlenceli bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204123000 +0300" stop="20261204130000 +0300" channel="COCUK">
+    <title lang="tr">Canavar Avcısı Kulübü</title>
+    <desc lang="tr">Canavar Avcısı Kulübü, gizli canavarları yakalayan genç kahramanların dostluk ve cesaret dolu maceralarını anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204130000 +0300" stop="20261204133000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204133000 +0300" stop="20261204140000 +0300" channel="COCUK">
+    <title lang="tr">Kody Kapow</title>
+    <desc lang="tr">Kung fu temalı bu animasyon, bir çocuğun eğlenceli ve öğretici maceralarını anlatır.</desc>
+  </programme>
+  <programme start="20261204140000 +0300" stop="20261204143000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204143000 +0300" stop="20261204150000 +0300" channel="COCUK">
+    <title lang="tr">Homur ve Gumur</title>
+    <desc lang="tr">Homur ve Gumur, inşaat araçlarının dostluk ve iş birliği dolu maceralarını renkli ve eğlenceli bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204150000 +0300" stop="20261204153000 +0300" channel="COCUK">
+    <title lang="tr">Kukuli</title>
+    <desc lang="tr">Kukuli ve arkadaşları, eğlenceli ve öğretici şarkılarla miniklere neşeli, kahkaha dolu maceralar sunuyor.</desc>
+  </programme>
+  <programme start="20261204153000 +0300" stop="20261204160000 +0300" channel="COCUK">
+    <title lang="tr">Canavar Avcısı Kulübü</title>
+    <desc lang="tr">Canavar Avcısı Kulübü, gizli canavarları yakalayan genç kahramanların dostluk ve cesaret dolu maceralarını anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204160000 +0300" stop="20261204163000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204163000 +0300" stop="20261204170000 +0300" channel="COCUK">
+    <title lang="tr">Mondo Yan</title>
+    <desc lang="tr">Mondo Yan, renkli dünyası ve enerjik hikâyeleriyle dostluk, paylaşma ve hayal gücünü eğlenceli maceralarla anlatan bir animasyon dizisidir.</desc>
+  </programme>
+  <programme start="20261204170000 +0300" stop="20261204173000 +0300" channel="COCUK">
+    <title lang="tr">Extreme Football</title>
+    <desc lang="tr">Extreme Football, akrobatik hareketler ve hızlı maçlarla takım ruhu ve cesareti eğlenceli bir şekilde anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204173000 +0300" stop="20261204180000 +0300" channel="COCUK">
+    <title lang="tr">Kody Kapow</title>
+    <desc lang="tr">Kung fu temalı bu animasyon, bir çocuğun eğlenceli ve öğretici maceralarını anlatır.</desc>
+  </programme>
+  <programme start="20261204180000 +0300" stop="20261204183000 +0300" channel="COCUK">
+    <title lang="tr">Mondo Yan</title>
+    <desc lang="tr">Mondo Yan, renkli dünyası ve enerjik hikâyeleriyle dostluk, paylaşma ve hayal gücünü eğlenceli maceralarla anlatan bir animasyon dizisidir.</desc>
+  </programme>
+  <programme start="20261204183000 +0300" stop="20261204190000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204190000 +0300" stop="20261204193000 +0300" channel="COCUK">
+    <title lang="tr">Extreme Football</title>
+    <desc lang="tr">Extreme Football, akrobatik hareketler ve hızlı maçlarla takım ruhu ve cesareti eğlenceli bir şekilde anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204193000 +0300" stop="20261204200000 +0300" channel="COCUK">
+    <title lang="tr">Kukuli</title>
+    <desc lang="tr">Kukuli ve arkadaşları, eğlenceli ve öğretici şarkılarla miniklere neşeli, kahkaha dolu maceralar sunuyor.</desc>
+  </programme>
+  <programme start="20261204200000 +0300" stop="20261204203000 +0300" channel="COCUK">
+    <title lang="tr">Canavar Avcısı Kulübü</title>
+    <desc lang="tr">Canavar Avcısı Kulübü, gizli canavarları yakalayan genç kahramanların dostluk ve cesaret dolu maceralarını anlatan animasyon serisidir.</desc>
+  </programme>
+  <programme start="20261204203000 +0300" stop="20261204210000 +0300" channel="COCUK">
+    <title lang="tr">Homur ve Gumur</title>
+    <desc lang="tr">Homur ve Gumur, inşaat araçlarının dostluk ve iş birliği dolu maceralarını renkli ve eğlenceli bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204213000 +0300" channel="COCUK">
+    <title lang="tr">Boonie Ayıları: Maceracılar</title>
+    <desc lang="tr">Boonie Ayıları: Maceracılar, cesur ayıların dostluk ve macera dolu hikâyelerini eğlenceli ve öğretici bir şekilde ekranlara taşıyan animasyondur.</desc>
+  </programme>
+  <programme start="20261204213000 +0300" stop="20261204220000 +0300" channel="COCUK">
+    <title lang="tr">Mondo Yan</title>
+    <desc lang="tr">Mondo Yan, renkli dünyası ve enerjik hikâyeleriyle dostluk, paylaşma ve hayal gücünü eğlenceli maceralarla anlatan bir animasyon dizisidir.</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204223000 +0300" channel="COCUK">
+    <title lang="tr">Origami Yapıyoruz</title>
+    <desc lang="tr">Origami Yapıyoruz, çocuklara kağıt katlamanın inceliklerini öğreten eğlenceli bir programdır. Basit adımlarla hayvanlar, nesneler ve figürler yapılırken el becerisi ve hayal gücü gelişir.</desc>
+  </programme>
+  <programme start="20261204223000 +0300" stop="20261204230000 +0300" channel="COCUK">
+    <title lang="tr">Cico ile Moco</title>
+    <desc lang="tr">Cico ve Moco, her gün yeni şeyler keşfeden iki sevimli dosttur. Eğlenceli oyunlar, küçük sürprizler ve neşeli maceralarla öğrenmeyi keyifli hale getirirler.</desc>
+  </programme>
+  <programme start="20261204230000 +0300" stop="20261204233000 +0300" channel="COCUK">
+    <title lang="tr">Origami Yapıyoruz</title>
+    <desc lang="tr">Origami Yapıyoruz, çocuklara kağıt katlamanın inceliklerini öğreten eğlenceli bir programdır. Basit adımlarla hayvanlar, nesneler ve figürler yapılırken el becerisi ve hayal gücü gelişir.</desc>
+  </programme>
+  <programme start="20261204233000 +0300" stop="20261205000000 +0300" channel="COCUK">
+    <title lang="tr">Cico ile Moco</title>
+    <desc lang="tr">Cico ve Moco, her gün yeni şeyler keşfeden iki sevimli dosttur. Eğlenceli oyunlar, küçük sürprizler ve neşeli maceralarla öğrenmeyi keyifli hale getirirler.</desc>
+  </programme>
   <programme start="20261128224500 +0300" stop="20261129003000 +0300" channel="DSMAX">
     <title lang="tr">Güllerin Savaşı</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
@@ -2888,6 +3072,118 @@
   <programme start="20261203230000 +0300" stop="20261204000000 +0300" channel="NGEO">
     <title lang="tr">Alex Honnold ile Arktik Tırmanışı</title>
     <desc lang="tr">Alex ve ekibi, buzul uzmanı Heidi Sevestre&apos;nin yardımıyla iklim değişikliğinin Kuzey Kutbu&apos;nun bu ücra köşesindeki buzulların, buz örtülerinin ve fiyortların üzerindeki etkisini araştırıyor.</desc>
+  </programme>
+  <programme start="20261204000000 +0300" stop="20261204004500 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Kaliforniya Havaalanı&apos;ndan havalandıktan dakikalar sonra bir Amerikan kargo uçağının acil iniş yapması gerekiyor. Pilotlar DC-8&apos;i pist üzerinde hizalamayı başarsalar da, arızalı uçak havaalanı yakınlarındaki bir araba hurdalığına çarpıyor.</desc>
+  </programme>
+  <programme start="20261204004500 +0300" stop="20261204013000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Tayvan Boğazı&apos;nın üzerinde bir kasırganın geçmesini bekleyerek daireler çizen TransAsia&apos;ya ait 222 sefer sayılı uçak, tatil adası Penghu&apos;ya çarptı. Medya fırtınayı sorumlu tutarken, altı ay sonra yeni bir kazanın yaşanmasıyla araştırmacılar, ölümcül sonuçları olan sistemik bir sorunu ortaya çıkarır.</desc>
+  </programme>
+  <programme start="20261204013000 +0300" stop="20261204022000 +0300" channel="NGEO">
+    <title lang="tr">Sular Çekilince</title>
+    <desc lang="tr">Michigan Gölü&apos;nün sularının çekilmesi, Chicago&apos;nun gizli tarihini ortaya seriyor.</desc>
+  </programme>
+  <programme start="20261204022000 +0300" stop="20261204030500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Zorlu bir sezon, Norveç&apos;in yollarını açık tutmak için mücadele eden buzlu yol kurtarma ekiplerini sınırlarına kadar zorluyor. Güneydeki dağlardan kuzeyin vahşi doğasına uzanan bölgede kış giderek daha öngörülemez hale gelirken kar fırtınalarını ani sıcaklık değişimleri, heyelanlar, kaya düşmeleri ve ölümcül rüzgârlar takip ediyor. Kurtarma ekiplerinin liderleri Thord, Bjoern ve Jo Roger, benzeri görülmemiş doğal afetler ve giderek artan taleple mücadele ediyor. Yeni nesil genç kurtarmacılar, komşu ekiplerle iş birlikleri ve yeni teknolojiler ise en zorlu operasyonlarda her zamankinden daha büyük önem taşıyor.</desc>
+  </programme>
+  <programme start="20261204030500 +0300" stop="20261204035000 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261204035000 +0300" stop="20261204043500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261204043500 +0300" stop="20261204052000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204052000 +0300" stop="20261204060000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204060000 +0300" stop="20261204065000 +0300" channel="NGEO">
+    <title lang="tr">Sular Çekilince</title>
+    <desc lang="tr">Michigan Gölü&apos;nün sularının çekilmesi, Chicago&apos;nun gizli tarihini ortaya seriyor.</desc>
+  </programme>
+  <programme start="20261204065000 +0300" stop="20261204073500 +0300" channel="NGEO">
+    <title lang="tr">Kuzeyin Kahramanları</title>
+    <desc lang="tr">Kuzeyin Kahramanları, Yukon&apos;un acımasız doğasında görev yapan ilk müdahale ekiplerinin zorlu mücadelesini konu alıyor. Çığlar, yangınlar, ani seller ve vahşi doğa tehditleriyle karşı karşıya kalan ekipler; sınırlı imkânlar, aşırı soğuklar ve uçsuz bucaksız mesafeler arasında hayat kurtarmak için her şeyi göze alıyor.</desc>
+  </programme>
+  <programme start="20261204073500 +0300" stop="20261204082000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204082000 +0300" stop="20261204090500 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204090500 +0300" stop="20261204095000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Kaliforniya Havaalanı&apos;ndan havalandıktan dakikalar sonra bir Amerikan kargo uçağının acil iniş yapması gerekiyor. Pilotlar DC-8&apos;i pist üzerinde hizalamayı başarsalar da, arızalı uçak havaalanı yakınlarındaki bir araba hurdalığına çarpıyor.</desc>
+  </programme>
+  <programme start="20261204095000 +0300" stop="20261204104000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Tayvan Boğazı&apos;nın üzerinde bir kasırganın geçmesini bekleyerek daireler çizen TransAsia&apos;ya ait 222 sefer sayılı uçak, tatil adası Penghu&apos;ya çarptı. Medya fırtınayı sorumlu tutarken, altı ay sonra yeni bir kazanın yaşanmasıyla araştırmacılar, ölümcül sonuçları olan sistemik bir sorunu ortaya çıkarır.</desc>
+  </programme>
+  <programme start="20261204104000 +0300" stop="20261204113500 +0300" channel="NGEO">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+    <desc lang="tr">Modern şehirlerin altındaki gizli dünyaları keşfediyoruz. Hayatta kalma, ritüel ve hayal gücüyle şekillenen bu alanlar, her şehrin keşfedilmeyi bekleyen bir yüzü olduğunu bize gösteriyor.</desc>
+  </programme>
+  <programme start="20261204113500 +0300" stop="20261204123000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204123000 +0300" stop="20261204132500 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden Dünyanın En İyi Tren Yolculukları</title>
+    <desc lang="tr">Dünyanın en olağanüstü tren yolculuklarına gökyüzünden ve yeryüzünden konuk olacak ve izleyiciyi hayatlarının bir macerasına çıkıyoruz. Muhteşem manzaralardaki olağanüstü mühendisliği keşfederken, bu inanılmaz demiryollarının bakımını yapan ve işleten insanlarla ve bunların yanında bölgede yaşayanlarla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261204132500 +0300" stop="20261204142000 +0300" channel="NGEO">
+    <title lang="tr">Sular Çekilince</title>
+    <desc lang="tr">Sular Çekilince, çığır açan teknolojiler ve nefes kesen fotoğrafçılık ile okyanusun gizemli sırlarını ve kayıp dünyaları ortaya çıkarmak adına okyanusun tıpasını çekmekten ibarettir. Bu seri yeryüzündeki batık şehirleri, gemi enkazlarını ve derinliklerdeki mucizeleri keşfetmemizi sağlayacak. Sular Çekilince 4. Sezonuyla National Geographic&apos;te!</desc>
+  </programme>
+  <programme start="20261204142000 +0300" stop="20261204151500 +0300" channel="NGEO">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+    <desc lang="tr">Modern şehirlerin altındaki gizli dünyaları keşfediyoruz. Hayatta kalma, ritüel ve hayal gücüyle şekillenen bu alanlar, her şehrin keşfedilmeyi bekleyen bir yüzü olduğunu bize gösteriyor.</desc>
+  </programme>
+  <programme start="20261204151500 +0300" stop="20261204161000 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261204161000 +0300" stop="20261204170500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261204170500 +0300" stop="20261204180000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazalarının İzinde</title>
+    <desc lang="tr">Havacılık tarihinin en çarpıcı kazaları ve tehlikeli uçuşları mercek altına alınıyor. Uzman analizleri, kara kutu verileri ve kazadan kurtulanların anlatımlarıyla uçuşların son anları adım adım yeniden oluşturuluyor. Deneyimli pilotlardan oluşan bir ekip, gelişmiş uçuş simülasyonlarıyla olayları yeniden canlandırarak neyin yanlış gittiğini, nelerin farklı yapılabileceğini ve bu olaylardan çıkarılan derslerin havacılık güvenliğini nasıl değiştirdiğini ortaya koyuyor.</desc>
+  </programme>
+  <programme start="20261204180000 +0300" stop="20261204190000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Dallas-Fort Worth Havaalanı&apos;ndan kalkan Delta Airlines 1141 sefer sayılı uçak, Salt Lake şehrine doğru seyir halindeyken, kalkıştan hemen sonra düşerek alevler içinde kalır.</desc>
+  </programme>
+  <programme start="20261204190000 +0300" stop="20261204200000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Büyük bir ticari uçak, Ukrayna&apos;nın doğusundaki bir savaş alanına düşüyor. Kanıtlar, uçağın karadan havaya atılan bir füze tarafından vurulduğunu gösteriyor.</desc>
+  </programme>
+  <programme start="20261204200000 +0300" stop="20261204210000 +0300" channel="NGEO">
+    <title lang="tr">Aslan Kralın Doğuşu</title>
+    <desc lang="tr">Afrika&apos;nın kalbinde, tahtın tek bir varisi var: Kio. Dört bölümlük büyüleyici belgesel serisi Aslan Kralın Doğuşu, bir aslan yavrusunun liderliğe uzanan zorlu ve kanlı yolunu anlatıyor. Vahşi doğanın acımasız kuralları altında geçen yıllar; Kio&apos;yu ihanet, kayıp ve sürgünle sınayacak. Kendi bölgesini korumak ve ailesinin geleceğini güvenceye almak için Kio, bir savaşçıya ve nihayetinde bir krala dönüşmek zorundadır. Gerçekçi anlatımı yüksek bir dramatik güçle birleştiren bu yapım, vahşi doğada hayatta kalmanın ötesine geçerek gerçek bir liderin doğuşunu ilan ediyor.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204220000 +0300" channel="NGEO">
+    <title lang="tr">Stanley Tucci&apos;nin Büyülü İtalyası</title>
+    <desc lang="tr">Stanley Tucci, bir ülkeyi anlamanın en iyi yolunun mutfağından geçtiğine inanıyor. İtalya&apos;da makarnanın şekli bile bölgesel kimliği yansıtırken, Tucci bu kez turistlerin pek bilmediği Le Marche dahil beş yeni bölgeyi keşfe çıkıyor. Napoli&apos;de unutulmuş üzümlerin, Veneto&apos;da tiramisunun kökeninin peşine düşen Tucci; Sardinya&apos;da uzun yaşamın sırlarını, Sicilya&apos;da ise çok kültürlü tarihin mutfaktaki izlerini sürüyor.</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204230000 +0300" channel="NGEO">
+    <title lang="tr">Oklahoma City Saldırısı: Amerika&apos;da Bir Gün</title>
+    <desc lang="tr">19 Nisan 1995&apos;te Oklahoma City, ABD tarihinin en yıkıcı terör saldırılarından biriyle sarsıldı. Alfred P. Murrah Federal Binası&apos;na yapılan saldırı 168 can aldı, yüzlerce kişiyi yaraladı ve tüm ülkeyi derinden etkiledi. Saldırının 30. yılında, Oklahoma City Saldırısı: Amerika&apos;da Bir Gün belgesel serisi, o kara günü bizzat yaşayanların gözünden aktarıyor. Hayatta kalanlar, ilk müdahale ekipleri ve bölge sakinleri, acı, kayıp ve cesaret dolu hikâyelerini paylaşıyor.</desc>
+  </programme>
+  <programme start="20261204230000 +0300" stop="20261205000000 +0300" channel="NGEO">
+    <title lang="tr">Everest Keşif Gezisi</title>
+    <desc lang="tr">Everest&apos;in zorlu koşullarında ilerleyen keşif ekibi, dünyanın en yüksek zirvesine ulaşmak için doğayla mücadele ediyor.</desc>
   </programme>
   <programme start="20261128234500 +0300" stop="20261129003500 +0300" channel="NGWILD">
     <title lang="tr">Yetenekli Dr. Pol</title>
@@ -7233,6 +7529,126 @@ Kendi sınıfındaki en korkulan hayvanların en iyi avcı olabilmek için fizik
     <title lang="tr">Gizli Hazineler</title>
     <desc lang="tr">Kuzey İrlanda macerasi devam ediyor. Henry ve Sam, askerî araçların, traktörlerin ve özenle saklanmış arazi araçlarının peşine düşüyor.</desc>
   </programme>
+  <programme start="20261204060000 +0300" stop="20261204062500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">İşin mutfağına giderek, çeşitli gündelik eşyaların üretimini gerçekleştiren mühendisleri ve ileri görüşlü endüstriyel tasarımcıları tanıma fırsatı buluyoruz.</desc>
+  </programme>
+  <programme start="20261204062500 +0300" stop="20261204065000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">İşin mutfağına giderek, çeşitli gündelik eşyaların üretimini gerçekleştiren mühendisleri ve ileri görüşlü endüstriyel tasarımcıları tanıma fırsatı buluyoruz.</desc>
+  </programme>
+  <programme start="20261204065000 +0300" stop="20261204071500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">İşin mutfağına giderek, çeşitli gündelik eşyaların üretimini gerçekleştiren mühendisleri ve ileri görüşlü endüstriyel tasarımcıları tanıma fırsatı buluyoruz.</desc>
+  </programme>
+  <programme start="20261204071500 +0300" stop="20261204074000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">İşin mutfağına giderek, çeşitli gündelik eşyaların üretimini gerçekleştiren mühendisleri ve ileri görüşlü endüstriyel tasarımcıları tanıma fırsatı buluyoruz.</desc>
+  </programme>
+  <programme start="20261204074000 +0300" stop="20261204083000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Uygar dünyanin dişinda yaşayan ve yaban ortaminda birbirlerine destek olarak yaşamlarini sürdüren yedi çocuklu brown ailesi alaska kirsalina yöneliyor.</desc>
+  </programme>
+  <programme start="20261204083000 +0300" stop="20261204092000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Uygar dünyanin dişinda yaşayan ve yaban ortaminda birbirlerine destek olarak yaşamlarini sürdüren yedi çocuklu brown ailesi alaska kirsalina yöneliyor.</desc>
+  </programme>
+  <programme start="20261204092000 +0300" stop="20261204100500 +0300" channel="DISC">
+    <title lang="tr">Tamirat Tadilat</title>
+    <desc lang="tr">Çocuklar tamirciler tarafından fark edilmemiş bir Lotus Elan arayışındadır. Sonunda bir tane bulurlar ve Mike birkaç dakika sürdükten sonra bu arabaya aşık olur.</desc>
+  </programme>
+  <programme start="20261204100500 +0300" stop="20261204105000 +0300" channel="DISC">
+    <title lang="tr">Tamirat Tadilat</title>
+    <desc lang="tr">Üç tekerlekli arabaların sevilmediğini kim söylemiş? Mike simgesel bir araba olan 1970 Bond Bug arayışına girer. Bu araba turuncudur, kapıları yoktur ve sadece üç lastiği bulunur.</desc>
+  </programme>
+  <programme start="20261204105000 +0300" stop="20261204111300 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Gündelik eşyalari mercek altina almaya devam ediyoruz. bu bölümün konulari çay, sütun başliklari, yapay çiçekler, alaşimli jantlar.</desc>
+  </programme>
+  <programme start="20261204111300 +0300" stop="20261204113500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">İşin mutfağına giderek, çeşitli gündelik eşyaların üretimini gerçekleştiren mühendisleri ve ileri görüşlü endüstriyel tasarımcıları tanıma fırsatı buluyoruz.</desc>
+  </programme>
+  <programme start="20261204113500 +0300" stop="20261204122000 +0300" channel="DISC">
+    <title lang="tr">Hurda Avcıları</title>
+    <desc lang="tr">Drew, gelişen antika pazarlarinda, muhteşem bugatti arabasi da dahil ününü borçlu olduğu eşsiz parçalar bulabileceği hollanda&apos;ya gidiyor.</desc>
+  </programme>
+  <programme start="20261204122000 +0300" stop="20261204130500 +0300" channel="DISC">
+    <title lang="tr">Hurda Avcıları: Tamirat</title>
+    <desc lang="tr">Mühendis Bo antika bir model uçağı çalışır hâle getirmeye çalışıyor. Fransız cila ustası Alex hurda bir dolaba yeni bir hava katmakta zorlanıyor.</desc>
+  </programme>
+  <programme start="20261204130500 +0300" stop="20261204132800 +0300" channel="DISC">
+    <title lang="tr">Ufak Tefek Evler</title>
+    <desc lang="tr">Yeni evli Adam ve Karen şehir hayatından sıkılır, New Jersey&apos;deki apartman dairelerini, kırsal bölgedeki geniş ve ücra bir arazideki küçük bir evle takas ederler.</desc>
+  </programme>
+  <programme start="20261204132800 +0300" stop="20261204135000 +0300" channel="DISC">
+    <title lang="tr">Ufak Tefek Evler</title>
+    <desc lang="tr">Hızlı L.A. hayatını terk etmek isteyen Dan, Cindy ve 4 çocukları New York&apos;un kırsal bölgesine taşınarak 55 metrekareden küçük bir eve yerleşir.</desc>
+  </programme>
+  <programme start="20261204135000 +0300" stop="20261204143500 +0300" channel="DISC">
+    <title lang="tr">Özel Akvaryumlar</title>
+    <desc lang="tr">ABD&apos;nin en büyük akvaryum üretim şirketi Acrylic Tank Manufacturing&apos;i [ATM] büyütmeye devam eden iş ortağı, yakın arkadaş ve ezeli rakip Wayde King ve Brett Raymer geri dönüyor.</desc>
+  </programme>
+  <programme start="20261204143500 +0300" stop="20261204152000 +0300" channel="DISC">
+    <title lang="tr">Özel Akvaryumlar</title>
+    <desc lang="tr">&quot;Jackass&quot;in yapımcısı Jeff Tremaine akvaryumundaki yılan balıklarını besleyemiyor ve yangın sonrası açık hava akvaryumları hasar gören Malibu Winery müşterilerine yardım gerekiyor.</desc>
+  </programme>
+  <programme start="20261204152000 +0300" stop="20261204160500 +0300" channel="DISC">
+    <title lang="tr">Kırsalda Yaşamak Zor</title>
+    <desc lang="tr">Raney ailesi, Smoky dağlari&apos;ndaki harabe bir evi ziyaret ediyor ve bir sonraki şiddetli fırtınadan önce evi yaşanabilir kılmak için kolları sıvıyor.</desc>
+  </programme>
+  <programme start="20261204160500 +0300" stop="20261204165000 +0300" channel="DISC">
+    <title lang="tr">Kırsalda Yaşamak Zor</title>
+    <desc lang="tr">Raney ailesi, Hawaii&apos;de lavlara yenik düşen bir yerleşkeyi kurtarmak için yaratıcılığını konuşturuyor. Yerleşkeyi gelecekteki patlamalardan korumanın yolunu arıyorlar.</desc>
+  </programme>
+  <programme start="20261204165000 +0300" stop="20261204174000 +0300" channel="DISC">
+    <title lang="tr">Hurda Avcıları: Klasik Arabalar</title>
+    <desc lang="tr">Drew ve Paul, İsveç klasiği Volvo Amazon&apos;u görmek için ülkenin iç kısımlarına gidiyor. Paul eski bir Toyota MR2&apos;ye âşık oluyor. Peki, Drew&apos;u kâra geçeceklerine ikna edebilecek mi?</desc>
+  </programme>
+  <programme start="20261204174000 +0300" stop="20261204182500 +0300" channel="DISC">
+    <title lang="tr">İşte Sürat İşte Ses</title>
+    <desc lang="tr">The monkeys ve konuk usta big mike, &apos;75 model datsun 280z&apos;yi bitirmek için zamanla yarişiyor. ama eksik bir parça, richard&apos;in arabasini sema&apos;da sergilemesini engelleyecek gibi.</desc>
+  </programme>
+  <programme start="20261204182500 +0300" stop="20261204185000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Wensleydale peyniri nasıl yapılır? Domuz kılı nasıl dünyanın en ünlü resim fırçasına dönüştürülür ve koalaların en sevdiği yemek olan okaliptüsten nasıl aromatik yağ çıkarılır?</desc>
+  </programme>
+  <programme start="20261204185000 +0300" stop="20261204191500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Gündelik sıradan eşyaların nasıl üretildikleri mercek altına alınmaya devam ediyor. Jiroskopik dengeleyiciler bu bölümün konuları arasında.</desc>
+  </programme>
+  <programme start="20261204191500 +0300" stop="20261204200000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Brown&apos;lar yeniden inşa etme konusunda kararliğini korur. bear, nihayet oğlu river ile tanişma firsati bulur. bird geleceği için endişelenir.</desc>
+  </programme>
+  <programme start="20261204200000 +0300" stop="20261204210000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Rain, Snowbird ve Bear, üç yılı aşkın sürenin ardından ilk kez Alaska kırsalına döner. Bam Bam ve Gabe, dağ yollarının önemli bir kısmını onarır.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204213000 +0300" channel="DISC">
+    <title lang="tr">Suçlar Kayıt Altında</title>
+    <desc lang="tr">Bir adam, evini soyan iki adamla yüzleşmek için eve koşar. Ayrıca, bir kadın ve çocuğu evlerine giren yabancı bir adam tarafından dehşete uğratılır.</desc>
+  </programme>
+  <programme start="20261204213000 +0300" stop="20261204220000 +0300" channel="DISC">
+    <title lang="tr">Suçlar Kayıt Altında</title>
+    <desc lang="tr">Bir kadın, kucağında iki köpekle karavanı ile mahallede hız yaparak ilerler. Başka bir kadın bir torba dolusu köpek yavrusunu çöpe atar.</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204225000 +0300" channel="DISC">
+    <title lang="tr">Vegas Kumarhanesinin Sırları</title>
+    <desc lang="tr">Las Vegas&apos;ın en ünlü kumarhanelerinden birinde, gece gündüz işleyen sistemin perde arkasındaki hiç bitmeyen kaos gözler önüne geliyor.</desc>
+  </programme>
+  <programme start="20261204225000 +0300" stop="20261204231300 +0300" channel="DISC">
+    <title lang="tr">Gümrük Kontrol: İspanya</title>
+    <desc lang="tr">Bu programda kaçakçılığın engellenmesi amacıyla gümrük kontrol ekiplerinin verdiği mücadeleleri izliyoruz.</desc>
+  </programme>
+  <programme start="20261204231300 +0300" stop="20261204233500 +0300" channel="DISC">
+    <title lang="tr">Gümrük Kontrol: İspanya</title>
+    <desc lang="tr">Bu programda kaçakçılığın engellenmesi amacıyla gümrük kontrol ekiplerinin verdiği mücadeleleri izliyoruz.</desc>
+  </programme>
+  <programme start="20261204233500 +0300" stop="20261204235800 +0300" channel="DISC">
+    <title lang="tr">Gümrük Kontrol: İspanya</title>
+    <desc lang="tr">Bu programda kaçakçılığın engellenmesi amacıyla gümrük kontrol ekiplerinin verdiği mücadeleleri izliyoruz.</desc>
+  </programme>
   <programme start="20261128230000 +0300" stop="20261129010000 +0300" channel="ID">
     <title lang="tr">Jack Osbourne&apos;s Night Of Terror</title>
     <desc lang="tr">Jack ve Kelly Osbourne, Nevada&apos;daki perili bir kasabaya gider. Birlikte, iki paranormal olayın yaşandığı Piper Operası ve Washoe Kulübünü araştırırlar.</desc>
@@ -7740,6 +8156,62 @@ Kendi sınıfındaki en korkulan hayvanların en iyi avcı olabilmek için fizik
   <programme start="20261204070000 +0300" stop="20261204080000 +0300" channel="ID">
     <title lang="tr">Amerikan Dedektif</title>
     <desc lang="tr">Yaşlı bir çiftin korkunç bir saldırıya uğramasının ardından Phoenix polisi şaşkına döner. Sonuçlandırılamayan bir dizi benzer vaka azılı suçlunun yakalanmasına yardım edebilir.</desc>
+  </programme>
+  <programme start="20261204080000 +0300" stop="20261204090000 +0300" channel="ID">
+    <title lang="tr">Keşfedilen Cinayet</title>
+    <desc lang="tr">1996 yılında sevilen öğretmen Norma Luobikis evinde bıçaklanarak öldürülür. Kanıtlar kurbanla katili arasında yakın bir ilişki olduğunu ortaya çıkarır.</desc>
+  </programme>
+  <programme start="20261204090000 +0300" stop="20261204100000 +0300" channel="ID">
+    <title lang="tr">Keşfedilen Cinayet</title>
+    <desc lang="tr">2010&apos;da Amber Jackson Kauai&apos;deki evinden kaybolur. Günler sonra zalimce öldürülmüş olarak bulunur. Bu bir yabancının işi midir yoksa tekin olmayan bir sevgilinin mi?</desc>
+  </programme>
+  <programme start="20261204100000 +0300" stop="20261204120000 +0300" channel="ID">
+    <title lang="tr">Şeytan Aramızda</title>
+    <desc lang="tr">Bir Alaska otobanında, bir keskin nişancı genç bir adamı vurur ve bir toplumun korku yaşamasına neden olur. Bir taraftan bir aile yas tutarken diğeri intikam ateşi ile yanar.</desc>
+  </programme>
+  <programme start="20261204120000 +0300" stop="20261204130000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Küçük bir kasabada yaşayan 13 yaşındaki genç Megan internet üzerinden 16 yaşında bir çocukla tanışıp âşık oluyor. Ama yalanlar zinciri ortaya çıkınca bu aşk trajik bir hal alıyor.</desc>
+  </programme>
+  <programme start="20261204130000 +0300" stop="20261204140000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Barry bir paketi tekmeleyince kazara bir bombayı patlatıyor. Oğluna karşı çevrimiçi terör kampanyası başlatılınca, polis, onlara kimin zarar vermek isteyebileceğini merak ediyor.</desc>
+  </programme>
+  <programme start="20261204140000 +0300" stop="20261204150000 +0300" channel="ID">
+    <title lang="tr">Sosyal Medya Cinayetleri</title>
+    <desc lang="tr">Hashim&apos;in kasabadaki ünü, yerel bir futbol takımı kurulmasına vesile olur. Ancak bir arkadaşının yaptığı iyilik onu geri dönülmez bir yola sürükler.</desc>
+  </programme>
+  <programme start="20261204150000 +0300" stop="20261204160000 +0300" channel="ID">
+    <title lang="tr">İnternetteki Şeytan</title>
+    <desc lang="tr">20 farklı eyaletten kadın emlakçıları arayan bir adam, sosyal medya hesaplarını kullanarak onları gizlice gözetlediğine inandırır.</desc>
+  </programme>
+  <programme start="20261204160000 +0300" stop="20261204170000 +0300" channel="ID">
+    <title lang="tr">Gümrük Kontrol: Polonya</title>
+    <desc lang="tr">(Border Control Poland: Kıdemli bir koklayıcı köpek, bir sürücünün gizli kaçak malını bulmak için zaman kaybetmez. Ve gümrük memurları, yaşlı bir sürücünün onları aldatmaya çalıştığından şüphelenir.</desc>
+  </programme>
+  <programme start="20261204170000 +0300" stop="20261204180000 +0300" channel="ID">
+    <title lang="tr">Cinayet Kayıtları</title>
+    <desc lang="tr">Vücutta taşınan kameralarla ABD&apos;nin her yerindeki polis merkezlerinde yapılan gerçek soruşturmalar ekranda. Hangi dramatik dönüm noktaları katillerin yakalanmasına neden oluyor?</desc>
+  </programme>
+  <programme start="20261204180000 +0300" stop="20261204190000 +0300" channel="ID">
+    <title lang="tr">Şeytan İşi</title>
+    <desc lang="tr">Kalabalık bir gölün ortasında 33 yaşındaki hayat dolu bir genç boğulur. Soruşturmacılar, hırsızlık ve çok sayıda cinayeti içeren karanlık ve nefret dolu bir geçmişi çözmeye başlar.</desc>
+  </programme>
+  <programme start="20261204190000 +0300" stop="20261204200000 +0300" channel="ID">
+    <title lang="tr">Şeytan İşi</title>
+    <desc lang="tr">2015 yılında, bir avcı, ormanda öldürülmüş bir kadın bulur. Dedektifler, onları kurnaz bir katile yönlendiren bir karanlık sır ve yalanlar ağını çözmeye başlar.</desc>
+  </programme>
+  <programme start="20261204200000 +0300" stop="20261204210000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">13 yaşındaki Christina, sorunlu bir çocukluğun ardından çok sevdiği halası Shelly ile mutlu bir hayat sürüyor. Ancak sanal hayatı ifşa olunca daha trajik bir hikâye ortaya çıkıyor.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204220000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Autumn yeni BMX&apos;ini çok seviyor. Ancak 2012&apos;de 12 yaşındaki çocuk çok sevdiği yeni bisikletiyle kayboluyor. Geriye sosyal ağda bir ipucu kalıyor ama bu polisleri nereye götürecek?</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204230000 +0300" channel="ID">
+    <title lang="tr">Cinayet Kayıtları</title>
+    <desc lang="tr">28 yaşındaki Kiara Livingston öldürülür. Polis tanık ifadelerindeki çelişkileri ve gizlenen gerçeği gün yüzüne çıkarır.</desc>
   </programme>
   <programme start="20261128233000 +0300" stop="20261129000000 +0300" channel="FTV">
     <title lang="tr">Fresh Faces</title>
@@ -8752,6 +9224,150 @@ Kendi sınıfındaki en korkulan hayvanların en iyi avcı olabilmek için fizik
   <programme start="20261204053000 +0300" stop="20261204060000 +0300" channel="FTV">
     <title lang="tr">Lingerie</title>
     <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
+  <programme start="20261204060000 +0300" stop="20261204063000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261204063000 +0300" stop="20261204070000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261204070000 +0300" stop="20261204073000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261204073000 +0300" stop="20261204080000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261204080000 +0300" stop="20261204083000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261204083000 +0300" stop="20261204090000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261204090000 +0300" stop="20261204093000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261204093000 +0300" stop="20261204100000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261204100000 +0300" stop="20261204103000 +0300" channel="FTV">
+    <title lang="tr">Fashion From Spain</title>
+    <desc lang="tr">Welcome to the world of Spanish fashion that made a name across the globe for its creativity,and bold style! Discover the known and emerging designers to refresh your wardrobe with Mediterranean style</desc>
+  </programme>
+  <programme start="20261204103000 +0300" stop="20261204110000 +0300" channel="FTV">
+    <title lang="tr">Fashion From Spain</title>
+    <desc lang="tr">Welcome to the world of Spanish fashion that made a name across the globe for its creativity,and bold style! Discover the known and emerging designers to refresh your wardrobe with Mediterranean style</desc>
+  </programme>
+  <programme start="20261204110000 +0300" stop="20261204113000 +0300" channel="FTV">
+    <title lang="tr">Hailey Bieber</title>
+    <desc lang="tr">Meet Hailey Bieber, the girl from the movie royalty who grew up on the red carpet, dreamt of being a ballet dancer but became a fashion icon.</desc>
+  </programme>
+  <programme start="20261204113000 +0300" stop="20261204120000 +0300" channel="FTV">
+    <title lang="tr">Hailey Bieber</title>
+    <desc lang="tr">Meet Hailey Bieber, the girl from the movie royalty who grew up on the red carpet, dreamt of being a ballet dancer but became a fashion icon.</desc>
+  </programme>
+  <programme start="20261204120000 +0300" stop="20261204123000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261204123000 +0300" stop="20261204130000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261204130000 +0300" stop="20261204133000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261204133000 +0300" stop="20261204140000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261204140000 +0300" stop="20261204143000 +0300" channel="FTV">
+    <title lang="tr">Paris Fashion Week</title>
+    <desc lang="tr">Welcome to Paris, the epicenter of fashion and the host for the legendary Fashion Week! The most influential designers, models, celebrities flock to France to be a part of this major fashion event</desc>
+  </programme>
+  <programme start="20261204143000 +0300" stop="20261204150000 +0300" channel="FTV">
+    <title lang="tr">Paris Fashion Week</title>
+    <desc lang="tr">Welcome to Paris, the epicenter of fashion and the host for the legendary Fashion Week! The most influential designers, models, celebrities flock to France to be a part of this major fashion event</desc>
+  </programme>
+  <programme start="20261204150000 +0300" stop="20261204153000 +0300" channel="FTV">
+    <title lang="tr">Fashion Films</title>
+    <desc lang="tr">Sit back, relax and enjoy a handful of experimental narrative fashion films with top models starring, it&apos;s one of the most artistic ways to follow the latest collections!</desc>
+  </programme>
+  <programme start="20261204153000 +0300" stop="20261204160000 +0300" channel="FTV">
+    <title lang="tr">Fashion Films</title>
+    <desc lang="tr">Sit back, relax and enjoy a handful of experimental narrative fashion films with top models starring, it&apos;s one of the most artistic ways to follow the latest collections!</desc>
+  </programme>
+  <programme start="20261204160000 +0300" stop="20261204163000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261204163000 +0300" stop="20261204170000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261204170000 +0300" stop="20261204173000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261204173000 +0300" stop="20261204180000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261204180000 +0300" stop="20261204183000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261204183000 +0300" stop="20261204190000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261204190000 +0300" stop="20261204193000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261204193000 +0300" stop="20261204200000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261204200000 +0300" stop="20261204203000 +0300" channel="FTV">
+    <title lang="tr">Fashion From South Africa</title>
+    <desc lang="tr">Witness the talent explosion of the South African fashion, its gifted designers who are looking inward and making important creative statements about what it means to be fashionably South African.</desc>
+  </programme>
+  <programme start="20261204203000 +0300" stop="20261204210000 +0300" channel="FTV">
+    <title lang="tr">Fashion From South Africa</title>
+    <desc lang="tr">Witness the talent explosion of the South African fashion, its gifted designers who are looking inward and making important creative statements about what it means to be fashionably South African.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204213000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261204213000 +0300" stop="20261204220000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204223000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261204223000 +0300" stop="20261204230000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261204230000 +0300" stop="20261204233000 +0300" channel="FTV">
+    <title lang="tr">Hailey Bieber</title>
+    <desc lang="tr">Meet Hailey Bieber, the girl from the movie royalty who grew up on the red carpet, dreamt of being a ballet dancer but became a fashion icon.</desc>
+  </programme>
+  <programme start="20261204233000 +0300" stop="20261205000000 +0300" channel="FTV">
+    <title lang="tr">Hailey Bieber</title>
+    <desc lang="tr">Meet Hailey Bieber, the girl from the movie royalty who grew up on the red carpet, dreamt of being a ballet dancer but became a fashion icon.</desc>
   </programme>
   <programme start="20261128210000 +0300" stop="20261129000000 +0300" channel="SZC">
     <title lang="tr">Sözcü Tv Yayını</title>
@@ -22245,6 +22861,74 @@ Kendi sınıfındaki en korkulan hayvanların en iyi avcı olabilmek için fizik
     <title lang="tr">Spent</title>
     <desc lang="tr">Bankrupt Mia flees to London to keep up appearances but instead finds herself in limbo.</desc>
   </programme>
+  <programme start="20261204070000 +0300" stop="20261204073500 +0300" channel="BBCFIRST">
+    <title lang="tr">Ghosts</title>
+    <desc lang="tr">Thomas goes down memory lane with Alison.</desc>
+  </programme>
+  <programme start="20261204073500 +0300" stop="20261204084500 +0300" channel="BBCFIRST">
+    <title lang="tr">Call the Midwife</title>
+    <desc lang="tr">The Nonnatus team travel to Hong Kong to tackle a crisis at the order&apos;s branch house.</desc>
+  </programme>
+  <programme start="20261204084500 +0300" stop="20261204095000 +0300" channel="BBCFIRST">
+    <title lang="tr">Midsomer Murders</title>
+    <desc lang="tr">When the annual fair and daredevil riders of the Wall of Death come to Whitcombe Mallet, the owner of an equestrian centre is trampled by his horse.</desc>
+  </programme>
+  <programme start="20261204095000 +0300" stop="20261204104500 +0300" channel="BBCFIRST">
+    <title lang="tr">Midsomer Murders</title>
+    <desc lang="tr">When DCI barnaby and DS Nelson investigate the death of the trampled equestrian centre owner, they unravel a complex feud from the past, where nothing is what it seems.</desc>
+  </programme>
+  <programme start="20261204104500 +0300" stop="20261204115000 +0300" channel="BBCFIRST">
+    <title lang="tr">Death in Paradise</title>
+    <desc lang="tr">DI Goodman investigates when a bride-to-be is killed on the last night of her hen party.</desc>
+  </programme>
+  <programme start="20261204115000 +0300" stop="20261204125500 +0300" channel="BBCFIRST">
+    <title lang="tr">Murdoch Mysteries</title>
+    <desc lang="tr">Ignoring a puzzling break-in at Station 4, Murdoch travels to Buffalo to help Dr. Ogden solve the suspicious death of a young cancer patient at a children&apos;s hospital.</desc>
+  </programme>
+  <programme start="20261204125500 +0300" stop="20261204135000 +0300" channel="BBCFIRST">
+    <title lang="tr">You&apos;re Killing Me</title>
+    <desc lang="tr">A suspect appears impossible to implicate, but investigators suspect the perfect alibi may conceal a carefully planned crime.</desc>
+  </programme>
+  <programme start="20261204135000 +0300" stop="20261204145000 +0300" channel="BBCFIRST">
+    <title lang="tr">Frankie Drake Mysteries</title>
+    <desc lang="tr">In an attempt to solve a seemingly impossible murder that occurred on a movie set, Frankie and Trudy go undercover.</desc>
+  </programme>
+  <programme start="20261204145000 +0300" stop="20261204155000 +0300" channel="BBCFIRST">
+    <title lang="tr">The Chelsea Detective</title>
+    <desc lang="tr">Part 1. A man leaves his post at work and is stabbed in the street. Max and the team investigate who did it and why.</desc>
+  </programme>
+  <programme start="20261204155000 +0300" stop="20261204165000 +0300" channel="BBCFIRST">
+    <title lang="tr">The Chelsea Detective</title>
+    <desc lang="tr">Part 2. A man leaves his post at work and is stabbed in the street. Max and the team investigate who did it and why.</desc>
+  </programme>
+  <programme start="20261204165000 +0300" stop="20261204175000 +0300" channel="BBCFIRST">
+    <title lang="tr">Father Brown</title>
+    <desc lang="tr">Father Brown investigates when a medieval murder is committed at a battle re-enactment.</desc>
+  </programme>
+  <programme start="20261204175000 +0300" stop="20261204185000 +0300" channel="BBCFIRST">
+    <title lang="tr">Father Brown</title>
+    <desc lang="tr">Father Brown investigates when rehearsals for &quot;The Most Perfect Murder&quot; are derailed by a dramatic death.</desc>
+  </programme>
+  <programme start="20261204185000 +0300" stop="20261204195500 +0300" channel="BBCFIRST">
+    <title lang="tr">Death in Paradise</title>
+    <desc lang="tr">DI Poole attends a university reunion, but one of the group is murdered with an ice pick.</desc>
+  </programme>
+  <programme start="20261204195500 +0300" stop="20261204210000 +0300" channel="BBCFIRST">
+    <title lang="tr">Death in Paradise</title>
+    <desc lang="tr">DI Humphrey Goodman and his team are perplexed by the seemingly random killing of a stand-in on a film set and fear the murderer may strike again.</desc>
+  </programme>
+  <programme start="20261204210000 +0300" stop="20261204220000 +0300" channel="BBCFIRST">
+    <title lang="tr">Frankie Drake Mysteries</title>
+    <desc lang="tr">Frankie and Trudy are led into the world of bootlegging after a shooting injures the son of a friend.</desc>
+  </programme>
+  <programme start="20261204220000 +0300" stop="20261204230000 +0300" channel="BBCFIRST">
+    <title lang="tr">Tommy &amp; Tuppence</title>
+    <desc lang="tr">A second death raises the stakes for Tommy and Tuppence, as buried secrets lead them closer to a killer - while an unexpected arrival complicates matters.</desc>
+  </programme>
+  <programme start="20261204230000 +0300" stop="20261204235500 +0300" channel="BBCFIRST">
+    <title lang="tr">Sherlock &amp; Daughter</title>
+    <desc lang="tr">Sherlock and Amelia spot villains around them while Holmes sets up a meeting between Moriarty and the young Australian who&apos;s grown close to Amelia, repaying an old debt to his nemesis.</desc>
+  </programme>
   <programme start="20261128200000 +0300" stop="20261129001500 +0300" channel="KANALD">
     <title lang="tr">Güller Ve Günahlar</title>
     <desc lang="tr">Sonay, İlkim&apos;i kaçırarak Serhat ve Zeynep&apos;i zor bir seçimle karşı karşıya bırakır. Zeynep kendini feda etmeye razıyken Cihan, yeni bir çıkış yolu arar. Serhat ve Zeynep geçmişin hesabını kapatıp temiz bir sayfa açmak ister ancak bu kez karşılarında Kaan vardır.</desc>
@@ -23166,6 +23850,138 @@ Kendi sınıfındaki en korkulan hayvanların en iyi avcı olabilmek için fizik
     <desc lang="tr">Pacific Divide Yürüyüş Yolu&apos;nda kaybolan bir anne ve kızını bulmak için Colter zamanla yarışır.</desc>
   </programme>
   <programme start="20261203231500 +0300" stop="20261204001500 +0300" channel="FX">
+    <title lang="tr">Criminal Minds</title>
+    <desc lang="tr">Seçkin bir FBI ekibi, suçluların zihinlerini analiz ederek karmaşık vakaları çözmek için zamana karşı yarışır.</desc>
+  </programme>
+  <programme start="20261204001500 +0300" stop="20261204010000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204010000 +0300" stop="20261204014500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204014500 +0300" stop="20261204023000 +0300" channel="FX">
+    <title lang="tr">High Potential</title>
+    <desc lang="tr">Gece yarısı yapılan lüks araba soygunu kanlı biter.</desc>
+  </programme>
+  <programme start="20261204023000 +0300" stop="20261204031500 +0300" channel="FX">
+    <title lang="tr">The Veil</title>
+    <desc lang="tr">Bir kadın sakladığı sırla, diğeri gerçeği ortaya çıkarma göreviyle yola çıkar. Güven, ihanet ve tehlike iç içedir.</desc>
+  </programme>
+  <programme start="20261204031500 +0300" stop="20261204040000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261204040000 +0300" stop="20261204044500 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261204044500 +0300" stop="20261204051500 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204051500 +0300" stop="20261204060000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261204060000 +0300" stop="20261204065000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261204065000 +0300" stop="20261204073000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204073000 +0300" stop="20261204081500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204081500 +0300" stop="20261204083500 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204083500 +0300" stop="20261204090000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204090000 +0300" stop="20261204094500 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261204094500 +0300" stop="20261204103500 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261204103500 +0300" stop="20261204112000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204112000 +0300" stop="20261204120500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204120500 +0300" stop="20261204122000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204122000 +0300" stop="20261204125000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204125000 +0300" stop="20261204134000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261204134000 +0300" stop="20261204143000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261204143000 +0300" stop="20261204152000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204152000 +0300" stop="20261204161000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204161000 +0300" stop="20261204163000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204163000 +0300" stop="20261204170000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204170000 +0300" stop="20261204175000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261204175000 +0300" stop="20261204184500 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261204184500 +0300" stop="20261204194000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204194000 +0300" stop="20261204203000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261204203000 +0300" stop="20261204205000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204205000 +0300" stop="20261204213000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261204213000 +0300" stop="20261204222000 +0300" channel="FX">
+    <title lang="tr">Interior Chinatown</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Bir Çin Mahallesi garsonu kendini bir gizemin içinde bulur.</desc>
+  </programme>
+  <programme start="20261204222000 +0300" stop="20261204232000 +0300" channel="FX">
     <title lang="tr">Criminal Minds</title>
     <desc lang="tr">Seçkin bir FBI ekibi, suçluların zihinlerini analiz ederek karmaşık vakaları çözmek için zamana karşı yarışır.</desc>
   </programme>
