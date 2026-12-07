@@ -2109,6 +2109,34 @@
     <title lang="tr">Kuzey Güney</title>
     <desc lang="tr">İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
   </programme>
+  <programme start="20261212061500 +0300" stop="20261212072500 +0300" channel="DSMAX">
+    <title lang="tr">Aşk ve Umut</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261212072500 +0300" stop="20261212095500 +0300" channel="DSMAX">
+    <title lang="tr">Veda Mektubu</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261212095500 +0300" stop="20261212122000 +0300" channel="DSMAX">
+    <title lang="tr">Çatı Katı Aşk</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261212122000 +0300" stop="20261212131500 +0300" channel="DSMAX">
+    <title lang="tr">Sahrap&apos;la Lezzetli Sofralar</title>
+    <desc lang="tr">Lezzetli tarifler ve pratik yemek önerileriyle izleyicilere keyifli ve öğretici bir mutfak deneyimi sunar.</desc>
+  </programme>
+  <programme start="20261212131500 +0300" stop="20261212154500 +0300" channel="DSMAX">
+    <title lang="tr">Aşkın Tarifi</title>
+    <desc lang="tr">Aşkı ve tutkuyu yemekle harmanlayan bir şef, kalbinin tarifini keşfederken duygusal bir yolculuğa çıkar.</desc>
+  </programme>
+  <programme start="20261212154500 +0300" stop="20261212181500 +0300" channel="DSMAX">
+    <title lang="tr">Siyah Beyaz Aşk</title>
+    <desc lang="tr">Zıt karakterlere sahip iki kişinin kesişen hayatları üzerinden gelişen dramatik bir aşk hikâyesi anlatılır.</desc>
+  </programme>
+  <programme start="20261212181500 +0300" stop="20261212224500 +0300" channel="DSMAX">
+    <title lang="tr">Hayatımın Aşkı</title>
+    <desc lang="tr">Beklenmedik bir karşılaşma, iki kişinin kalplerini ve hayatlarını sonsuza dek değiştiren bir aşk hikâyesi başlatır.</desc>
+  </programme>
   <programme start="20261206230000 +0300" stop="20261207000000 +0300" channel="NGEO">
     <title lang="tr">7. Kıta: Antarktika</title>
     <desc lang="tr">-74 derecede sadece 3 dakikadan az bir süre hayatta kalabilirsiniz, vücudunuz günde ortalama 5.000 kalori yakar ve kaynayan su anında buza dönüşür. Saatte 200 metre hızla bir rüzgarda kamyonlar uçar ve uçaklar düşer. Ve %1&apos;den daha az bir nem oranında vücudunuz sadece nefes alıp verirken bile su kaybeder. Burası 7. Kıta: Antarktika, burada bilim adamları, mühendisler, uzmanlar iç içe bir toplumda gezegenimizde belki de kimsenin sürmediği bir yaşam sürüyor.</desc>
@@ -2672,6 +2700,117 @@
   <programme start="20261211230000 +0300" stop="20261212000000 +0300" channel="NGEO">
     <title lang="tr">7. Kıta: Antarktika</title>
     <desc lang="tr">-74 derecede sadece 3 dakikadan az bir süre hayatta kalabilirsiniz, vücudunuz günde ortalama 5.000 kalori yakar ve kaynayan su anında buza dönüşür. Saatte 200 metre hızla bir rüzgarda kamyonlar uçar ve uçaklar düşer. Ve %1&apos;den daha az bir nem oranında vücudunuz sadece nefes alıp verirken bile su kaybeder. Burası 7. Kıta: Antarktika, burada bilim adamları, mühendisler, uzmanlar iç içe bir toplumda gezegenimizde belki de kimsenin sürmediği bir yaşam sürüyor.</desc>
+  </programme>
+  <programme start="20261212000000 +0300" stop="20261212004500 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Miami&apos;den yola çıkıp Dominik Cumhuriyeti&apos;ne giden Fine Air Cargo Flight 101 uçağı kalkışından sadece birkaç dakika sonra yüzlerce tanığın gözü önünde düşer. Soruşturmacılar ne olduğunu anlamaya çalışırken isimsiz bir ipucu onları dava açmaya götürecektir.</desc>
+  </programme>
+  <programme start="20261212004500 +0300" stop="20261212014000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazası Raporu</title>
+    <desc lang="tr">Bükreş&apos;ten havalanmasından yalnızca birkaç dakika sonra, Tarom 371 sefer numaralı uçak, aniden keskin bir şekilde sola çekmeye başlar ve doğal olarak tepetaklak olarak, bir çiftçinin tarlasına çakılır.</desc>
+  </programme>
+  <programme start="20261212014000 +0300" stop="20261212022500 +0300" channel="NGEO">
+    <title lang="tr">Sular Çekilince</title>
+    <desc lang="tr">Sular Çekilince, çığır açan teknolojiler ve nefes kesen fotoğrafçılık ile okyanusun gizemli sırlarını ve kayıp dünyaları ortaya çıkarmak adına okyanusun tıpasını çekmekten ibarettir. Bu seri yeryüzündeki batık şehirleri, gemi enkazlarını ve derinliklerdeki mucizeleri keşfetmemizi sağlayacak. Sular Çekilince 4. Sezonuyla National Geographic&apos;te!</desc>
+  </programme>
+  <programme start="20261212022500 +0300" stop="20261212031000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden İkinci Dünya Savaşı</title>
+    <desc lang="tr">İkinci Dünya Savaşı&apos;nın en çarpıcı hikâyeleri, havadan bir bakış açısıyla yeniden canlandırılıyor. Hitler&apos;in Batı Avrupa&apos;yı hedef alan Blitzkrieg harekâtından Finlandiya ormanlarındaki Kış Savaşı&apos;na, Luftwaffe ile Kraliyet Hava Kuvvetleri arasındaki gökyüzü mücadelesinden Hitler&apos;in savaş gemisi Tirpitz&apos;i batırma operasyonuna uzanan kritik anlar mercek altına alınıyor. Liverpool&apos;un Blitz sırasında yaşadığı dehşet ve Japonya&apos;nın Pearl Harbor&apos;a düzenlediği sürpriz saldırı da savaşın seyrini değiştiren olaylar arasında inceleniyor.</desc>
+  </programme>
+  <programme start="20261212031000 +0300" stop="20261212035500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Her gün binlerce araç dünyanın en zorlu yollarını kat ediyor, ama bazen en beklemediğiniz anda gerçekleşen bir felaket, devasa araçların içine düştüğü akıl almaz durumlar, zamana karşı mücadele ettiğiniz kurtarma çabalarını tam bir cehenneme çevirebilir.</desc>
+  </programme>
+  <programme start="20261212035500 +0300" stop="20261212044000 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Her gün binlerce araç dünyanın en zorlu yollarını kat ediyor, ama bazen en beklemediğiniz anda gerçekleşen bir felaket, devasa araçların içine düştüğü akıl almaz durumlar, zamana karşı mücadele ettiğiniz kurtarma çabalarını tam bir cehenneme çevirebilir.</desc>
+  </programme>
+  <programme start="20261212044000 +0300" stop="20261212052500 +0300" channel="NGEO">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+    <desc lang="tr">Gordon Ramsay, Cajun yemeklerinin sırlarını öğrenmek için Louisiana&apos;ya gidiyor. Ünlü şef Eric Cook ile birlikte hazırlayacakları ziyafet öncesinde, derin bataklıklardan Meksika Körfezi&apos;ne uzanan tehlikeli bir yolculuğa çıkıyor.</desc>
+  </programme>
+  <programme start="20261212052500 +0300" stop="20261212060000 +0300" channel="NGEO">
+    <title lang="tr">Gordon Ramsay ile Rota Dışı</title>
+    <desc lang="tr">Şef Gordon Ramsay&apos;in dünyanın en büyüleyici mutfaklarında ustalaşma arayışı, onu Endonezya&apos;nın Sumatra adasına götürüyor. Endonezya&apos;nın en iyi şeflerinden biri olan William Wongso, birlikte hazırlayacakları ziyafet öncesinde verdiği görevler ile Gordon&apos;ı test ediyor.</desc>
+  </programme>
+  <programme start="20261212060000 +0300" stop="20261212064500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261212064500 +0300" stop="20261212073000 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Otoyol Cehennemi: Norveç, Norveç&apos;teki kamyon ve römorkları buzlu dağ yollarında kurtaran çekici ekiplerini takip eden bir belgesel. Norveç dağlar bölgesi, özellikle kış aylarında, araba probleminiz olursa affetmeyecek bir yer. Kar, sıfırın altındaki dereceler ve soğuk rüzgarların birleşimi, kendi başınıza uzun süre dayanmanızı engelliyor.</desc>
+  </programme>
+  <programme start="20261212073000 +0300" stop="20261212081500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Her gün binlerce araç dünyanın en zorlu yollarını kat ediyor, ama bazen en beklemediğiniz anda gerçekleşen bir felaket, devasa araçların içine düştüğü akıl almaz durumlar, zamana karşı mücadele ettiğiniz kurtarma çabalarını tam bir cehenneme çevirebilir.</desc>
+  </programme>
+  <programme start="20261212081500 +0300" stop="20261212090000 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Her gün binlerce araç dünyanın en zorlu yollarını kat ediyor, ama bazen en beklemediğiniz anda gerçekleşen bir felaket, devasa araçların içine düştüğü akıl almaz durumlar, zamana karşı mücadele ettiğiniz kurtarma çabalarını tam bir cehenneme çevirebilir.</desc>
+  </programme>
+  <programme start="20261212090000 +0300" stop="20261212094500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Her gün binlerce araç dünyanın en zorlu yollarını kat ediyor, ama bazen en beklemediğiniz anda gerçekleşen bir felaket, devasa araçların içine düştüğü akıl almaz durumlar, zamana karşı mücadele ettiğiniz kurtarma çabalarını tam bir cehenneme çevirebilir.</desc>
+  </programme>
+  <programme start="20261212094500 +0300" stop="20261212104000 +0300" channel="NGEO">
+    <title lang="tr">Eva Zu Beck İle Süper Yetenekler</title>
+    <desc lang="tr">Maceracı ve YouTuber Eva zu Beck, insan zihninin ve bedeninin sınırlarını zorlayan sıra dışı yeteneklere sahip insanları bulmak için dünyanın en ücra köşelerine seyahat ediyor. Meksika&apos;daki Bakır Kanyonu&apos;na uzanarak Rarámuri halkının zorlu arazilerde maraton koşma ustalığını öğreniyor; Tanzanya&apos;daki son avcı-toplayıcı topluluklardan Hadzabeler ile avlanıp hayatta kalma mücadelesi veriyor. Brezilya Amazonları&apos;nın derinliklerinde Matis yerlilerinden harita ve GPS olmadan sık ormanlarda yön bulma tekniklerini öğrenirken, Kilimanjaro Dağı&apos;nın hamallarından ise Afrika&apos;nın en yüksek zirvesine ağır yükleri taşımanın sırlarını keşfediyor.</desc>
+  </programme>
+  <programme start="20261212104000 +0300" stop="20261212113500 +0300" channel="NGEO">
+    <title lang="tr">Otoyol Cehennemi: Norveç</title>
+    <desc lang="tr">Zorlu bir sezon, Norveç&apos;in yollarını açık tutmak için mücadele eden buzlu yol kurtarma ekiplerini sınırlarına kadar zorluyor. Güneydeki dağlardan kuzeyin vahşi doğasına uzanan bölgede kış giderek daha öngörülemez hale gelirken kar fırtınalarını ani sıcaklık değişimleri, heyelanlar, kaya düşmeleri ve ölümcül rüzgârlar takip ediyor. Kurtarma ekiplerinin liderleri Thord, Bjoern ve Jo Roger, benzeri görülmemiş doğal afetler ve giderek artan taleple mücadele ediyor. Yeni nesil genç kurtarmacılar, komşu ekiplerle iş birlikleri ve yeni teknolojiler ise en zorlu operasyonlarda her zamankinden daha büyük önem taşıyor.</desc>
+  </programme>
+  <programme start="20261212113500 +0300" stop="20261212123000 +0300" channel="NGEO">
+    <title lang="tr">Uçak Kazalarının İzinde</title>
+    <desc lang="tr">Havacılık tarihinin en çarpıcı kazaları ve tehlikeli uçuşları mercek altına alınıyor. Uzman analizleri, kara kutu verileri ve kazadan kurtulanların anlatımlarıyla uçuşların son anları adım adım yeniden oluşturuluyor. Deneyimli pilotlardan oluşan bir ekip, gelişmiş uçuş simülasyonlarıyla olayları yeniden canlandırarak neyin yanlış gittiğini, nelerin farklı yapılabileceğini ve bu olaylardan çıkarılan derslerin havacılık güvenliğini nasıl değiştirdiğini ortaya koyuyor.</desc>
+  </programme>
+  <programme start="20261212123000 +0300" stop="20261212132500 +0300" channel="NGEO">
+    <title lang="tr">Antik Yapıların Sırları</title>
+    <desc lang="tr">Dünyanın dört bir yanında antik medeniyetler hayranlık uyandıran anıtlar inşa etti ve bu yapılar bugün hâlâ önemli soruları gündeme getiriyor. Keltler, Newgrange&apos;i yıkıcı sel felaketlerine dayanacak şekilde nasıl inşa etti? El Castillo gibi Maya piramitleri gelişmiş astronomi bilgisini mi barındırıyor? Chand Baori&apos;nin büyüleyici geometrisi insan anlayışının ötesinde etkiler mi gösteriyor?
+Roma&apos;daki Kolezyum&apos;dan Angkor Wat&apos;ın parıldayan havuzlarına, Sri Lanka&apos;daki bir yanardağın tepesindeki kaleden Paskalya Adası&apos;nın dev moai heykellerine ve Çin Seddi&apos;ne uzanan bir yolculuğa çıkıyoruz. Arkeolojik keşifler ve ileri teknolojiler sayesinde bu yapıların içindeki sırları ortaya çıkarıyor; bu dehanın yalnızca insan yaratıcılığının ürünü mü yoksa çok daha gizemli bir şeyin sonucu mu olduğunu inceliyoruz.</desc>
+  </programme>
+  <programme start="20261212132500 +0300" stop="20261212142000 +0300" channel="NGEO">
+    <title lang="tr">Antik Yapıların Sırları</title>
+    <desc lang="tr">Dünyanın dört bir yanında antik medeniyetler hayranlık uyandıran anıtlar inşa etti ve bu yapılar bugün hâlâ önemli soruları gündeme getiriyor. Keltler, Newgrange&apos;i yıkıcı sel felaketlerine dayanacak şekilde nasıl inşa etti? El Castillo gibi Maya piramitleri gelişmiş astronomi bilgisini mi barındırıyor? Chand Baori&apos;nin büyüleyici geometrisi insan anlayışının ötesinde etkiler mi gösteriyor?
+Roma&apos;daki Kolezyum&apos;dan Angkor Wat&apos;ın parıldayan havuzlarına, Sri Lanka&apos;daki bir yanardağın tepesindeki kaleden Paskalya Adası&apos;nın dev moai heykellerine ve Çin Seddi&apos;ne uzanan bir yolculuğa çıkıyoruz. Arkeolojik keşifler ve ileri teknolojiler sayesinde bu yapıların içindeki sırları ortaya çıkarıyor; bu dehanın yalnızca insan yaratıcılığının ürünü mü yoksa çok daha gizemli bir şeyin sonucu mu olduğunu inceliyoruz.</desc>
+  </programme>
+  <programme start="20261212142000 +0300" stop="20261212151500 +0300" channel="NGEO">
+    <title lang="tr">Antik Yapıların Sırları</title>
+    <desc lang="tr">Dünyanın dört bir yanında antik medeniyetler hayranlık uyandıran anıtlar inşa etti ve bu yapılar bugün hâlâ önemli soruları gündeme getiriyor. Keltler, Newgrange&apos;i yıkıcı sel felaketlerine dayanacak şekilde nasıl inşa etti? El Castillo gibi Maya piramitleri gelişmiş astronomi bilgisini mi barındırıyor? Chand Baori&apos;nin büyüleyici geometrisi insan anlayışının ötesinde etkiler mi gösteriyor?
+Roma&apos;daki Kolezyum&apos;dan Angkor Wat&apos;ın parıldayan havuzlarına, Sri Lanka&apos;daki bir yanardağın tepesindeki kaleden Paskalya Adası&apos;nın dev moai heykellerine ve Çin Seddi&apos;ne uzanan bir yolculuğa çıkıyoruz. Arkeolojik keşifler ve ileri teknolojiler sayesinde bu yapıların içindeki sırları ortaya çıkarıyor; bu dehanın yalnızca insan yaratıcılığının ürünü mü yoksa çok daha gizemli bir şeyin sonucu mu olduğunu inceliyoruz.</desc>
+  </programme>
+  <programme start="20261212151500 +0300" stop="20261212161000 +0300" channel="NGEO">
+    <title lang="tr">Kuzeyin Kahramanları</title>
+    <desc lang="tr">Kuzeyin Kahramanları, Yukon&apos;un acımasız doğasında görev yapan ilk müdahale ekiplerinin zorlu mücadelesini konu alıyor. Çığlar, yangınlar, ani seller ve vahşi doğa tehditleriyle karşı karşıya kalan ekipler; sınırlı imkânlar, aşırı soğuklar ve uçsuz bucaksız mesafeler arasında hayat kurtarmak için her şeyi göze alıyor.</desc>
+  </programme>
+  <programme start="20261212161000 +0300" stop="20261212170500 +0300" channel="NGEO">
+    <title lang="tr">UFO: Bilinmeyene Doğru</title>
+    <desc lang="tr">UFO gözlemlerine ilişkin hükümet araştırmaları şimdiye kadar yıllarca sessizlik içinde gizlendi. UFO&apos;lar hakkındaki gerçeği araştırmak için kullanılan son teknolojiyi ve bilimsel çabaları keşfediyoruz.</desc>
+  </programme>
+  <programme start="20261212170500 +0300" stop="20261212180000 +0300" channel="NGEO">
+    <title lang="tr">Antoni Porowski İle Köklerin İzinde</title>
+    <desc lang="tr">Antoni Porowski, maceracı ruhu ve mutfak uzmanlığıyla ünlü konuklarıyla birlikte uluslararası bir yolculuğa çıkıyor. Bu yolculukta, konuklarının aile kökenlerini ve tarihsel geçmişlerini yeniden keşfederken, geleneksel tariflere modern bir dokunuş katıyor.</desc>
+  </programme>
+  <programme start="20261212180000 +0300" stop="20261212190000 +0300" channel="NGEO">
+    <title lang="tr">Pozitif Enerji</title>
+    <desc lang="tr">Bu seride Dallas Campbell ve Kari Byron, bir yandan geleceğe doğru yol alırken diğer yandan dünyamızı enerji açısından güçlendirmek için yeni yollar arayan yenilikçilerin izini sürüyorlar. Dünya büyük bir zorlukla karşı karşıya: Günümüzde bir düğmeye basarak kolaylıkla enerjiye ulaşabiliyoruz ve hızlı arabalardan vazgeçemiyoruz. Ancak gelecekte gezegenimize zarar vermeden bu ihtiyaçlarımızı nasıl karşılayacağız? Sunucularımız, büyük ve küçük ölçekli projeleri açığa çıkaracak ve yeni bir enerji devrimi yaratmaya yardımcı olmaya çalışacaklar.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212200000 +0300" channel="NGEO">
+    <title lang="tr">Oklahoma City Saldırısı: Amerika&apos;da Bir Gün</title>
+    <desc lang="tr">19 Nisan 1995&apos;te Oklahoma City, ABD tarihinin en yıkıcı terör saldırılarından biriyle sarsıldı. Alfred P. Murrah Federal Binası&apos;na yapılan saldırı 168 can aldı, yüzlerce kişiyi yaraladı ve tüm ülkeyi derinden etkiledi. Saldırının 30. yılında, Oklahoma City Saldırısı: Amerika&apos;da Bir Gün belgesel serisi, o kara günü bizzat yaşayanların gözünden aktarıyor. Hayatta kalanlar, ilk müdahale ekipleri ve bölge sakinleri, acı, kayıp ve cesaret dolu hikâyelerini paylaşıyor.</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212210000 +0300" channel="NGEO">
+    <title lang="tr">Mısır Mezarlarının Peşinde</title>
+    <desc lang="tr">Mısır&apos;da arkeologlar, antik uygarlığın hâlâ çözülemeyen gizemlerini ortaya çıkarmak için çalışmalarını sürdürüyor. Ekipler, Tutankhamun&apos;un mezarının kayıp parçalarının izini sürüyor, 4.500 yıllık çökmüş bir piramidin içinde kazı yapıyor ve Kleopatra döneminden kalma mezarlarla tapınakları araştırıyor. Çarpıcı yeni keşifler, antik firavunların gücüne ve yaşadıkları dünyanın sırlarına ışık tutuyor.</desc>
+  </programme>
+  <programme start="20261212210000 +0300" stop="20261212220000 +0300" channel="NGEO">
+    <title lang="tr">Saklı Şehirlerin İzinde</title>
+    <desc lang="tr">Modern şehirlerin altındaki gizli dünyaları keşfediyoruz. Hayatta kalma, ritüel ve hayal gücüyle şekillenen bu alanlar, her şehrin keşfedilmeyi bekleyen bir yüzü olduğunu bize gösteriyor.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212230000 +0300" channel="NGEO">
+    <title lang="tr">Gökyüzünden İkinci Dünya Savaşı</title>
+    <desc lang="tr">İkinci Dünya Savaşı&apos;nın en çarpıcı hikâyeleri, havadan bir bakış açısıyla yeniden canlandırılıyor. Hitler&apos;in Batı Avrupa&apos;yı hedef alan Blitzkrieg harekâtından Finlandiya ormanlarındaki Kış Savaşı&apos;na, Luftwaffe ile Kraliyet Hava Kuvvetleri arasındaki gökyüzü mücadelesinden Hitler&apos;in savaş gemisi Tirpitz&apos;i batırma operasyonuna uzanan kritik anlar mercek altına alınıyor. Liverpool&apos;un Blitz sırasında yaşadığı dehşet ve Japonya&apos;nın Pearl Harbor&apos;a düzenlediği sürpriz saldırı da savaşın seyrini değiştiren olaylar arasında inceleniyor.</desc>
   </programme>
   <programme start="20261206234500 +0300" stop="20261207003500 +0300" channel="NGWILD">
     <title lang="tr">Yetenekli Dr. Pol</title>
@@ -3300,6 +3439,118 @@
   <programme start="20261211234500 +0300" stop="20261212003500 +0300" channel="NGWILD">
     <title lang="tr">Yetenekli Dr. Pol</title>
     <desc lang="tr">Yetenekli Dr. Pol&apos;un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
+  </programme>
+  <programme start="20261212003500 +0300" stop="20261212012500 +0300" channel="NGWILD">
+    <title lang="tr">Yetenekli Dr. Pol</title>
+    <desc lang="tr">Yetenekli Dr. Pol&apos;un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
+  </programme>
+  <programme start="20261212012500 +0300" stop="20261212021000 +0300" channel="NGWILD">
+    <title lang="tr">Afrika: Vahşi Yuvamız</title>
+    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
+  </programme>
+  <programme start="20261212021000 +0300" stop="20261212025500 +0300" channel="NGWILD">
+    <title lang="tr">Avrupa&apos;nın Vahşi Harikaları</title>
+    <desc lang="tr">Svalbard&apos;ın buz çölünden Akdeniz&apos;e uzanan bu 6 bölümlük seri, Avrupa&apos;nın en önemli habitatlarını ve balinalardan kartallara, nadir leoparlara kadar eşsiz canlılarını keşfe çıkıyor.</desc>
+  </programme>
+  <programme start="20261212025500 +0300" stop="20261212034000 +0300" channel="NGWILD">
+    <title lang="tr">Afrika: Vahşi Yuvamız</title>
+    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
+  </programme>
+  <programme start="20261212034000 +0300" stop="20261212043000 +0300" channel="NGWILD">
+    <title lang="tr">Safarinin Gizli Dünyası</title>
+    <desc lang="tr">En iyi safari gözlemleri tek bir yerde bir araya geliyor! Orada bulunmaya en yakın olacağınız bu deneyimde; destansı karşılaşmalar, büyüleyici canlı davranışları ve uzman bir rehberden edineceğiniz etkileyici bilgilerle hayatınızın safarisine hazır olun. En yüksek puanlı yaban hayatı anları, gerçekçi bir safari turu formatında sunuluyor. Gözlerinizi dört açın; çünkü Afrika çalılarında en beklenmedik anlar her zaman hemen köşenin ardındadır!</desc>
+  </programme>
+  <programme start="20261212043000 +0300" stop="20261212051500 +0300" channel="NGWILD">
+    <title lang="tr">Safarinin Gizli Dünyası</title>
+    <desc lang="tr">En iyi safari gözlemleri tek bir yerde bir araya geliyor! Orada bulunmaya en yakın olacağınız bu deneyimde; destansı karşılaşmalar, büyüleyici canlı davranışları ve uzman bir rehberden edineceğiniz etkileyici bilgilerle hayatınızın safarisine hazır olun. En yüksek puanlı yaban hayatı anları, gerçekçi bir safari turu formatında sunuluyor. Gözlerinizi dört açın; çünkü Afrika çalılarında en beklenmedik anlar her zaman hemen köşenin ardındadır!</desc>
+  </programme>
+  <programme start="20261212051500 +0300" stop="20261212060000 +0300" channel="NGWILD">
+    <title lang="tr">Safarinin Gizli Dünyası</title>
+    <desc lang="tr">En iyi safari gözlemleri tek bir yerde bir araya geliyor! Orada bulunmaya en yakın olacağınız bu deneyimde; destansı karşılaşmalar, büyüleyici canlı davranışları ve uzman bir rehberden edineceğiniz etkileyici bilgilerle hayatınızın safarisine hazır olun. En yüksek puanlı yaban hayatı anları, gerçekçi bir safari turu formatında sunuluyor. Gözlerinizi dört açın; çünkü Afrika çalılarında en beklenmedik anlar her zaman hemen köşenin ardındadır!</desc>
+  </programme>
+  <programme start="20261212060000 +0300" stop="20261212064500 +0300" channel="NGWILD">
+    <title lang="tr">Safarinin Gizli Dünyası</title>
+    <desc lang="tr">En iyi safari gözlemleri tek bir yerde bir araya geliyor! Orada bulunmaya en yakın olacağınız bu deneyimde; destansı karşılaşmalar, büyüleyici canlı davranışları ve uzman bir rehberden edineceğiniz etkileyici bilgilerle hayatınızın safarisine hazır olun. En yüksek puanlı yaban hayatı anları, gerçekçi bir safari turu formatında sunuluyor. Gözlerinizi dört açın; çünkü Afrika çalılarında en beklenmedik anlar her zaman hemen köşenin ardındadır!</desc>
+  </programme>
+  <programme start="20261212064500 +0300" stop="20261212073000 +0300" channel="NGWILD">
+    <title lang="tr">Afrika: Vahşi Yuvamız</title>
+    <desc lang="tr">Afrika gibisi yoktur. Dünyanın en büyük sıcak çölüne, en derin nehrine ve engin savanlarına ev sahipliği yapan bu muazzam kıtanın en ücra köşelerine doğru bir yolculuğa çıkın; keşfedilmemiş dünyaları görün, bilim dünyası için yeni canlılarla tanışın ve bu dinamik toprakların her birinin, burayı ev olarak adlandıran tüm canlıların hayatını nasıl şekillendirdiğini keşfedin.</desc>
+  </programme>
+  <programme start="20261212073000 +0300" stop="20261212075500 +0300" channel="NGWILD">
+    <title lang="tr">Yetenekli Dr. Pol&apos;ün Çiftliği</title>
+    <desc lang="tr">Dr. Pol ve oğlu Charles&apos;ın öncülüğünde Pol ailesinin üç nesli, hayvan sever imparatorluğunu büyütmek ve iddialı yeni bir projeyi üstlenmek için güçlerini birleştiriyor: 350 dönümlük gelişmemiş araziyi tamamen işlevsel bir aile çiftliğine dönüştürmek!</desc>
+  </programme>
+  <programme start="20261212075500 +0300" stop="20261212084500 +0300" channel="NGWILD">
+    <title lang="tr">Kışın Gizli Harikaları</title>
+    <desc lang="tr">Kışın vahşi koşulları, Asya&apos;nın vahşi yaşamı için nihai sınavdır. Bahara kadar sadece en dirençli ve en becerikli hayvanlar hayatta kalır.</desc>
+  </programme>
+  <programme start="20261212084500 +0300" stop="20261212093000 +0300" channel="NGWILD">
+    <title lang="tr">Güneyin Minik Yavruları</title>
+    <desc lang="tr">Avustralya&apos;nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
+  </programme>
+  <programme start="20261212093000 +0300" stop="20261212102000 +0300" channel="NGWILD">
+    <title lang="tr">Karda Hayatta Kalmak</title>
+    <desc lang="tr">Karda Hayatta Kalmak, kış uykusuna yatmadan veya göç etmeden dondurucu soğuklara direnen hayvanların yaşamını konu alıyor. Almanya&apos;nın yüksek kesimlerinde değişen kış koşulları, yaban hayatını zorlu bir mücadeleye sürüklüyor. Sincaplar yiyecek depolarken, kızıl geyikler metabolizmalarını yavaşlatıyor, kuşlar ise buz gibi sularda avlanıyor. Belgesel, hayvanların sert kış koşullarına uyum sağlamak için geliştirdiği olağanüstü hayatta kalma stratejilerini gözler önüne seriyor.</desc>
+  </programme>
+  <programme start="20261212102000 +0300" stop="20261212111000 +0300" channel="NGWILD">
+    <title lang="tr">Kışın Gizli Harikaları</title>
+    <desc lang="tr">Kışın vahşi koşulları, Asya&apos;nın vahşi yaşamı için nihai sınavdır. Bahara kadar sadece en dirençli ve en becerikli hayvanlar hayatta kalır.</desc>
+  </programme>
+  <programme start="20261212111000 +0300" stop="20261212120000 +0300" channel="NGWILD">
+    <title lang="tr">Güneyin Minik Yavruları</title>
+    <desc lang="tr">Avustralya&apos;nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
+  </programme>
+  <programme start="20261212120000 +0300" stop="20261212125000 +0300" channel="NGWILD">
+    <title lang="tr">Güneyin Minik Yavruları</title>
+    <desc lang="tr">Avustralya&apos;nın en dikkat çekici yavru hayvanlarıyla tanışmak için unutulmaz bir yolculuğa çıkın. Ormanlardaki koala yavrularından sulardaki timsah yavrularına, taşradaki kanguru yavrularından kıyılardaki kambur balina yavrularına uzanan bu yolculukta her bölüm, vahşi doğada büyümenin zorluklarını, maceralarını ve önemli dönüm noktalarını takip ediyor.</desc>
+  </programme>
+  <programme start="20261212125000 +0300" stop="20261212134000 +0300" channel="NGWILD">
+    <title lang="tr">Yetenekli Dr. Pol</title>
+    <desc lang="tr">Yetenekli Dr. Pol&apos;un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
+  </programme>
+  <programme start="20261212134000 +0300" stop="20261212143000 +0300" channel="NGWILD">
+    <title lang="tr">Yetenekli Dr. Pol</title>
+    <desc lang="tr">Yetenekli Dr. Pol&apos;un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
+  </programme>
+  <programme start="20261212143000 +0300" stop="20261212152000 +0300" channel="NGWILD">
+    <title lang="tr">Yetenekli Dr. Pol</title>
+    <desc lang="tr">Yetenekli Dr. Pol&apos;un bu sezonunda doktorlar, kritik klinik ziyaretlerine ve acil çiftlik aramalarına yetişebilmek için sürekli yarış halindeler. Pol ve ekibi, orta Michigan bölgesinde haftada yedi gün çalışırken sizler de bu vahşi yolculuğa ortak olun!</desc>
+  </programme>
+  <programme start="20261212152000 +0300" stop="20261212161500 +0300" channel="NGWILD">
+    <title lang="tr">Vahşi Karpatlar</title>
+    <desc lang="tr">Avrupa&apos;daki yaban hayatı daha önce hiç olmadığı kadar tehdit altında; ancak Karpat Dağları bu canlılar için son büyük sığınak olmuş durumda. Avrupa&apos;nın en geniş bakir ormanlarına ve kıtanın en büyük ayı, kurt ve vaşak nüfusuna ev sahipliği yapan Karpatlar, biyoçeşitliliğin en güçlü kalesidir. Bir yıl boyunca bu olağanüstü canlıların yaşamlarını takip ederek her bir türün geniş ekosisteme nasıl bağlı olduğunu keşfedin. Birlikte biyoçeşitliliği koruyan, karbon depolayan ve yaşam kaynağı olan suyu muhafaza eden bir coğrafyayı ayakta tutan bu türler; Karpatlar&apos;ı Avrupa&apos;nın en hayati doğal hazinelerinden biri haline getiriyor.</desc>
+  </programme>
+  <programme start="20261212161500 +0300" stop="20261212171000 +0300" channel="NGWILD">
+    <title lang="tr">Kışın Gizli Harikaları</title>
+    <desc lang="tr">Amerika kıtasının sert koşulları canlıların sınırlarını zorlar. Sadece en zor koşullara uyum sağlayabilenler ve becerikli olanlar hayatta kalır.</desc>
+  </programme>
+  <programme start="20261212171000 +0300" stop="20261212180500 +0300" channel="NGWILD">
+    <title lang="tr">Kışın Gizli Harikaları</title>
+    <desc lang="tr">Kışın vahşi koşulları, Asya&apos;nın vahşi yaşamı için nihai sınavdır. Bahara kadar sadece en dirençli ve en becerikli hayvanlar hayatta kalır.</desc>
+  </programme>
+  <programme start="20261212180500 +0300" stop="20261212190000 +0300" channel="NGWILD">
+    <title lang="tr">Kışın Gizli Harikaları</title>
+    <desc lang="tr">Avrupa&apos;da kış vakti, sıcaklıkların eksi 40 dereceye kadar düştüğü oluyor; vahşi yaşam en zor koşullarına ulaşıyor. Buradaki hayvanların iki seçeceği var; uyum sağlamak veya ölmek.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212200000 +0300" channel="NGWILD">
+    <title lang="tr">Avrupa&apos;nın Vahşi Doğası Özel</title>
+    <desc lang="tr">Avrupa&apos;nın doğal güzellikleri, zengin biyolojik çeşitliliği ve eşsiz ekosistemleri arasında capcanlı bir yolculuğa çıkıyoruz.</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212210000 +0300" channel="NGWILD">
+    <title lang="tr">Kutup&apos;ta Hayatta Kalmak</title>
+    <desc lang="tr">Kanada Arktik Bölgesi&apos;nde uzun ve karanlık kış sona erip deniz buzları erimeye başladığında, yaban hayatı yeniden hareketleniyor. Kutup ayıları, kutup tilkileri, kurtlar ve oburlar, buzulları ya da dev karibu sürülerini takip ederek kuzeye doğru yolculuğa hazırlanıyor.</desc>
+  </programme>
+  <programme start="20261212210000 +0300" stop="20261212220000 +0300" channel="NGWILD">
+    <title lang="tr">Vahşi Laponya</title>
+    <desc lang="tr">Kuzeyin sert doğasında hayatta kalma mücadelesi veren yaban hayatını etkileyici ve çarpıcı görüntülerle ekrana taşıyor.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212225000 +0300" channel="NGWILD">
+    <title lang="tr">Karda Hayatta Kalmak</title>
+    <desc lang="tr">Karda Hayatta Kalmak, kış uykusuna yatmadan veya göç etmeden dondurucu soğuklara direnen hayvanların yaşamını konu alıyor. Almanya&apos;nın yüksek kesimlerinde değişen kış koşulları, yaban hayatını zorlu bir mücadeleye sürüklüyor. Sincaplar yiyecek depolarken, kızıl geyikler metabolizmalarını yavaşlatıyor, kuşlar ise buz gibi sularda avlanıyor. Belgesel, hayvanların sert kış koşullarına uyum sağlamak için geliştirdiği olağanüstü hayatta kalma stratejilerini gözler önüne seriyor.</desc>
+  </programme>
+  <programme start="20261212225000 +0300" stop="20261212234500 +0300" channel="NGWILD">
+    <title lang="tr">Kutup&apos;ta Hayatta Kalmak</title>
+    <desc lang="tr">Kanada Arktik Bölgesi&apos;nde uzun ve karanlık kış sona erip deniz buzları erimeye başladığında, yaban hayatı yeniden hareketleniyor. Kutup ayıları, kutup tilkileri, kurtlar ve oburlar, buzulları ya da dev karibu sürülerini takip ederek kuzeye doğru yolculuğa hazırlanıyor.</desc>
   </programme>
   <programme start="20261206233000 +0300" stop="20261207003000 +0300" channel="COSMO">
     <title lang="tr">Us</title>
@@ -4205,6 +4456,186 @@
     <title lang="tr">Sessiz Tanık</title>
     <desc lang="tr">Nikki, Jack, Thomas ve Clarissa bayram kutlamalarına hazırlanırken, bir aile evindeki trajedi için acil çağrı alırlar.</desc>
   </programme>
+  <programme start="20261212003000 +0300" stop="20261212013000 +0300" channel="COSMO">
+    <title lang="tr">Karındeşen Sokağı</title>
+    <desc lang="tr">Genç bir kadın zalimce öldürülmüş bulunur. H Biriminin bir zamanlar patronu olan Abberline Jack&apos;in döndüğüne inanır.</desc>
+  </programme>
+  <programme start="20261212013000 +0300" stop="20261212023000 +0300" channel="COSMO">
+    <title lang="tr">Call the Midwife</title>
+    <desc lang="tr">1958&apos;de Jenny&apos;nin doğum günü kutlamaları, istismarcı bir evliliğe mahkûm bir hastayla ilgilenmek üzere görevlendirilmesiyle yarıda kalır. Bu sırada Trixie ve Rahibe Evangelina, kaptanın kızının doğumuna yardımcı olmak için İsveç bandıralı bir yük gemisine gider.</desc>
+  </programme>
+  <programme start="20261212023000 +0300" stop="20261212033000 +0300" channel="COSMO">
+    <title lang="tr">Kutuplar Atlası</title>
+    <desc lang="tr">Donmuş gezegenimiz değişiyor. Bu son bölümde, hayatlarını bu değişikliklerin sadece hayvanlar ve orada yaşayan insanlar için değil, bir bütün olarak gezegen için ne anlama geldiğini anlamaya adayan bilim insanlarıyla tanışıyoruz.</desc>
+  </programme>
+  <programme start="20261212033000 +0300" stop="20261212043000 +0300" channel="COSMO">
+    <title lang="tr">Wim Hof ile Soğuğa Karşı</title>
+    <desc lang="tr">Ünlüler, donmuş bir şelalenin yüzlerce metre üzerinde asılı dar bir kirişte yoga hareketlerini yaparken soğukkanlılıklarını korumaya çalışır. Ardından şimdiye kadarki en korkutucu görevleri olan buz tutmuş gölün altında yüzmeyi denerler.</desc>
+  </programme>
+  <programme start="20261212043000 +0300" stop="20261212053000 +0300" channel="COSMO">
+    <title lang="tr">Kadim Güçler</title>
+    <desc lang="tr">Öngörülemez bir dünyada kadim güçlerimiz, güçlerini göstermek ve halklarını korumak için toplumlarının temellerini atmalıdır. Zafere giden yolu kim inşa edecek?</desc>
+  </programme>
+  <programme start="20261212053000 +0300" stop="20261212054500 +0300" channel="COSMO">
+    <title lang="tr">Andy&apos;nin Safari Maceraları</title>
+    <desc lang="tr">Andy bir ipek maymun ailesinin fotoğraflarını çekmek için safari aracıyla Brezilya&apos;ya gider.</desc>
+  </programme>
+  <programme start="20261212054500 +0300" stop="20261212060000 +0300" channel="COSMO">
+    <title lang="tr">Andy&apos;nin Safari Maceraları</title>
+    <desc lang="tr">Andy, bir ağaç kurdu ve en sevdiği yiyeceğini bulmaya Borneo&apos;nun yağmur ormanlarına doğru yola çıkar.</desc>
+  </programme>
+  <programme start="20261212060000 +0300" stop="20261212060500 +0300" channel="COSMO">
+    <title lang="tr">Yakka Dee</title>
+    <desc lang="tr">Dee bir arkadaşını bezelye demeye teşvik eder ve fırtına gibi bir kelime macerasına atılırız.</desc>
+  </programme>
+  <programme start="20261212060500 +0300" stop="20261212061000 +0300" channel="COSMO">
+    <title lang="tr">Yakka Dee</title>
+    <desc lang="tr">Dee bir arkadaşını şapka demeye teşvik eder ve fırtına gibi bir kelime macerasına atılırız.</desc>
+  </programme>
+  <programme start="20261212061000 +0300" stop="20261212061500 +0300" channel="COSMO">
+    <title lang="tr">Yakka Dee</title>
+    <desc lang="tr">Dee bir arkadaşını solucan demeye teşvik eder ve fırtına gibi bir kelime macerasına atılırız.</desc>
+  </programme>
+  <programme start="20261212061500 +0300" stop="20261212062000 +0300" channel="COSMO">
+    <title lang="tr">Yakka Dee</title>
+    <desc lang="tr">Dee bir arkadaşını tekne demeye teşvik eder ve fırtına gibi bir kelime macerasına atılırız.</desc>
+  </programme>
+  <programme start="20261212062000 +0300" stop="20261212063000 +0300" channel="COSMO">
+    <title lang="tr">Yakka Dee</title>
+    <desc lang="tr">Dee bir arkadaşını ev demeye teşvik eder ve fırtına gibi bir kelime macerasına atılırız.</desc>
+  </programme>
+  <programme start="20261212063000 +0300" stop="20261212063500 +0300" channel="COSMO">
+    <title lang="tr">Dog Kitapları Sever</title>
+    <desc lang="tr">Pug, kitapçının çatısında gece gökyüzüne bakarken yıldızlara yakın olmak ister. Yolculukları sırasında onları uzay gemisine götüren Büyükanne Pug ile karşılaşırlar. Birçok gökada ve kayan yıldız gördükten sonra dünyaya geri dönerler.</desc>
+  </programme>
+  <programme start="20261212063500 +0300" stop="20261212064500 +0300" channel="COSMO">
+    <title lang="tr">Dog Kitapları Sever</title>
+    <desc lang="tr">Dog büyük bir macera yaşamak ister ve Pug&apos;la birkaç farklı hikayeyi ziyaret ederler. Her yeni hikayeye vardıklarında, çeşitli karakterler tarafından kovalandıklarını fark ederler. Bayan Honey Bunny kovalayanların hepsini kovalayarak imdatlarına yetişir.</desc>
+  </programme>
+  <programme start="20261212064500 +0300" stop="20261212065000 +0300" channel="COSMO">
+    <title lang="tr">Dog Kitapları Sever</title>
+    <desc lang="tr">Pug kaykayında dengede durmak için yardıma ihtiyaç duyar. O ve Dog geldikleri sirkte Büyük Splendina ile tanışırlar. Splendina trapeze binemeyeceğine inanmaktadır fakat Dog&apos;u düşmekten kurtarır ve Pug&apos;ın ip üstündeki yürüyüşünü tamamlamasına yardım eder.</desc>
+  </programme>
+  <programme start="20261212065000 +0300" stop="20261212070000 +0300" channel="COSMO">
+    <title lang="tr">Dog Kitapları Sever</title>
+    <desc lang="tr">Pug bir dünya rekoru kırmak ister. Dog, Kuzey Kutbuna gitmelerini önerir, böylece Pug kutba ulaşan ilk buldog köpeği olacaktır.</desc>
+  </programme>
+  <programme start="20261212070000 +0300" stop="20261212071000 +0300" channel="COSMO">
+    <title lang="tr">JoJo ve Büyükanne Gran</title>
+    <desc lang="tr">JoJo, parkta bisiklet sürerken Büyükanne Gran&apos;in de ona katılmasını ister. Bunun üzerine Büyükanne Gran eski bisikletini tamir etmeye karar verir. İyi bir temizlik ve onarımdan sonra Büyükanne Gran de bisiklete binmeye hazırdır!</desc>
+  </programme>
+  <programme start="20261212071000 +0300" stop="20261212073000 +0300" channel="COSMO">
+    <title lang="tr">JoJo ve Büyükanne Gran</title>
+    <desc lang="tr">JoJo&apos;nun doğa defterini tamamlamak için farklı renkli yapraklar bulması gerekir ancak yeşil bir yaprak bulamaz. Neyse ki, Büyükanne Gran&apos;in özel bir yaprak baskısı planı var!</desc>
+  </programme>
+  <programme start="20261212073000 +0300" stop="20261212073500 +0300" channel="COSMO">
+    <title lang="tr">Hey Duggee</title>
+    <desc lang="tr">Sincaplar tavan arasında keşif yaparken eski bir kaset bulur ve rozetlerini kazanırken yaşadıkları tüm mutlu anıları hatırlatması için Duggee&apos;ye bir karışık kaset yapmaya karar verirler.</desc>
+  </programme>
+  <programme start="20261212073500 +0300" stop="20261212074500 +0300" channel="COSMO">
+    <title lang="tr">Hey Duggee</title>
+    <desc lang="tr">Duggee meyveli süt yapıyor. Sincaplar tadının lezzetli mi, berbat mı olduğu konusunda anlaşamaz ve tatları keşfetmek için en sevdikleri aromaları sunan kendi maceralı meyveli sütlerini yapmaya koyulurlar.</desc>
+  </programme>
+  <programme start="20261212074500 +0300" stop="20261212075000 +0300" channel="COSMO">
+    <title lang="tr">Hey Duggee</title>
+    <desc lang="tr">Duggee ve Sincaplar Biyoloji Otobüsüne atlar ve kendilerini küçülterek neden öksürdüğünü anlamak için Enid&apos;in içinde bir keşif yolculuğuna çıkarlar.</desc>
+  </programme>
+  <programme start="20261212075000 +0300" stop="20261212080000 +0300" channel="COSMO">
+    <title lang="tr">Hey Duggee</title>
+    <desc lang="tr">Happy, içine sıçramaya kararlı olduğu oldukça şüpheli görünen bir su birikintisini gözüne kestiriyor- Duggee&apos;nin, diğer Sincapların ve içinde yaşayan minik Midgetropolis vatandaşlarının dehşetli bakışları içinde!</desc>
+  </programme>
+  <programme start="20261212080000 +0300" stop="20261212081000 +0300" channel="COSMO">
+    <title lang="tr">Gezgin Jetler</title>
+    <desc lang="tr">Xuli ve Foz, bir UFO ile yakın temastan sonra Mars Gezgini&apos;ni kaybeden NASA&apos;ya yardım ediyor.</desc>
+  </programme>
+  <programme start="20261212081000 +0300" stop="20261212083000 +0300" channel="COSMO">
+    <title lang="tr">Gezgin Jetler</title>
+    <desc lang="tr">Glitch&apos;in sahte hava raporu öğrencileri tehlikeye soktuktan sonra bir fırtına yaklaşmaktadır.</desc>
+  </programme>
+  <programme start="20261212083000 +0300" stop="20261212084500 +0300" channel="COSMO">
+    <title lang="tr">Catie&apos;nin Harika Makineleri</title>
+    <desc lang="tr">Catie, yarış için yaratılan üç inanılmaz aracı sunuyor: F3 yarış arabası, bazı kısa mesafeli yarış araçları ve süper hızlı F1 motorbot.</desc>
+  </programme>
+  <programme start="20261212084500 +0300" stop="20261212090000 +0300" channel="COSMO">
+    <title lang="tr">Catie&apos;nin Harika Makineleri</title>
+    <desc lang="tr">Catie, çok büyük tekerlekleri olan üç şaşırtıcı aracı test ediyor: canavar kamyon, tektekerli, ve damperli kamyon.</desc>
+  </programme>
+  <programme start="20261212090000 +0300" stop="20261212091500 +0300" channel="COSMO">
+    <title lang="tr">Andy&apos;nin Yaban Maceraları</title>
+    <desc lang="tr">Süper hızlı kar ayakkabılarının yardımıyla Andy, donuk gölde bir susamuru ailesi bulur.</desc>
+  </programme>
+  <programme start="20261212091500 +0300" stop="20261212093000 +0300" channel="COSMO">
+    <title lang="tr">Andy&apos;nin Yaban Maceraları</title>
+    <desc lang="tr">Bir yavru şempanze Andy&apos;ye yeraltındaki yuvada bir sopa kullanarak nasıl kanatlı karınca bulunacağını gösterir.</desc>
+  </programme>
+  <programme start="20261212093000 +0300" stop="20261212094500 +0300" channel="COSMO">
+    <title lang="tr">Grace&apos;in Harika Makineleri</title>
+    <desc lang="tr">Grace, güneş enerjisiyle çalışan bir kanal teknesiyle yelken açar, inanılmaz Uluslararası Uzay İstasyonu&apos;nu gösterir ve bir karavanla sürüşe çıkar.</desc>
+  </programme>
+  <programme start="20261212094500 +0300" stop="20261212100000 +0300" channel="COSMO">
+    <title lang="tr">Grace&apos;in Harika Makineleri</title>
+    <desc lang="tr">Grace çift katlı bir otobüsü sürüyor, buzda bir otobüs gibi olan bir buz kızağını tanıtıyor ve ardından elektrikli bir Hackney taksiyle gezintiye çıkıyor.</desc>
+  </programme>
+  <programme start="20261212100000 +0300" stop="20261212101500 +0300" channel="COSMO">
+    <title lang="tr">Ranger Hamza&apos;nın Doğa Arayışı</title>
+    <desc lang="tr">İzci Hamza ve Yavrukurtlar, karahindibaların çevreye katkılarını keşfeder. Tohumlarının nasıl yayıldığını, güçlü köklerini ve arılarla diğer böceklerin nektarlarını neden sevdiğini öğrenirler.</desc>
+  </programme>
+  <programme start="20261212101500 +0300" stop="20261212103000 +0300" channel="COSMO">
+    <title lang="tr">Ranger Hamza&apos;nın Doğa Arayışı</title>
+    <desc lang="tr">İzci Hamza ve Yavrukurtlar, deniz yosununun çevreye katkılarını keşfeder. Deniz canlılarına barınak ve deniz kuşlarına besin sağladığını, soluduğumuz oksijenin üretimine katkıda bulunduğunu öğrenirler.</desc>
+  </programme>
+  <programme start="20261212103000 +0300" stop="20261212113000 +0300" channel="COSMO">
+    <title lang="tr">Büyük Kedilerin Tüm Yaşamı</title>
+    <desc lang="tr">Okavango Deltası&apos;nda yeni nesil aslanlar, çitalar ve leoparlar yetişkinliğe adım atıyor.</desc>
+  </programme>
+  <programme start="20261212113000 +0300" stop="20261212123000 +0300" channel="COSMO">
+    <title lang="tr">Dünya Gezegeni</title>
+    <desc lang="tr">Gezegenin en şaşırtıcı dağlarından bazılarını dolaşıyor, bir kar leoparının Pakistan&apos;ın tepelerinde nasıl avlandığını ilk çekimler vasıtasıyla izliyoruz. Bozayıların Rocky dağlarının çığ toplayan tepelerinde nasıl kış inleri yaptıkları da ekranlarınıza geliyor.</desc>
+  </programme>
+  <programme start="20261212123000 +0300" stop="20261212133000 +0300" channel="COSMO">
+    <title lang="tr">Soylar</title>
+    <desc lang="tr">Bir anne puma rakipleriyle savaşmalı, kendi boyutunun neredeyse üç katı olan bir avla mücadele etmeli ve şimdiye kadarki en büyük çöpü olan dört yavru yetiştirme çabasında Patagonya&apos;nın vahşi dağ havasına dayanmalıdır.</desc>
+  </programme>
+  <programme start="20261212133000 +0300" stop="20261212143000 +0300" channel="COSMO">
+    <title lang="tr">Top Gear</title>
+    <desc lang="tr">Jeremy ve Richard, İngiltere&apos;nin en ucuz yeni arabası olan 6995 Sterlin değerindeki Nissan&apos;la aynı değerdeki bazı ikinci el arabalara bakıyor.</desc>
+  </programme>
+  <programme start="20261212143000 +0300" stop="20261212153000 +0300" channel="COSMO">
+    <title lang="tr">Wim Hof ile Soğuğa Karşı</title>
+    <desc lang="tr">Ünlüler, donmuş bir şelalenin yüzlerce metre üzerinde asılı dar bir kirişte yoga hareketlerini yaparken soğukkanlılıklarını korumaya çalışır. Ardından şimdiye kadarki en korkutucu görevleri olan buz tutmuş gölün altında yüzmeyi denerler.</desc>
+  </programme>
+  <programme start="20261212153000 +0300" stop="20261212163000 +0300" channel="COSMO">
+    <title lang="tr">Ben Fogle: Vahşi Doğaya Dönüş – İngiltere</title>
+    <desc lang="tr">Ben Fogle, uzak yerlerde ev kuran eski katılımcılarıyla yeniden buluşuyor. Bu bölümde Yorkshire Dales&apos;e Owens&apos;ı görmeye gidiyor.</desc>
+  </programme>
+  <programme start="20261212163000 +0300" stop="20261212172500 +0300" channel="COSMO">
+    <title lang="tr">Death in Paradise</title>
+    <desc lang="tr">Adanın Ölüler Günü kutlamaları bir kadının ölümü ile durur. Jack ve ekibinin katili yakalamak için elitist Yat Kulübü sularında dolaşması gerekmektedir.</desc>
+  </programme>
+  <programme start="20261212172500 +0300" stop="20261212183000 +0300" channel="COSMO">
+    <title lang="tr">Death in Paradise</title>
+    <desc lang="tr">Bir spiritüel inziva topluluğunun lideri boğulmuş halde bulunur. Cinayet saatinde bütün şüphelilerin bir meditasyon çemberinde olduğu gerçeği Jack ve ekibinin kafasını karıştırır.</desc>
+  </programme>
+  <programme start="20261212183000 +0300" stop="20261212193000 +0300" channel="COSMO">
+    <title lang="tr">Shakespeare &amp; Hathaway: Özel Dedektifler</title>
+    <desc lang="tr">Frank ve Lu, tahliye edilmekle tehdit edilen hobi bahçesi sahiplerine yardım ederken uzun süredir gömülü kalan sırlar gün yüzüne çıkar</desc>
+  </programme>
+  <programme start="20261212193000 +0300" stop="20261212203000 +0300" channel="COSMO">
+    <title lang="tr">Chelsea Dedektifi</title>
+    <desc lang="tr">Bir psikoterapist özel muayenehanesinde öldürülür. Ekip, çevrimiçi terapi seanslarının eski kasetlerini inceler ve tuhaf bir şey fark eder, bu da onları bazı sıra dışı şüphelilere götürür.</desc>
+  </programme>
+  <programme start="20261212203000 +0300" stop="20261212213000 +0300" channel="COSMO">
+    <title lang="tr">Blue Lights</title>
+    <desc lang="tr">Sadık bir çete arasındaki çatışma ekip üzerindeki baskıyı artırır. Annie ise dışarı çıktığı bir gece düşünmeden ani bir karar verir.</desc>
+  </programme>
+  <programme start="20261212213000 +0300" stop="20261212223000 +0300" channel="COSMO">
+    <title lang="tr">Ragdoll</title>
+    <desc lang="tr">Rose tercihleriyle yüzleşir. Rose&apos;un ismi dışında listede başka isim kalmayınca Baxter ve Edmunds zor bir kararla karşı karşıya kalır. Olaylar belirsizlik kazanır.</desc>
+  </programme>
+  <programme start="20261212223000 +0300" stop="20261212233000 +0300" channel="COSMO">
+    <title lang="tr">Luther</title>
+    <desc lang="tr">İşlemediği suçlarla itham edilen Luther, ismini temize çıkarmak ve yasa dışı yollarla kendince adaleti sağlayan katilin kurban durumuna gelmesini engellemek için çok hızlı hareket etmelidir.</desc>
+  </programme>
   <programme start="20261206231000 +0300" stop="20261207000000 +0300" channel="VISH">
     <title lang="tr">İlk on Savaş Hali</title>
     <desc lang="tr">Silahlar savaş kazandırır; iddialara göre insan ırkı silah geliştirmek için harcadığı zaman, para ve çabayı başka hiçbir insani girişim için harcamamıştır.</desc>
@@ -4808,6 +5239,86 @@
   <programme start="20261212052000 +0300" stop="20261212063500 +0300" channel="VISH">
     <title lang="tr">Antik Kıyametler</title>
     <desc lang="tr">Kartaca İmparatorluğu ticaret ve savaşı yöneten bir Akdeniz süper gücüydü ama Roma M.Ö 146&apos;da buna bir son verdi. Bu yıkımın sebebi neydi?</desc>
+  </programme>
+  <programme start="20261212063500 +0300" stop="20261212072500 +0300" channel="VISH">
+    <title lang="tr">Antik Kıyametler</title>
+    <desc lang="tr">Medeniyetler neden çöker? Dünyanın dört bir yanındaki harabeleri incelerken arkeologları takip edin ve tarihin en büyük uygarlıklarından bazılarının yok olmasının nedenlerini ortaya çıkarın.</desc>
+  </programme>
+  <programme start="20261212072500 +0300" stop="20261212081500 +0300" channel="VISH">
+    <title lang="tr">Antik Kıyametler</title>
+    <desc lang="tr">Medeniyetler neden çöker? Dünyanın dört bir yanındaki harabeleri incelerken arkeologları takip edin ve tarihin en büyük uygarlıklarından bazılarının yok olmasının nedenlerini ortaya çıkarın.</desc>
+  </programme>
+  <programme start="20261212081500 +0300" stop="20261212091000 +0300" channel="VISH">
+    <title lang="tr">Antik Kıyametler</title>
+    <desc lang="tr">MS 900 civarında, Mayaların şansı tükendi ve büyük şehirleri büyük ölçüde terk edildi; Arkeologlar, Maya uygarlığının olağanüstü çöküşünü açıklamaya yardımcı olacak herhangi bir ipucu arıyorlar.</desc>
+  </programme>
+  <programme start="20261212091000 +0300" stop="20261212100000 +0300" channel="VISH">
+    <title lang="tr">Antik Kıyametler</title>
+    <desc lang="tr">Tarihin en güçlü imparatorluğu olan Roma İmparatorluğu M.S 476&apos;da çöktü. Bunun sebebi barbar istilaları mıydı? Salgın ve iklim değişikliği gibi derin sebepler araştırılır.</desc>
+  </programme>
+  <programme start="20261212100000 +0300" stop="20261212105000 +0300" channel="VISH">
+    <title lang="tr">Antik Kıyametler</title>
+    <desc lang="tr">Kartaca İmparatorluğu ticaret ve savaşı yöneten bir Akdeniz süper gücüydü ama Roma M.Ö 146&apos;da buna bir son verdi. Bu yıkımın sebebi neydi?</desc>
+  </programme>
+  <programme start="20261212105000 +0300" stop="20261212114000 +0300" channel="VISH">
+    <title lang="tr">Gizli Nazi Üsleri</title>
+    <desc lang="tr">Bu bölüm Hitler&apos;in işgal edip beş yıl içerisinde karargâhda dönüştürdüğü Guernsey adındaki adayı konu alır.</desc>
+  </programme>
+  <programme start="20261212114000 +0300" stop="20261212122500 +0300" channel="VISH">
+    <title lang="tr">Gizli Nazi Üsleri</title>
+    <desc lang="tr">Pointe du Hoc yakınında gün yüzüne çıkan ve 56 kilometrelik alandaki siper, sığınak ve silah muhafazalarından oluşan Maisy Bataryası Normandiya Çıkartması&apos;na yeni bir ışık tutar.</desc>
+  </programme>
+  <programme start="20261212122500 +0300" stop="20261212131000 +0300" channel="VISH">
+    <title lang="tr">Gizli Nazi Üsleri</title>
+    <desc lang="tr">Üçüncü Reich&apos;ın çöküşü birçok hazineyle birlikte birçok sırrı da geride bıraktı; Nazilerin gizli planlarından kalanlar dünyanın farklı köşelerindeki yapılarda saklı durmakta.</desc>
+  </programme>
+  <programme start="20261212131000 +0300" stop="20261212135500 +0300" channel="VISH">
+    <title lang="tr">Gizli Nazi Üsleri</title>
+    <desc lang="tr">Kuzey Batı Enerji Santrali en büyük Nazi sığınaklarından biriydi, Fransa&apos;nın Watten kasabası yakınlarındaki bu dev füze fabrikası 108 füzelik depoya ve iki atış pistine sahipti.</desc>
+  </programme>
+  <programme start="20261212135500 +0300" stop="20261212144000 +0300" channel="VISH">
+    <title lang="tr">Gizli Nazi Üsleri</title>
+    <desc lang="tr">Üçüncü Reich&apos;ın çöküşü birçok hazineyle birlikte birçok sırrı da geride bıraktı; Nazilerin gizli planlarından kalanlar dünyanın farklı köşelerindeki yapılarda saklı durmakta.</desc>
+  </programme>
+  <programme start="20261212144000 +0300" stop="20261212153500 +0300" channel="VISH">
+    <title lang="tr">İlk on Savaş Hali</title>
+    <desc lang="tr">20. yüzyılın en büyük komutanları savaş halini hem stratejik hem de taktiksel düzeyde anlamışlardı; bazıları korku ve sindirmeyle birliklerine sadakat aşılrken diğerleri güven ilhamı verirdi.</desc>
+  </programme>
+  <programme start="20261212153500 +0300" stop="20261212162500 +0300" channel="VISH">
+    <title lang="tr">İlk on Savaş Hali</title>
+    <desc lang="tr">Başarılı bir çatışma gücünü ne tanımlar? Savaş hali son yüzyılda radikal bir biçimde değişti ve silahlı kuvvetler yeni teknoloji ve taktiklere uyum sağlamak zorunda kaldı.</desc>
+  </programme>
+  <programme start="20261212162500 +0300" stop="20261212171500 +0300" channel="VISH">
+    <title lang="tr">İlk on Savaş Hali</title>
+    <desc lang="tr">Mark 1 tankı, müttefiklere sipherlerde avantaj sağlamak için ilk defa 1916 yılında kullanıldı; muharebelerin nasıl yönetildiğini</desc>
+  </programme>
+  <programme start="20261212171500 +0300" stop="20261212180500 +0300" channel="VISH">
+    <title lang="tr">İkinci Dünya Savaşı&apos;nın Küllerinden</title>
+    <desc lang="tr">II. Dünya Savaşı&apos;nın bıraktığı enkazın ortasında Japonya eşsiz bir yıkıma uğradı. Ulus kendini yeniden inşa ederek modern deha, direnç ve anımsamanın bir sembolüne dönüştü.</desc>
+  </programme>
+  <programme start="20261212180500 +0300" stop="20261212190000 +0300" channel="VISH">
+    <title lang="tr">İkinci Dünya Savaşı&apos;nın Küllerinden</title>
+    <desc lang="tr">Bu bölüm kelimenin tam anlamıyla yıkılmış bir Almanya&apos;nın yeniden inşası için yürütülen müthiş çabayı anlatır. Ülkenin yükselişteki mimarisi geçmişi ve iyileşme yolunu temsil eder.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212195500 +0300" channel="VISH">
+    <title lang="tr">Reich&apos;ın Efendileri</title>
+    <desc lang="tr">Bu dizi Reich&apos;ın efendilerinin ve takipçilerinin dinlenmediklerini düşündükleri anlardaki konuşmalarını ortaya çıkararak II. Dünya Savaşı&apos;nı farklı bir açıdan ele alır.</desc>
+  </programme>
+  <programme start="20261212195500 +0300" stop="20261212204500 +0300" channel="VISH">
+    <title lang="tr">Faşistler Ve Farmasonlar</title>
+    <desc lang="tr">Nazizm ve faşizm dönemlerinin en güçlü topluluğu olan Farmasonlara karşı ortak bir nefret beslerdi; faşizmin farmasonluk saplantısının sebeplerini araştırıyoruz ve yol açtığı sonuçları inceliyoruz.</desc>
+  </programme>
+  <programme start="20261212204500 +0300" stop="20261212213500 +0300" channel="VISH">
+    <title lang="tr">Diktatörlerin Yükselişi</title>
+    <desc lang="tr">Temalı altı bölümden oluşan bu dizi diktatörlerin nasıl güce ulaştığını inccelerken demokrasinin kırılganlığına ve otoriterliğin korkutucu dirayetine dair ilginç bir bakış sunar.</desc>
+  </programme>
+  <programme start="20261212213500 +0300" stop="20261212223000 +0300" channel="VISH">
+    <title lang="tr">2. Dünya Savaşı&apos;nın En Müthiş Olayları - Renkli</title>
+    <desc lang="tr">2. Dünya Savaşının son saatleri, tarihin akışını değiştirir. Amerikalılar Japonya&apos;ya yaklaşınca, Japonlar yoğun bir şekilde karşı koyar. Şimdiki soru şartlı teslimi nasıl zorlayabilecekleridir.</desc>
+  </programme>
+  <programme start="20261212223000 +0300" stop="20261212232000 +0300" channel="VISH">
+    <title lang="tr">2. Dünya Savaşı - Avrupa Savaşları</title>
+    <desc lang="tr">Haziran 1944: ABD, İngiliz ve Kanada birlikleri, Normandiya&apos;nın 80km. uzunluğundaki kesimine çıkarma yapar. Su ve karada giden tankları ve kıyıya ilerleyişlerini zorlaştıran ağır ekipmanı irdeliyoruz.</desc>
   </programme>
   <programme start="20261206233500 +0300" stop="20261207000000 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
@@ -5657,6 +6168,130 @@
     <title lang="tr">Afrika&apos;da Gezinti</title>
     <desc lang="tr">Tanzanya&apos;nın büyük şehirlerinde tarih, kültür ve modern yaşamın iç içe geçtiği çarpıcı bir gezi.</desc>
   </programme>
+  <programme start="20261212050000 +0300" stop="20261212055000 +0300" channel="DOCU">
+    <title lang="tr">Tuzlu Aşk</title>
+    <desc lang="tr">Denizin tuzundan sofraların vazgeçilmezine uzanan yolculukta, tuzun hayatımızdaki yeri ve bilinmeyen hikâyeleri keşfediliyor.</desc>
+  </programme>
+  <programme start="20261212055000 +0300" stop="20261212061500 +0300" channel="DOCU">
+    <title lang="tr">Hindistanda Gezinti</title>
+    <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
+  </programme>
+  <programme start="20261212061500 +0300" stop="20261212064500 +0300" channel="DOCU">
+    <title lang="tr">Dünyada Ne Var</title>
+    <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
+  </programme>
+  <programme start="20261212064500 +0300" stop="20261212071000 +0300" channel="DOCU">
+    <title lang="tr">Dünyada Ne Var</title>
+    <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
+  </programme>
+  <programme start="20261212071000 +0300" stop="20261212074000 +0300" channel="DOCU">
+    <title lang="tr">İlginç Bilim</title>
+    <desc lang="tr">Tarihte çok az madde insanlık üzerinde barut kadar derin bir etkiye sahip olmuştur ve yine de keşfi muhtemelen bir kazaydı!</desc>
+  </programme>
+  <programme start="20261212074000 +0300" stop="20261212083500 +0300" channel="DOCU">
+    <title lang="tr">Konserde</title>
+    <desc lang="tr">Farklı etnik gruplar kendi özgün folklorlarına duydukları sevgiyi göstermektedir. Televizyon için altyazı ilk olarak Kanada&apos;daki TFO kanalı için yapılmıştır. Seri, birçok tür için saf müzik temellerinin kökenlerini göstermektedir. İrlanda Montreal sahnesinden gelen &quot;Ensemble Dave Gossage&quot; Dave (flüt), Thom (davul), Bill (bas), Mike Ayles (gitar ve vokal) ve Jonathan Moorman&apos;dan (keman) oluşuyor. Dave, flütçü, gitarist ve besteci olarak olağanüstü yetenekleriyle tanınıyor. Etrafını, her biri kendi müzik çevrelerinde iz bırakan inanılmaz müzisyenlerle çevreledi. Celtic Legacy&apos;yi onurlandırmak üzere sahnede bir araya geldiklerinde yayılan enerji ve keyfi tarif etmek zor. İrlanda Montreal sahnesinden gelen &quot;Ensemble Dave Gossage&quot; Dave (flüt), Thom (davul), Bill (bas), Mike Ayles (gitar ve vokal) ve Jonathan Moorman&apos;dan (keman) oluşuyor. Dave, flütçü, gitarist ve besteci olarak olağanüstü yetenekleriyle tanınıyor. Etrafını, her biri kendi müzik çevrelerinde iz bırakan inanılmaz müzisyenlerle çevreledi. Celtic Legacy&apos;yi onurlandırmak üzere sahnede bir araya geldiklerinde yayılan enerji ve keyfi tarif etmek zor.</desc>
+  </programme>
+  <programme start="20261212083500 +0300" stop="20261212093000 +0300" channel="DOCU">
+    <title lang="tr">Isetenkheb&apos;ın Mısır Tabutu</title>
+    <desc lang="tr">Antik Mısır&apos;dan günümüze ulaşan gizemli bir tabut, geçmişin inançlarını ve ölümden sonraki yaşama dair sırları açığa çıkarıyor.</desc>
+  </programme>
+  <programme start="20261212093000 +0300" stop="20261212100000 +0300" channel="DOCU">
+    <title lang="tr">Uzayın İçinde</title>
+    <desc lang="tr">Uzayın derinliklerine bilimsel bir bakış… Kozmik yapılar ve evrenin bilinmeyenleri inceleniyor.</desc>
+  </programme>
+  <programme start="20261212100000 +0300" stop="20261212105000 +0300" channel="DOCU">
+    <title lang="tr">Tekneler Ve İnsanlar</title>
+    <desc lang="tr">Dünyanın su yollarında tekneler, özgürlük duygusu ve günlük yaşamın vazgeçilmez parçası olarak inceleniyor.</desc>
+  </programme>
+  <programme start="20261212105000 +0300" stop="20261212112000 +0300" channel="DOCU">
+    <title lang="tr">Müzik Gezgini</title>
+    <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
+  </programme>
+  <programme start="20261212112000 +0300" stop="20261212121000 +0300" channel="DOCU">
+    <title lang="tr">Tekneler Ve İnsanlar</title>
+    <desc lang="tr">Tekneyle seyahat etmek paha biçilmez bir Özgürlük duygusu taşır ve tüm yolculara sonsuz yeni manzaralar sunar. Dünyanın dört bir yanındaki su yollarında tekneler, ister mal taşısınlar, ister uzak bölgelerde kamu hizmeti ya da servis görevi görsünler, günlük yaşamın vazgeçilmez bir aracıdır.</desc>
+  </programme>
+  <programme start="20261212121000 +0300" stop="20261212124000 +0300" channel="DOCU">
+    <title lang="tr">Hindistanda Gezinti</title>
+    <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
+  </programme>
+  <programme start="20261212124000 +0300" stop="20261212133500 +0300" channel="DOCU">
+    <title lang="tr">Mercan Denizi Düşü</title>
+    <desc lang="tr">Mercan resiflerinin büyüleyici dünyasını ve deniz yaşamının renkli çeşitliliğini gözler önüne seriyor.</desc>
+  </programme>
+  <programme start="20261212133500 +0300" stop="20261212140000 +0300" channel="DOCU">
+    <title lang="tr">Afrika&apos;da Gezinti</title>
+    <desc lang="tr">Tanzanya&apos;nın büyük şehirlerinde tarih, kültür ve modern yaşamın iç içe geçtiği çarpıcı bir gezi.</desc>
+  </programme>
+  <programme start="20261212140000 +0300" stop="20261212145500 +0300" channel="DOCU">
+    <title lang="tr">Tekneler Ve İnsanlar</title>
+    <desc lang="tr">Tekneyle seyahat etmek paha biçilmez bir Özgürlük duygusu taşır ve tüm yolculara sonsuz yeni manzaralar sunar. Dünyanın dört bir yanındaki su yollarında tekneler, ister mal taşısınlar, ister uzak bölgelerde kamu hizmeti ya da servis görevi görsünler, günlük yaşamın vazgeçilmez bir aracıdır.</desc>
+  </programme>
+  <programme start="20261212145500 +0300" stop="20261212152000 +0300" channel="DOCU">
+    <title lang="tr">Yeni Sınır</title>
+    <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
+  </programme>
+  <programme start="20261212152000 +0300" stop="20261212155000 +0300" channel="DOCU">
+    <title lang="tr">Hindistanda Gezinti</title>
+    <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
+  </programme>
+  <programme start="20261212155000 +0300" stop="20261212161500 +0300" channel="DOCU">
+    <title lang="tr">Yeni Sınır</title>
+    <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
+  </programme>
+  <programme start="20261212161500 +0300" stop="20261212170000 +0300" channel="DOCU">
+    <title lang="tr">Yves Saint Laurent - Ateş Başlatıcı</title>
+    <desc lang="tr">Sabbatical Entertainment, YSL&apos;nin eşsiz profesyonel başarısını ve ilginç, çalkantılı kişisel hayatını keşfediyor. YSL, kariyeri boyunca modadaki değişimlere uyum sağlama yeteneğine sahipti. Moda yaklaşımında, kadınların hem rahat hem de zarif görünmelerini isteyen farklı bir anlatı benimsedi.</desc>
+  </programme>
+  <programme start="20261212170000 +0300" stop="20261212173000 +0300" channel="DOCU">
+    <title lang="tr">Nerede Yaşadığını Göster</title>
+    <desc lang="tr">Belgesel, insanların güvenle yaşayabilecekleri ve bir toplum olarak işlev görebilecekleri mekânları nasıl kurduklarını araştırıyor.</desc>
+  </programme>
+  <programme start="20261212173000 +0300" stop="20261212175500 +0300" channel="DOCU">
+    <title lang="tr">Yeni Sınır</title>
+    <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
+  </programme>
+  <programme start="20261212175500 +0300" stop="20261212182000 +0300" channel="DOCU">
+    <title lang="tr">Ray Mears Ile Vahşi Avustralya</title>
+    <desc lang="tr">Hayatta kalma uzmanı Ray Mears, Avustralya&apos;nın zorlu ve büyüleyici doğasını keşfe çıkıyor. Yerli kültürlerden öğrenerek doğayla uyum içinde yaşamanın sırlarını paylaşıyor.</desc>
+  </programme>
+  <programme start="20261212182000 +0300" stop="20261212184500 +0300" channel="DOCU">
+    <title lang="tr">Yeni Sınır</title>
+    <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
+  </programme>
+  <programme start="20261212184500 +0300" stop="20261212191500 +0300" channel="DOCU">
+    <title lang="tr">Müzik Gezgini</title>
+    <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
+  </programme>
+  <programme start="20261212191500 +0300" stop="20261212200000 +0300" channel="DOCU">
+    <title lang="tr">Kanunsuz</title>
+    <desc lang="tr">Adaletin yetersiz kaldığı bir dünyada, kendi yöntemleriyle suçluların peşine düşen gizemli bir figür ortaya çıkıyor.</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212203000 +0300" channel="DOCU">
+    <title lang="tr">Yeni Sınır</title>
+    <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
+  </programme>
+  <programme start="20261212203000 +0300" stop="20261212205500 +0300" channel="DOCU">
+    <title lang="tr">Günlük Elementler</title>
+    <desc lang="tr">Helyumdan kurşuna temel elementlerin günlük yaşamı nasıl etkilediğini anlatan bilgilendirici bir bölüm.</desc>
+  </programme>
+  <programme start="20261212205500 +0300" stop="20261212212500 +0300" channel="DOCU">
+    <title lang="tr">Hindistanda Gezinti</title>
+    <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
+  </programme>
+  <programme start="20261212212500 +0300" stop="20261212222000 +0300" channel="DOCU">
+    <title lang="tr">Tekneler Ve İnsanlar</title>
+    <desc lang="tr">Tekneyle seyahat etmek paha biçilmez bir Özgürlük duygusu taşır ve tüm yolculara sonsuz yeni manzaralar sunar. Dünyanın dört bir yanındaki su yollarında tekneler, ister mal taşısınlar, ister uzak bölgelerde kamu hizmeti ya da servis görevi görsünler, günlük yaşamın vazgeçilmez bir aracıdır.</desc>
+  </programme>
+  <programme start="20261212222000 +0300" stop="20261212225000 +0300" channel="DOCU">
+    <title lang="tr">Müzik Gezgini</title>
+    <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
+  </programme>
+  <programme start="20261212225000 +0300" stop="20261212234500 +0300" channel="DOCU">
+    <title lang="tr">Akdeniz Memelilerinin Peşinde</title>
+    <desc lang="tr">Akdeniz&apos;in derinliklerinde yaşayan balinaların izini süren etkileyici bir doğa belgeseli sunuluyor.</desc>
+  </programme>
   <programme start="20261206235000 +0300" stop="20261207004500 +0300" channel="LOVE">
     <title lang="tr">Engin Mavinin Canlıları</title>
     <desc lang="tr">Nesli tükenmekte olan deniz kuşları ve deniz memelileri için bir üreme sığınağı olan Yeni Zelanda&apos;nın Otago Yarımadası&apos;na yelken açın. Deniz aslanlarının, albatrosların, kırmızı gagalı martıların, beyaz önlü sumruların ve peri prionlarının eş bulmalarını ve ardından bir sonraki nesli beslemelerini izleyin.</desc>
@@ -6232,6 +6867,78 @@
   <programme start="20261212070500 +0300" stop="20261212080000 +0300" channel="LOVE">
     <title lang="tr">Büyük Kediler: Dokuz Canlılar</title>
     <desc lang="tr">Küçük bir yavru ile ormanı gezin, genç yetişkinlerin bölgede hak iddialarına ve yaşlanan avcıların sürgününe tanıklık edin. Her kararın riskli olduğu yalnız dünyasında içgüdü ve gizliliğin kaplanın hayatta kalmasına nasıl yardım ettiğini keşfedin.</desc>
+  </programme>
+  <programme start="20261212080000 +0300" stop="20261212082500 +0300" channel="LOVE">
+    <title lang="tr">Yavru Hayvanlar</title>
+    <desc lang="tr">Besin zincirinin tepesinde yaşam yoğun çalışma ve sürekli öğrenmeyi gerektirir. Aslan ve çita yavrularından çakallar ve gümüş cüce tilkilere kadar, genç avcıların gizlice hareket etmeyi ve yüksek uyum becerilerini kullanmayı öğrenmelerine tanık olun.</desc>
+  </programme>
+  <programme start="20261212082500 +0300" stop="20261212092000 +0300" channel="LOVE">
+    <title lang="tr">Kenya Doğal Hayat Günlükleri</title>
+    <desc lang="tr">Kenya Samburu bölgesinin merkezinde, toplum merkezli ilk gergedan sığınağını açmasından bu yana büyük bir hamle yaptı. Silahlı, yasadışı av çetelerinden Kenya&apos;nın gergedanlarına yönelen tehdit son 40 yılın en yüksek düzeyinde, bu da sığınağı son derece önemli kılıyor.</desc>
+  </programme>
+  <programme start="20261212092000 +0300" stop="20261212101500 +0300" channel="LOVE">
+    <title lang="tr">Amerika&apos;nın Vahşi Mevsimleri</title>
+    <desc lang="tr">İlkbahar geldi: kur yapma ve yeni yaşam mevsimi. Arizona&apos;nın yağmura doyan çölünde patlak veren tomurcuklardan yuvalarından sıçrayan tüylü orman ördeği yavrularına kadar, binbir biçimde uykusundan uyanan doğaya tanık olun.</desc>
+  </programme>
+  <programme start="20261212101500 +0300" stop="20261212111000 +0300" channel="LOVE">
+    <title lang="tr">Amerika&apos;nın Vahşi Mevsimleri</title>
+    <desc lang="tr">Yaz mevsimi uzun ve sıcak günler getirir, doğal yaşam böylece hayat bulur. Bu kısa mevsimden en iyi şekilde yararlanmaya çalışan hayvanların yeni becerileri öğrenmelerini, eş bulmak için yarışmalarını ve avcılardan kaçmalarını izleyin.</desc>
+  </programme>
+  <programme start="20261212111000 +0300" stop="20261212120500 +0300" channel="LOVE">
+    <title lang="tr">Uçsuz Bucaksız Mavilikler</title>
+    <desc lang="tr">Meksika&apos;nın Cortez Denizi kıyılarındaki küçük bir okyanus topluluğu olan Cabo Pulmo, denizde olağanüstü bir doğal hayatı koruma hikayesine ev sahipliği yapıyor. 1980&apos;lerin ortalarına gelindiğinde, bu neredeyse bozulmamış mercan kayalığı yok olmanın eşiğine gelmiş, pervasızca aşırı avlanma nedeniyle büyük bir kısmı yok olmuştu. Ta ki, aynı balıkçılar yaşam biçimlerini bırakıp Jacques Cousteau&apos;nun bir zamanlar &quot;dünyanın akvaryumu&quot; dediği bölgeyi kurtarmak için savaşmaya başlayana kadar...</desc>
+  </programme>
+  <programme start="20261212120500 +0300" stop="20261212130000 +0300" channel="LOVE">
+    <title lang="tr">Uçsuz Bucaksız Mavilikler</title>
+    <desc lang="tr">Palau minik bir ülke olsa da hikayesi büyüktür. Pasifik Okyanusu&apos;nun batı kesiminin ortasındaki bu ada ülkesi 2009 yılında, 100&apos;den fazla köpekbalığı türünü pervasızca aşırı avlanmadan ve köpekbalığı yüzgeçlerinin acımasızca ticarete konu edilmesinden korumak için dünyanın ilk köpekbalığı kurtarılmış bölgesini yaratmıştır. Ardından, 2014 yılında, Palau yine yol gösterici olmuştur. Dünyanın en büyük deniz yaşamı kurtarılmış bölgesini kurmuştur; burası, yabancı ticari balıkçılık şirketlerinin giremediği, neredeyse California büyüklüğünde bir bölgedir.</desc>
+  </programme>
+  <programme start="20261212130000 +0300" stop="20261212135000 +0300" channel="LOVE">
+    <title lang="tr">Uçsuz Bucaksız Mavilikler</title>
+    <desc lang="tr">Batı Pasifik okyanusunun ortasında küçük bir ada ülkesi olan Palau, bir devler ülkesidir. Büyük manta vatozları masmavi denizlerinde uçar. Devasa İkinci Dünya Savaşı enkazları, okyanus tabanında karanlık sırlar barındırır. Takımadalar, görünmeyen derinliklere yarım milden fazla uzanan devasa bir su altı hendeği ile çevrilidir. Gezegendeki en büyük canlı yapılardan biri olan resif, 1500&apos;den fazla balık türüne ev sahipliği yapar.</desc>
+  </programme>
+  <programme start="20261212135000 +0300" stop="20261212144000 +0300" channel="LOVE">
+    <title lang="tr">Uçsuz Bucaksız Mavilikler</title>
+    <desc lang="tr">Bu 12 bölümlük belgesel dizide, şehirde gerçekte ne türden hayvanların yaşadığı ve ne gibi zorluklarla karşılaştıkları anlatılacaktır. Yardıma ihtiyaçları olduğu zaman bir kurtarma ekibi konuşlandırılır. Hayvanlar kurtarıldıktan sonra bu mütevazı, ancak verimli tesise getirilir, tam zamanlı bir veterinere teslim edilirler. Sorunlar değerlendirilir, planlar hayata geçirilir. Yılda binlerce hayvan, doğa sevgisiyle kenetlenen, görevlerine bağlı gönüllüler ve uzmanlar sayesinde hayatta kalmak için ikinci bir şans yakalar.</desc>
+  </programme>
+  <programme start="20261212144000 +0300" stop="20261212153500 +0300" channel="LOVE">
+    <title lang="tr">Orangutan Orman Okulu</title>
+    <desc lang="tr">Dört sevimli yeni üyenin anaokulu sınıflarına katılmasıyla olan bazı büyük değişikliklere tanık olun. Bakıcıları için fazla büyüyen ve gürültü çıkaran bir avuç ergen erkek için bu günler, orman okulundaki son günleri.</desc>
+  </programme>
+  <programme start="20261212153500 +0300" stop="20261212163000 +0300" channel="LOVE">
+    <title lang="tr">Orangutan Orman Okulu</title>
+    <desc lang="tr">Jelapat, Talaken, Bawan ve Rona&apos;nın geri kalan sınıf arkadaşlarına katılmak için kreşe dönüşünün kutlandığı bir meyve partisine katılın. Bu arada, sel hayvanların doğaya bırakılmadan önce kaldıkları adaları etkisi altına alır ve yaralanmalar iki öğrencinin ilerleyişine ket vurur.</desc>
+  </programme>
+  <programme start="20261212163000 +0300" stop="20261212172500 +0300" channel="LOVE">
+    <title lang="tr">Orangutan Orman Okulu</title>
+    <desc lang="tr">İki öğrencinin yıllar sonra ilk kez ormanda geçirdikleri, dönüm noktası niteliğindeki ana tanık olun. Başka iki öğrenci daha, ormanda meydana gelen bir kazadan sonra Beni&apos;nin bacağı ve Lala&apos;nın dirseği kırılınca okulun kliniğine kapatılır.</desc>
+  </programme>
+  <programme start="20261212172500 +0300" stop="20261212182000 +0300" channel="LOVE">
+    <title lang="tr">Orangutan Orman Okulu</title>
+    <desc lang="tr">Beni ve Lala revirde çılgına dönüyorlar, ancak sınıfın karmaşık ortamına dönmeden önce iyileşmeleri gerekiyor. Orman okulunda ise, bir termit arama dersi, sınıfın palyaçosu Valentino&apos;ya parmak yalatan bir keşif yapması için ilham veriyor.</desc>
+  </programme>
+  <programme start="20261212182000 +0300" stop="20261212191500 +0300" channel="LOVE">
+    <title lang="tr">Orangutan Orman Okulu</title>
+    <desc lang="tr">Tıp kliniğinde, ağır hasta olan iki orangutan var: Erik&apos;in baş enfeksiyonu endişeye neden oluyor ve on dört yaşındaki Mia&apos;nın hayatı bir kan nakline bağlı. Kliniğin dışında ise, yavrular bir kauçuk ağacının içine gizlenmiş gizemli bir hediye buluyorlar.</desc>
+  </programme>
+  <programme start="20261212191500 +0300" stop="20261212201000 +0300" channel="LOVE">
+    <title lang="tr">Tuhaf Gezegen</title>
+    <desc lang="tr">Vahşi doğada başarıyı sağlayan ittifakları ortaya çıkarın. Palyaço balıkları ve anemonlar arasındaki ortaklığı keşfedin, sığır kuşlarının savan sakinlerini sağlıklı tutmasını ve gübre böcekleri ile etçil bitkilerin anlaşmalarını takip edin.</desc>
+  </programme>
+  <programme start="20261212201000 +0300" stop="20261212210500 +0300" channel="LOVE">
+    <title lang="tr">Tuhaf Gezegen</title>
+    <desc lang="tr">İhtiyaçları için şiddet kullanan doğanın kavgacılarıyla ringe çıkın. Yamyam Portia örümceğinin rakiplerini yiyip bitirmesini izleyin, sevimli koalaların kana susamış yönlerini ortaya çıkarın ve boyun eğdiren destansı bir zürafa savaşını yakalayın.</desc>
+  </programme>
+  <programme start="20261212210500 +0300" stop="20261212220000 +0300" channel="LOVE">
+    <title lang="tr">Tuhaf Gezegen</title>
+    <desc lang="tr">En minik aşıklar ve en hünerli taliplilerden en tuhaf baştan çıkarma yöntemlerini öğrenin. Mantarların çiftleşme dönemlerini sabote edin, bir böceğin sırtında romantik bir yolculuğa çıkın ve aşk adına mürekkepbalığı ile karşı karşıya kalın.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212225500 +0300" channel="LOVE">
+    <title lang="tr">Tuhaf Gezegen</title>
+    <desc lang="tr">Doğa gezginleri ve otostopçularla acayip bir dünya turuna çıkın. Kral kelebekleri ile kıtaları aşan inanılmaz ve iç güdülerin rehberlik ettiği bir yolculuğa çıkın. Biraz yavaşlayın ve tembel hayvanın kürkünün karmaşık ekosistemini göz atın.</desc>
+  </programme>
+  <programme start="20261212225500 +0300" stop="20261212235000 +0300" channel="LOVE">
+    <title lang="tr">Üstün Duyular</title>
+    <desc lang="tr">Görme yetisi: Hayvanların yüzde doksan beşi dünyayı bu şekilde yorumluyor. Dünya üzerindeki her tür, görme yetisinin büyüleyici hikayesinde bir bölümdür. Bu bölüm, bulanık başlangıçlardan akıllara durgunluk verecek şekilde altı gözle görüşe kadar bu hikayeyi takip ediyor.</desc>
   </programme>
   <programme start="20261206233500 +0300" stop="20261207002000 +0300" channel="DISC">
     <title lang="tr">Gümrük Güvenliği</title>
@@ -6981,6 +7688,114 @@
     <title lang="tr">Gizli Hazineler</title>
     <desc lang="tr">Henry ve Sam, Worcestershire&apos;de nadir arabalarla dolu bir ahır bulurlar ancak mal sahipleri pazarlıkta dişli çıkar.</desc>
   </programme>
+  <programme start="20261212060000 +0300" stop="20261212062500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Klasik Royal Enfield Continental GT motosikleti yeniden nasıl yaratıldı? Ayrıca, &quot;sanat eseri dedektifleri&quot; yapılan bir sahtekarlığı nasıl anlarlar?</desc>
+  </programme>
+  <programme start="20261212062500 +0300" stop="20261212065000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Çarpma testi merkezlerinde bilim ile hasar nasıl biraraya getiriliyor? Bir cep şemsiyesinin karmaşık mekanizması nasıl yapılır?</desc>
+  </programme>
+  <programme start="20261212065000 +0300" stop="20261212071500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Yeryüzünün en ıssız madenlerinden birinde demir cevheri nasıl çıkartılıyor? Bir kraliçeye layık avizeler nasıl yapılıyor?</desc>
+  </programme>
+  <programme start="20261212071500 +0300" stop="20261212074000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Istridye kabuklarını açmak için kullanılan bıçaklar nasıl yapılıyor? bilim insanları bir laboratuvarda geleceğin elmaslarını nasıl üretiyorlar?</desc>
+  </programme>
+  <programme start="20261212074000 +0300" stop="20261212083000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Yedi çocuklariyla birlikte medeniyetten uzakta yaşayan ve hayatta kalmak için birbirlerine ihtiyaç duyan browns ailesinin yaşamina taniklik etmek için alaska&apos;ya gidin.</desc>
+  </programme>
+  <programme start="20261212083000 +0300" stop="20261212092000 +0300" channel="DISC">
+    <title lang="tr">Alaska&apos;yı Mesken Tuttuk</title>
+    <desc lang="tr">Medeniyetten uzakta yaşayan ve bakir doğada hayatta kalmak için birbirlerine ihtiyaç duyan yedi çocuklu browns ailesiyle tanişmak için alaska&apos;nin kirsalina gidin.</desc>
+  </programme>
+  <programme start="20261212092000 +0300" stop="20261212094300 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Günlük sıradan eşyaların nasıl yapıldığı mercek altına alınıyor. Bu bölümün konuları: Trafik Lambası Direkleri, Kahve Filtreleri, Maden Ocağı Testereleri.</desc>
+  </programme>
+  <programme start="20261212094300 +0300" stop="20261212100500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Geciktirmeli kilitlerin, brovni bisküvilerinin, paletli paket dağiticilarinin ve kristal avizelerin nasil yapildiğini öğreniyoruz.</desc>
+  </programme>
+  <programme start="20261212100500 +0300" stop="20261212102800 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Günlük siradan eşyalarin nasil yapildiği mercek altina aliniyor. bu bölümün konulari: tespih ipliği, minik peperoni sosisi, sulama fiskiyeleri, deri eldivenler.</desc>
+  </programme>
+  <programme start="20261212102800 +0300" stop="20261212105000 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılmış?</title>
+    <desc lang="tr">Nefesle şişirilmiş pencere camlarinin, su pompalarinin, japon içkisi sake&apos;nin ve cimbizlarin nasil yapildiğini öğreniyoruz.</desc>
+  </programme>
+  <programme start="20261212105000 +0300" stop="20261212111300 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">New Orleans&apos;daki Mardi Gras törenlerindeki tekerlekli platformları nasıl yapıyorlar? Ayrıca akide yapmak için şeker nasıl karıştırılıyor, sündürülüyor ve çekiliyor?</desc>
+  </programme>
+  <programme start="20261212111300 +0300" stop="20261212113500 +0300" channel="DISC">
+    <title lang="tr">Nasıl Yapılır?</title>
+    <desc lang="tr">Dünyanın en pahalı çayı nasıl toplanıyor ve işleniyor? Ayrıca Polonya&apos;nın başkenti Varşova&apos;daki Siekierki elektrik santralı kentin evlerinin yarısını nasıl ısıtıyor?</desc>
+  </programme>
+  <programme start="20261212113500 +0300" stop="20261212122000 +0300" channel="DISC">
+    <title lang="tr">Tır Hikâyeleri</title>
+    <desc lang="tr">Tır şoförlüğü zor: Uzun çalışma saatleri, ağır yükler ve işlek yollar yaşadıkları zorluklardan sadece birkaçı. Almanya, İtalya ve Hollanda&apos;daki tırcılar yolculuklarını anlatıyor.</desc>
+  </programme>
+  <programme start="20261212122000 +0300" stop="20261212130500 +0300" channel="DISC">
+    <title lang="tr">Tır Hikâyeleri</title>
+    <desc lang="tr">Tır şoförlüğü zor: Uzun çalışma saatleri, ağır yükler ve işlek yollar yaşadıkları zorluklardan sadece birkaçı. Almanya, İtalya ve Hollanda&apos;daki tırcılar yolculuklarını anlatıyor.</desc>
+  </programme>
+  <programme start="20261212130500 +0300" stop="20261212135000 +0300" channel="DISC">
+    <title lang="tr">American Chopper: Babayla Oğul Karşı Karşıya</title>
+    <desc lang="tr">OCC İtalyan spor araba motosikletini bitirir, PJD Skil motosikletini lanse eder. Mikey temelli olarak ayrılınca, genç Teutul OCC&apos;ye giderek babasıyla şiddetli bir tartışmaya girer.</desc>
+  </programme>
+  <programme start="20261212135000 +0300" stop="20261212143500 +0300" channel="DISC">
+    <title lang="tr">Asfalt Kovboylari</title>
+    <desc lang="tr">Sürekli direksiyonda, müşteriler sürekli peşlerinde, eşleri binlerce mil uzakta. Kamyon sürücülerinin hayatı hiç de kolay değil. Ama yolların kıralı bu insanlar hiç değişmiyorlar.</desc>
+  </programme>
+  <programme start="20261212143500 +0300" stop="20261212152000 +0300" channel="DISC">
+    <title lang="tr">Amerikan Tamirhanesi</title>
+    <desc lang="tr">Shorty&apos;nin sağ kolu Joe Gomez 2009&apos;dan beri kanserle mücadelesine destek olan eşi için özel bir geniş kasalı Accord üretmek ister.</desc>
+  </programme>
+  <programme start="20261212152000 +0300" stop="20261212160500 +0300" channel="DISC">
+    <title lang="tr">Amerikan Tamirhanesi</title>
+    <desc lang="tr">Torununu trafik kazasında kaybeden Rick güvenlik projesi için para toplar, Shorty&apos;den müzayedede satılacak 1956 model bir Corvette&apos;i onarmasını ister.</desc>
+  </programme>
+  <programme start="20261212160500 +0300" stop="20261212165000 +0300" channel="DISC">
+    <title lang="tr">Sen Yandın Ahbap</title>
+    <desc lang="tr">John, daldırıldığı Meksika&apos;nın Yucatan yarımadası kıyısındaki zifiri karanlık sualtı mağaralarında boynuna kadar suyun içinde halsizlik ve hipotermi tehlikesi ile cebelleşiyor.</desc>
+  </programme>
+  <programme start="20261212165000 +0300" stop="20261212174000 +0300" channel="DISC">
+    <title lang="tr">Sen Yandın Ahbap</title>
+    <desc lang="tr">Bizimkiler Jake&apos;i Nikaragua&apos;daki Ölüm Adası ormanlarına bırakıyorlar. Onun gibi becerikli biri için yaşamı sürdürmeye yarayacak pek çok imkan var ama yılanlar ve timsahlar da var.</desc>
+  </programme>
+  <programme start="20261212174000 +0300" stop="20261212182500 +0300" channel="DISC">
+    <title lang="tr">Altın Peşi̇nde: Dave Turin&apos;i̇n Kayıp Madeni̇</title>
+    <desc lang="tr">Deneyimli altin avcisi dave turin, çömezlerden oluşan bir ekiple birlikte terk edilmiş madenleri inceleyerek gözden kaçmiş gizli hazineleri ariyor.</desc>
+  </programme>
+  <programme start="20261212182500 +0300" stop="20261212191500 +0300" channel="DISC">
+    <title lang="tr">Altın Peşi̇nde: Dave Turin&apos;i̇n Kayıp Madeni̇</title>
+    <desc lang="tr">Deneyimli altin avcisi dave turin, çömezlerden oluşan bir ekiple birlikte terk edilmiş madenleri inceleyerek gözden kaçmiş gizli hazineleri ariyor.</desc>
+  </programme>
+  <programme start="20261212191500 +0300" stop="20261212200000 +0300" channel="DISC">
+    <title lang="tr">Altın Peşi̇nde: Dave Turin&apos;i̇n Kayıp Madeni̇</title>
+    <desc lang="tr">Deneyimli altın avcısı Dave Turin, çömezlerden oluşan bir ekiple birlikte terk edilmiş madenleri inceleyerek gözden kaçmış gizli hazineleri arıyor.</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212210000 +0300" channel="DISC">
+    <title lang="tr">Altın Peşi̇nde: Dave Turin&apos;i̇n Kayıp Madeni̇</title>
+    <desc lang="tr">Dave ve ekibi, 11 kiloluk sezonluk hedeflerini aşmak için çabaliyor. ama erken yağan kar, ağir siyah kumlar ve yerel halktan gelen baski operasyonlarini sekteye uğratabilir.</desc>
+  </programme>
+  <programme start="20261212210000 +0300" stop="20261212220000 +0300" channel="DISC">
+    <title lang="tr">Gizemli Keşifler</title>
+    <desc lang="tr">Josh, Nikola Tesla&apos;nın Ölüm Işını&apos;nı, içine şeytan girmiş bir rahibenin gizemli mesajını ve Delfi Kâhini&apos;nin kehanetlerinin kaynağını araştırır.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212225000 +0300" channel="DISC">
+    <title lang="tr">Gizemli Keşifler</title>
+    <desc lang="tr">Josh, Edgar Allan Poe&apos;nun ölümünü, Gençlik Pınarı arayışının ardındaki gerçeği ve meşhur bir cinayet vakasındaki yeni DNA kanıtını araştırır.</desc>
+  </programme>
+  <programme start="20261212225000 +0300" stop="20261212233500 +0300" channel="DISC">
+    <title lang="tr">Bilinmeyene Yolculuk</title>
+    <desc lang="tr">Josh Gates, Filipinler&apos;de, II. Dünya Savaşı&apos;ndan bu yana saklı durumda olan Yamashita Altınını arayan iki hazine avcısına katılır.</desc>
+  </programme>
   <programme start="20261206230000 +0300" stop="20261207010000 +0300" channel="ID">
     <title lang="tr">Samuel Little&apos;ın 93 Kurbanı</title>
     <desc lang="tr">Samuel Little&apos;ın cinayetlerinin büyük bir kısmını ortaya çıkardıktan sonra, uzman bir ekip öldürdüğünü iddia ettiği 90&apos;dan fazla kurbanın kimliklerini keşfetmek zorundadır.</desc>
@@ -7468,6 +8283,70 @@
   <programme start="20261212070000 +0300" stop="20261212080000 +0300" channel="ID">
     <title lang="tr">İnternetteki Şeytan</title>
     <desc lang="tr">CeCe arkadaşlık uygulamasında tanıştığı bir adama bağlanır. Adam işi için ondan para istediğinde memnuniyetle kabul eder. Bir aşk dolandırıcılığının kurbanı olduğundan habersizdir.</desc>
+  </programme>
+  <programme start="20261212080000 +0300" stop="20261212090000 +0300" channel="ID">
+    <title lang="tr">Amerikan Canavarı</title>
+    <desc lang="tr">Stephen ve Becky Vargas görünüşte her şeye sahiptir. Ama mükemmel görünen bu hayatın ardında, akıl almaz bir şiddet, evliliklerini bir cinayetle sona erdirir.</desc>
+  </programme>
+  <programme start="20261212090000 +0300" stop="20261212100000 +0300" channel="ID">
+    <title lang="tr">Amerikan Canavarı</title>
+    <desc lang="tr">Terry Thrift ortadan kaybolduğunda kimse nedenini bilmez. Kayboluşunun ardındaki gizem 20 yıl boyunca çözülemez.</desc>
+  </programme>
+  <programme start="20261212100000 +0300" stop="20261212110000 +0300" channel="ID">
+    <title lang="tr">Gone</title>
+    <desc lang="tr">17 yaşındaki Chris, okula gitmek için evden çıkar ve kaybolur. Yıllar boyunca vaka çözülemez, ancak bir dedektif olayı inceleyince dosyayı tekrar açmaya değer bulur.</desc>
+  </programme>
+  <programme start="20261212110000 +0300" stop="20261212120000 +0300" channel="ID">
+    <title lang="tr">Gone</title>
+    <desc lang="tr">İki ergen kaybolunca, bölge sakinleri şaşkınlık geçirir. Yıllar sonra vaka tekrar açılınca bir ipucu soruşturanları, burunlarının ucundaki cevaplara yönlendirir.</desc>
+  </programme>
+  <programme start="20261212120000 +0300" stop="20261212130000 +0300" channel="ID">
+    <title lang="tr">Amerikan Canavarı: Güç Zehirlenmesi</title>
+    <desc lang="tr">Saygın bir polis olan Billy Fields, genç bir annenin cinayetini aydınlatamaz. Olayın çözülememesinin sebebi ise yıllar sonra ortaya çıkar.</desc>
+  </programme>
+  <programme start="20261212130000 +0300" stop="20261212140000 +0300" channel="ID">
+    <title lang="tr">Amerikan Canavarı: Güç Zehirlenmesi</title>
+    <desc lang="tr">Papaz Schirmer, cemaati tarafından sevilen bir isimdir. Ancak dedektifler, önceki eşlerinin ölümlerini araştırırken korkunç bir canavar ortaya çıkar.</desc>
+  </programme>
+  <programme start="20261212140000 +0300" stop="20261212150000 +0300" channel="ID">
+    <title lang="tr">Kayıp</title>
+    <desc lang="tr">Patty Vaughan çocuklarına düşkün olsa da, kocasıyla arası iyi değildir. Ailesinin yanından ayrıldıktan 24 saat sonra arabası lastiği patlamış halde bulunur.</desc>
+  </programme>
+  <programme start="20261212150000 +0300" stop="20261212160000 +0300" channel="ID">
+    <title lang="tr">Kayıp</title>
+    <desc lang="tr">Koşmaya giden 19 yaşındaki öğrenci Rachel Cooke ortadan kaybolur. Tam dosya rafa kaldırılacakken bulunan bir zanlı, korkunç bir kaçırma ve cinayet öyküsü anlatır.</desc>
+  </programme>
+  <programme start="20261212160000 +0300" stop="20261212170000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Chris Coleman Hristiyan vaizliğinin Güvenlik Şefi olarak başladığı yeni işinde tehditkâr e-postalar almaya başlıyor. Daha sonra bir trajediyle karşı karşıya kalıyor.</desc>
+  </programme>
+  <programme start="20261212170000 +0300" stop="20261212180000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">12 yaşındaki Justin Bloxom, MySpace bağımlısıdır ve cep telefonuna çok düşkündür. Bir gece Justin yeni bir arkadaşla tanışmak için gizlice çıkar ancak asla geri dönmez.</desc>
+  </programme>
+  <programme start="20261212180000 +0300" stop="20261212190000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Robert ve Grace adlı iki genç internette tanışıyor ve âşık oluyor. Grace&apos;in babası gerçek dünyada tanışmalarına engel olunca, gençler internette karanlık bir plan tasarlıyor.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212200000 +0300" channel="ID">
+    <title lang="tr">Yalanlar Zinciri</title>
+    <desc lang="tr">Jamie Stice yedi aylık hamiledir. Ancak bebeğin babası olmadığından, umutlarını ve korkularını paylaşmak için internette dolaşır.</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212203000 +0300" channel="ID">
+    <title lang="tr">Bir Katilin Alametleri</title>
+    <desc lang="tr">Bir çukura atılmış genç bir kadının faili meçhul cinayetine dair 10 yıl sonra gelen bir itiraf, sapık bir psikopatın gerçek yüzünü ortaya çıkarır.</desc>
+  </programme>
+  <programme start="20261212203000 +0300" stop="20261212220000 +0300" channel="ID">
+    <title lang="tr">Söylediği Herşey Yalandı</title>
+    <desc lang="tr">(He Lied About Everything) Cerrah Paolo Macchiarini rejeneratif tıbbı bir gerçekliğe dönüştürerek herkesin takdirini kazanmıştı - ta ki üçkağıtçılığı ve sahte peygamberliği ortaya çıkana kadar.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212230000 +0300" channel="ID">
+    <title lang="tr">Ölü Dosyalar</title>
+    <desc lang="tr">Amy ve Steve, nişanlısının karanlık bir varlık tarafından ele geçirildiğine inanan bir kadına yardım eder. Kadının evinde korkunç gölgeler dolaşır.</desc>
+  </programme>
+  <programme start="20261212230000 +0300" stop="20261213000000 +0300" channel="ID">
+    <title lang="tr">Ghost Asylum</title>
+    <desc lang="tr">Amerika&apos;nın en tutkulu paranormal ekiplerinden biri olan Tennessee Wraith Chasers, terk edilmiş ve perili bir akıl hastanesini araştırmak üzere Missouri&apos;ye gidiyor.</desc>
   </programme>
   <programme start="20261206233000 +0300" stop="20261207000000 +0300" channel="FTV">
     <title lang="tr">Fendi</title>
@@ -8480,6 +9359,150 @@
   <programme start="20261212053000 +0300" stop="20261212060000 +0300" channel="FTV">
     <title lang="tr">Lingerie</title>
     <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
+  <programme start="20261212060000 +0300" stop="20261212063000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261212063000 +0300" stop="20261212070000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261212070000 +0300" stop="20261212073000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261212073000 +0300" stop="20261212080000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261212080000 +0300" stop="20261212083000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261212083000 +0300" stop="20261212090000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261212090000 +0300" stop="20261212093000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261212093000 +0300" stop="20261212100000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261212100000 +0300" stop="20261212103000 +0300" channel="FTV">
+    <title lang="tr">Fashion From America</title>
+    <desc lang="tr">What does real patriotism mean? Made In USA showcases heirloom quality pieces produced in America and handpicks the assortment of timeless classics and reinvented styles.</desc>
+  </programme>
+  <programme start="20261212103000 +0300" stop="20261212110000 +0300" channel="FTV">
+    <title lang="tr">Fashion From America</title>
+    <desc lang="tr">What does real patriotism mean? Made In USA showcases heirloom quality pieces produced in America and handpicks the assortment of timeless classics and reinvented styles.</desc>
+  </programme>
+  <programme start="20261212110000 +0300" stop="20261212113000 +0300" channel="FTV">
+    <title lang="tr">Kendall Jenner</title>
+    <desc lang="tr">Are Insta celebrities on your radar? Get off with No.1 highest-paid model in the world Kendall Jenner for a fabulous story on her rapid career ascent.</desc>
+  </programme>
+  <programme start="20261212113000 +0300" stop="20261212120000 +0300" channel="FTV">
+    <title lang="tr">Kendall Jenner</title>
+    <desc lang="tr">Are Insta celebrities on your radar? Get off with No.1 highest-paid model in the world Kendall Jenner for a fabulous story on her rapid career ascent.</desc>
+  </programme>
+  <programme start="20261212120000 +0300" stop="20261212123000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261212123000 +0300" stop="20261212130000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261212130000 +0300" stop="20261212133000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261212133000 +0300" stop="20261212140000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261212140000 +0300" stop="20261212143000 +0300" channel="FTV">
+    <title lang="tr">New York Fashion Week</title>
+    <desc lang="tr">Don&apos;t miss the news from New York Fashion Week, the one that opens the season of global fashion weeks and has a major influence on trends of current and upcoming seasons!</desc>
+  </programme>
+  <programme start="20261212143000 +0300" stop="20261212150000 +0300" channel="FTV">
+    <title lang="tr">New York Fashion Week</title>
+    <desc lang="tr">Don&apos;t miss the news from New York Fashion Week, the one that opens the season of global fashion weeks and has a major influence on trends of current and upcoming seasons!</desc>
+  </programme>
+  <programme start="20261212150000 +0300" stop="20261212153000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261212153000 +0300" stop="20261212160000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261212160000 +0300" stop="20261212163000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261212163000 +0300" stop="20261212170000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261212170000 +0300" stop="20261212173000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261212173000 +0300" stop="20261212180000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261212180000 +0300" stop="20261212183000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261212183000 +0300" stop="20261212190000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212193000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261212193000 +0300" stop="20261212200000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261212200000 +0300" stop="20261212203000 +0300" channel="FTV">
+    <title lang="tr">Fashion From South Korea</title>
+    <desc lang="tr">Get a clue about the worldwide success of Korean fashion, its unique expressive style reflecting the sense of individuality. It is focused on utmost comfort but offers us a cute and effortless look.</desc>
+  </programme>
+  <programme start="20261212203000 +0300" stop="20261212210000 +0300" channel="FTV">
+    <title lang="tr">Fashion From South Korea</title>
+    <desc lang="tr">Get a clue about the worldwide success of Korean fashion, its unique expressive style reflecting the sense of individuality. It is focused on utmost comfort but offers us a cute and effortless look.</desc>
+  </programme>
+  <programme start="20261212210000 +0300" stop="20261212213000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261212213000 +0300" stop="20261212220000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261212220000 +0300" stop="20261212223000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261212223000 +0300" stop="20261212230000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261212230000 +0300" stop="20261212233000 +0300" channel="FTV">
+    <title lang="tr">Kendall Jenner</title>
+    <desc lang="tr">Are Insta celebrities on your radar? Get off with No.1 highest-paid model in the world Kendall Jenner for a fabulous story on her rapid career ascent.</desc>
+  </programme>
+  <programme start="20261212233000 +0300" stop="20261213000000 +0300" channel="FTV">
+    <title lang="tr">Kendall Jenner</title>
+    <desc lang="tr">Are Insta celebrities on your radar? Get off with No.1 highest-paid model in the world Kendall Jenner for a fabulous story on her rapid career ascent.</desc>
   </programme>
   <programme start="20261206210000 +0300" stop="20261207000000 +0300" channel="SZC">
     <title lang="tr">Sözcü Tv Yayını</title>
@@ -20273,13 +21296,13 @@
     <title lang="tr">Küçük Ağa</title>
     <desc lang="tr">Boşanma kararı alan anne ve babasını yeniden bir araya getirmeye çalışan 6 yaşındaki Mehmet Can&apos;ın hikâyesini konu alıyor.</desc>
   </programme>
-  <programme start="20261208090000 +0300" stop="20261208113000 +0300" channel="KANALD">
+  <programme start="20261208090000 +0300" stop="20261208110000 +0300" channel="KANALD">
     <title lang="tr">Neler Oluyor Hayatta?</title>
     <desc lang="tr">Kanal D&apos;nin sevilen sabah programı &quot;Neler Oluyor Hayatta&quot; hafta içi her gün canlı yayınla ekrana gelmeye devam ediyor.</desc>
   </programme>
-  <programme start="20261208113000 +0300" stop="20261208134500 +0300" channel="KANALD">
-    <title lang="tr">Yaprak Dökümü</title>
-    <desc lang="tr">Yaprak Dökümü Ali Rıza Bey ve ailesinin İstanbul&apos;a taşınmasıyla başlayan, ahlaki değerlerin zamanla sınandığı dramatik bir aile hikayesini konu alır.</desc>
+  <programme start="20261208110000 +0300" stop="20261208134500 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
   <programme start="20261208134500 +0300" stop="20261208164500 +0300" channel="KANALD">
     <title lang="tr">Gelinim Mutfakta</title>
@@ -20293,21 +21316,21 @@
     <title lang="tr">Kanal D Ana Haber</title>
     <desc lang="tr">Günün öne çıkan gelişmeleri Türkiye ve dünyanın gündemiyle Kanal D Ana Haberde izleyiciyle buluşuyor. Siyaset ekonomi ve toplumdan önemli başlıklar ekrana taşınıyor.</desc>
   </programme>
-  <programme start="20261208200000 +0300" stop="20261209001500 +0300" channel="KANALD">
-    <title lang="tr">Haysiyet</title>
-    <desc lang="tr">Güç, adalet ve sadakat arasında sıkışan hayatlar; geçmişin sırlarıyla birlikte yeni çatışmaları ortaya çıkarıyor.</desc>
+  <programme start="20261208200000 +0300" stop="20261208223000 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
-  <programme start="20261209001500 +0300" stop="20261209030000 +0300" channel="KANALD">
-    <title lang="tr">Güller Ve Günahlar</title>
-    <desc lang="tr">Güller ve Günahlar, tutkulu aşklar, karanlık sırlar ve ihanetler etrafında örülen bir aile ve toplumsal dramı izleyiciyle buluşturan duygusal bir Türk dizisidir.</desc>
+  <programme start="20261208223000 +0300" stop="20261209013000 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
-  <programme start="20261209030000 +0300" stop="20261209053000 +0300" channel="KANALD">
+  <programme start="20261209013000 +0300" stop="20261209040000 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
+  </programme>
+  <programme start="20261209040000 +0300" stop="20261209070000 +0300" channel="KANALD">
     <title lang="tr">Gelinim Mutfakta</title>
     <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
-  </programme>
-  <programme start="20261209053000 +0300" stop="20261209070000 +0300" channel="KANALD">
-    <title lang="tr">Üç Kız Kardeş</title>
-    <desc lang="tr">Satış rekorları kıran romandan uyarlanan dizi, üç kız kardeşin hayat mücadelesini, aile bağlarını ve sırlarla dolu geçmişlerini etkileyici bir dille anlatıyor.</desc>
   </programme>
   <programme start="20261209070000 +0300" stop="20261209090000 +0300" channel="KANALD">
     <title lang="tr">Küçük Ağa</title>
@@ -20326,18 +21349,26 @@
     <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
   </programme>
   <programme start="20261209164500 +0300" stop="20261209190000 +0300" channel="KANALD">
-    <title lang="tr">Daha 17</title>
-    <desc lang="tr">17 yaşındaki bir grup gencin lise yıllarında yaşadığı dostluklar, ilk aşklar ve hayal kırıklıkları etrafında şekillenen bir dizi.</desc>
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
-  <programme start="20261209190000 +0300" stop="20261210020000 +0300" channel="KANALD">
+  <programme start="20261209190000 +0300" stop="20261209200000 +0300" channel="KANALD">
     <title lang="tr">Kanal D Ana Haber</title>
     <desc lang="tr">Günün öne çıkan gelişmeleri Türkiye ve dünyanın gündemiyle Kanal D Ana Haberde izleyiciyle buluşuyor. Siyaset ekonomi ve toplumdan önemli başlıklar ekrana taşınıyor.</desc>
   </programme>
-  <programme start="20261210020000 +0300" stop="20261210040000 +0300" channel="KANALD">
+  <programme start="20261209200000 +0300" stop="20261210003000 +0300" channel="KANALD">
+    <title lang="tr">Sinema</title>
+    <desc lang="tr">Çeşitli film türleri komedi, aksiyon aracılığıyla önümüzdeki dakikalarda eğlenecek ve keyifli vakit geçireceksiniz.</desc>
+  </programme>
+  <programme start="20261210003000 +0300" stop="20261210023000 +0300" channel="KANALD">
+    <title lang="tr">Sinema</title>
+    <desc lang="tr">Çeşitli film türleri komedi, aksiyon aracılığıyla önümüzdeki dakikalarda eğlenecek ve keyifli vakit geçireceksiniz.</desc>
+  </programme>
+  <programme start="20261210023000 +0300" stop="20261210043000 +0300" channel="KANALD">
     <title lang="tr">Gelinim Mutfakta</title>
     <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
   </programme>
-  <programme start="20261210040000 +0300" stop="20261210070000 +0300" channel="KANALD">
+  <programme start="20261210043000 +0300" stop="20261210070000 +0300" channel="KANALD">
     <title lang="tr">Üç Kız Kardeş</title>
     <desc lang="tr">Satış rekorları kıran romandan uyarlanan dizi, üç kız kardeşin hayat mücadelesini, aile bağlarını ve sırlarla dolu geçmişlerini etkileyici bir dille anlatıyor.</desc>
   </programme>
@@ -21116,5 +22147,129 @@
   <programme start="20261211231500 +0300" stop="20261212000000 +0300" channel="FX">
     <title lang="tr">Interior Chinatown</title>
     <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Bir Çin Mahallesi garsonu kendini bir gizemin içinde bulur.</desc>
+  </programme>
+  <programme start="20261212000000 +0300" stop="20261212004500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212004500 +0300" stop="20261212013000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212013000 +0300" stop="20261212021500 +0300" channel="FX">
+    <title lang="tr">Tracker</title>
+    <desc lang="tr">Colter, kocasıyla tartıştıktan sonra kayıplara karışan bir kadını bulmak için tutulur.</desc>
+  </programme>
+  <programme start="20261212021500 +0300" stop="20261212030000 +0300" channel="FX">
+    <title lang="tr">High Potential</title>
+    <desc lang="tr">Gece yarısı yapılan lüks araba soygunu kanlı biter.</desc>
+  </programme>
+  <programme start="20261212030000 +0300" stop="20261212034500 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212034500 +0300" stop="20261212043000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">White Collar – Company Man, Matt Bomer&apos;ın başrolünde olduğu dizinin 2. sezonunda, kurumsal sırlar ve zekice planlanmış bir suçun merkezde olduğu heyecanlı bir bölüm.</desc>
+  </programme>
+  <programme start="20261212043000 +0300" stop="20261212045000 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261212045000 +0300" stop="20261212051500 +0300" channel="FX">
+    <title lang="tr">How I Met Your Mother</title>
+    <desc lang="tr">How I Met Your Mother, Ted Mosby&apos;nin çocuklarına anneleriyle nasıl tanıştığını anlattığı eğlenceli, romantik ve sıcak bir komedi dizisidir.</desc>
+  </programme>
+  <programme start="20261212051500 +0300" stop="20261212060000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212060000 +0300" stop="20261212064500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212064500 +0300" stop="20261212073000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212073000 +0300" stop="20261212081500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212081500 +0300" stop="20261212090000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212090000 +0300" stop="20261212095000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212095000 +0300" stop="20261212104000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261212104000 +0300" stop="20261212113000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261212113000 +0300" stop="20261212122000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">Çekici dolandırıcı Neal Caffrey hapishaneden kaçar, ancak düşmanı FBI Ajanı Peter Burke tarafından yeniden yakalanır. Birkaç seçeneğe sahip olan Caffrey, nihai özgürlüğü karşılığında büronun diğer yakalanması zor suçluları alt etmesine yardım eder. Ancak çok geçmeden Caffrey, kendini hapse ya da ölüme geri döndürmek isteyenlerle kedi fare oyunu oynarken bulur.</desc>
+  </programme>
+  <programme start="20261212122000 +0300" stop="20261212131000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">White Collar – Prisoner&apos;s Dilemma, Matt Bomer&apos;ın başrolünde olduğu dizinin 2. sezonunda, güven ve sadakat temalarının sınandığı gerilim dolu bir bölüm.</desc>
+  </programme>
+  <programme start="20261212131000 +0300" stop="20261212140000 +0300" channel="FX">
+    <title lang="tr">White Collar</title>
+    <desc lang="tr">White Collar – Company Man, Matt Bomer&apos;ın başrolünde olduğu dizinin 2. sezonunda, kurumsal sırlar ve zekice planlanmış bir suçun merkezde olduğu heyecanlı bir bölüm.</desc>
+  </programme>
+  <programme start="20261212140000 +0300" stop="20261212145000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212145000 +0300" stop="20261212154000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212154000 +0300" stop="20261212163000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212163000 +0300" stop="20261212172000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212172000 +0300" stop="20261212181000 +0300" channel="FX">
+    <title lang="tr">The Resident</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) The Resident, ülkenin dört bir yanındaki hastanelerde hem iyi hem kötü olmak üzere gerçekte olanları açığa çıkarmak için olayların perdesini aralar. Chastain Hastanesi&apos;nde her gün kişisel ve mesleki zorluklarla karşı karşıya kalan bir grup doktorun başından geçenleri anlatır.</desc>
+  </programme>
+  <programme start="20261212181000 +0300" stop="20261212190000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212190000 +0300" stop="20261212194500 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212194500 +0300" stop="20261212203000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212203000 +0300" stop="20261212213000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212213000 +0300" stop="20261212222000 +0300" channel="FX">
+    <title lang="tr">Castle</title>
+    <desc lang="tr">(TÜRKÇE ALTYAZI VE DUBLAJ SEÇENEĞİYLE) Başarılı cinayet-gizem romanı yazarı Richard Castle ile tanışın! Castle o kadar başarılı ki fanlarından biri, kitaplarındaki cinayetleri aynı şekilde işlemeye başladığında yolu NYPD&apos;den Kate Beckett ile kesişir ve bu cinayetleri birlikte çözmeye çalışırlar.</desc>
+  </programme>
+  <programme start="20261212222000 +0300" stop="20261212231000 +0300" channel="FX">
+    <title lang="tr">The Veil</title>
+    <desc lang="tr">Bir kadın sakladığı sırla, diğeri gerçeği ortaya çıkarma göreviyle yola çıkar. Güven, ihanet ve tehlike iç içedir.</desc>
+  </programme>
+  <programme start="20261212231000 +0300" stop="20261213000000 +0300" channel="FX">
+    <title lang="tr">High Potential</title>
+    <desc lang="tr">Gece yarısı yapılan lüks araba soygunu kanlı biter.</desc>
   </programme>
 </tv>
