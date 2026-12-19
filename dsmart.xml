@@ -5017,10 +5017,6 @@
     <title lang="tr">Konserde</title>
     <desc lang="tr">Müziğin ritmi, sahnenin enerjisi ve unutulmaz anlarla dolu bir konser deneyimi izleyicileri benzersiz bir yolculuğa çıkarıyor.</desc>
   </programme>
-  <programme start="20261219050000 +0300" stop="20261219053500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
-  </programme>
   <programme start="20261219053500 +0300" stop="20261219055000 +0300" channel="DOCU">
     <title lang="tr">Dünyada Ne Var</title>
     <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
@@ -5057,13 +5053,9 @@
     <title lang="tr">Günlük Elementler</title>
     <desc lang="tr">Helyumdan kurşuna temel elementlerin günlük yaşamı nasıl etkilediğini anlatan bilgilendirici bir bölüm.</desc>
   </programme>
-  <programme start="20261219081500 +0300" stop="20261219083500 +0300" channel="DOCU">
+  <programme start="20261219081500 +0300" stop="20261219084000 +0300" channel="DOCU">
     <title lang="tr">Ülkemde Sokak Futbolu</title>
     <desc lang="tr">Sokak futbolu, gelişmekte olan ülkelerde çocuklara umut ve dayanışma sunan bir araca dönüşüyor.</desc>
-  </programme>
-  <programme start="20261219083500 +0300" stop="20261219084000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261219084000 +0300" stop="20261219091000 +0300" channel="DOCU">
     <title lang="tr">Mavi Dünya</title>
@@ -5109,13 +5101,9 @@
     <title lang="tr">Hindistanda Gezinti</title>
     <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
   </programme>
-  <programme start="20261219121500 +0300" stop="20261219124000 +0300" channel="DOCU">
+  <programme start="20261219121500 +0300" stop="20261219124500 +0300" channel="DOCU">
     <title lang="tr">Dünyada Ne Var</title>
     <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
-  </programme>
-  <programme start="20261219124000 +0300" stop="20261219124500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261219124500 +0300" stop="20261219133500 +0300" channel="DOCU">
     <title lang="tr">Berber - Suya Dair Bir Macera</title>
@@ -5305,13 +5293,9 @@
     <title lang="tr">Tekneler Ve İnsanlar</title>
     <desc lang="tr">Tekneyle seyahat etmek paha biçilmez bir Özgürlük duygusu taşır ve tüm yolculara sonsuz yeni manzaralar sunar. Dünyanın dört bir yanındaki su yollarında tekneler, ister mal taşısınlar, ister uzak bölgelerde kamu hizmeti ya da servis görevi görsünler, günlük yaşamın vazgeçilmez bir aracıdır.</desc>
   </programme>
-  <programme start="20261220044000 +0300" stop="20261220051000 +0300" channel="DOCU">
+  <programme start="20261220044000 +0300" stop="20261220052500 +0300" channel="DOCU">
     <title lang="tr">Ülkemde Sokak Futbolu</title>
     <desc lang="tr">Sokak futbolu, gelişmekte olan ülkelerde çocuklara umut ve dayanışma sunan bir araca dönüşüyor.</desc>
-  </programme>
-  <programme start="20261220051000 +0300" stop="20261220052500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261220052500 +0300" stop="20261220055500 +0300" channel="DOCU">
     <title lang="tr">Avrupa Adaları</title>
@@ -5393,13 +5377,9 @@
     <title lang="tr">Nerede Yaşadığını Göster</title>
     <desc lang="tr">Belgesel, insanların güvenle yaşayabilecekleri ve bir toplum olarak işlev görebilecekleri mekânları nasıl kurduklarını araştırıyor.</desc>
   </programme>
-  <programme start="20261220114500 +0300" stop="20261220115000 +0300" channel="DOCU">
+  <programme start="20261220114500 +0300" stop="20261220121000 +0300" channel="DOCU">
     <title lang="tr">İlginç Bilim</title>
     <desc lang="tr">Tarihte çok az madde insanlık üzerinde barut kadar derin bir etkiye sahip olmuştur ve yine de keşfi muhtemelen bir kazaydı!</desc>
-  </programme>
-  <programme start="20261220115000 +0300" stop="20261220121000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261220121000 +0300" stop="20261220124500 +0300" channel="DOCU">
     <title lang="tr">Konserde</title>
@@ -5433,13 +5413,9 @@
     <title lang="tr">Müzik Gezgini</title>
     <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
   </programme>
-  <programme start="20261220152500 +0300" stop="20261220153000 +0300" channel="DOCU">
+  <programme start="20261220152500 +0300" stop="20261220155500 +0300" channel="DOCU">
     <title lang="tr">Müzik Gezgini</title>
     <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
-  </programme>
-  <programme start="20261220153000 +0300" stop="20261220155500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261220155500 +0300" stop="20261220163000 +0300" channel="DOCU">
     <title lang="tr">Tekneler Ve İnsanlar</title>
@@ -5473,13 +5449,9 @@
     <title lang="tr">Tekneler Ve İnsanlar</title>
     <desc lang="tr">Tekneyle seyahat etmek paha biçilmez bir Özgürlük duygusu taşır ve tüm yolculara sonsuz yeni manzaralar sunar. Dünyanın dört bir yanındaki su yollarında tekneler, ister mal taşısınlar, ister uzak bölgelerde kamu hizmeti ya da servis görevi görsünler, günlük yaşamın vazgeçilmez bir aracıdır.</desc>
   </programme>
-  <programme start="20261220184500 +0300" stop="20261220191500 +0300" channel="DOCU">
+  <programme start="20261220184500 +0300" stop="20261220193000 +0300" channel="DOCU">
     <title lang="tr">Müzik Gezgini</title>
     <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
-  </programme>
-  <programme start="20261220191500 +0300" stop="20261220193000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261220193000 +0300" stop="20261220194000 +0300" channel="DOCU">
     <title lang="tr">Yeni Sınır</title>
@@ -5649,13 +5621,9 @@
     <title lang="tr">Avrupa Adaları</title>
     <desc lang="tr">Avrupa kıtasının farklı bölgelerinde yer alan adalar, coğrafi oluşumları, ekosistemleri ve kültürel kimlikleriyle kapsamlı biçimde inceleniyor</desc>
   </programme>
-  <programme start="20261221085000 +0300" stop="20261221091000 +0300" channel="DOCU">
+  <programme start="20261221085000 +0300" stop="20261221091500 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
     <desc lang="tr">Tanzanya&apos;nın büyük şehirlerinde tarih, kültür ve modern yaşamın iç içe geçtiği çarpıcı bir gezi.</desc>
-  </programme>
-  <programme start="20261221091000 +0300" stop="20261221091500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261221091500 +0300" stop="20261221093500 +0300" channel="DOCU">
     <title lang="tr">Ülkemde Sokak Futbolu</title>
@@ -5693,13 +5661,9 @@
     <title lang="tr">Yeni Sınır</title>
     <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
   </programme>
-  <programme start="20261221124000 +0300" stop="20261221124500 +0300" channel="DOCU">
+  <programme start="20261221124000 +0300" stop="20261221131000 +0300" channel="DOCU">
     <title lang="tr">Müzik Gezgini</title>
     <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
-  </programme>
-  <programme start="20261221124500 +0300" stop="20261221131000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261221131000 +0300" stop="20261221134500 +0300" channel="DOCU">
     <title lang="tr">Ayrım</title>
@@ -5745,13 +5709,9 @@
     <title lang="tr">Afrika&apos;da Gezinti</title>
     <desc lang="tr">Tanzanya&apos;nın büyük şehirlerinde tarih, kültür ve modern yaşamın iç içe geçtiği çarpıcı bir gezi.</desc>
   </programme>
-  <programme start="20261221162500 +0300" stop="20261221163500 +0300" channel="DOCU">
+  <programme start="20261221162500 +0300" stop="20261221172000 +0300" channel="DOCU">
     <title lang="tr">Uzaktan Kontrollü Savaş</title>
     <desc lang="tr">İnsansız sistemler ve uzaktan kumandalı silah teknolojileri modern savaş anlayışını nasıl değiştiriyor?</desc>
-  </programme>
-  <programme start="20261221163500 +0300" stop="20261221172000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261221172000 +0300" stop="20261221172500 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
@@ -5789,13 +5749,9 @@
     <title lang="tr">Nerede Yaşadığını Göster</title>
     <desc lang="tr">Belgesel, insanların güvenle yaşayabilecekleri ve bir toplum olarak işlev görebilecekleri mekânları nasıl kurduklarını araştırıyor.</desc>
   </programme>
-  <programme start="20261221193500 +0300" stop="20261221194000 +0300" channel="DOCU">
+  <programme start="20261221193500 +0300" stop="20261221200000 +0300" channel="DOCU">
     <title lang="tr">Müzik Gezgini</title>
     <desc lang="tr">Dünyanın dört bir yanındaki ritimleri, kültürleri ve müzikal hikâyeleri keşfeden renkli bir yolculuk.</desc>
-  </programme>
-  <programme start="20261221194000 +0300" stop="20261221200000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261221200000 +0300" stop="20261221202500 +0300" channel="DOCU">
     <title lang="tr">Endülüs: Fas Mimarisi</title>
@@ -5821,13 +5777,9 @@
     <title lang="tr">Uzayın İçinde</title>
     <desc lang="tr">Uzayın derinliklerine bilimsel bir bakış… Kozmik yapılar ve evrenin bilinmeyenleri inceleniyor.</desc>
   </programme>
-  <programme start="20261221221500 +0300" stop="20261221224500 +0300" channel="DOCU">
+  <programme start="20261221221500 +0300" stop="20261221225500 +0300" channel="DOCU">
     <title lang="tr">Avrupa Adaları</title>
     <desc lang="tr">Avrupa kıtasının farklı bölgelerinde yer alan adalar, coğrafi oluşumları, ekosistemleri ve kültürel kimlikleriyle kapsamlı biçimde inceleniyor</desc>
-  </programme>
-  <programme start="20261221224500 +0300" stop="20261221225500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261221225500 +0300" stop="20261221231000 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
@@ -5873,13 +5825,9 @@
     <title lang="tr">Mavi Dünya</title>
     <desc lang="tr">Dünya&apos;nın okyanuslarını ve sualtı yaşamını keşfeden görsel açıdan zengin bir belgesel serisi.</desc>
   </programme>
-  <programme start="20261222014000 +0300" stop="20261222015000 +0300" channel="DOCU">
+  <programme start="20261222014000 +0300" stop="20261222023000 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;nın En Ölümcülleri</title>
     <desc lang="tr">Afrika savanlarında hayatta kalma mücadelesi… Kıtanın en etkili yırtıcıları yakından inceleniyor.</desc>
-  </programme>
-  <programme start="20261222015000 +0300" stop="20261222023000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222023000 +0300" stop="20261222024500 +0300" channel="DOCU">
     <title lang="tr">Nerede Yaşadığını Göster</title>
@@ -5913,13 +5861,9 @@
     <title lang="tr">Dünyada Ne Var</title>
     <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
   </programme>
-  <programme start="20261222044500 +0300" stop="20261222050500 +0300" channel="DOCU">
+  <programme start="20261222044500 +0300" stop="20261222051500 +0300" channel="DOCU">
     <title lang="tr">Mavi Dünya</title>
     <desc lang="tr">Dünya&apos;nın okyanuslarını ve sualtı yaşamını keşfeden görsel açıdan zengin bir belgesel serisi.</desc>
-  </programme>
-  <programme start="20261222050500 +0300" stop="20261222051500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222051500 +0300" stop="20261222054000 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
@@ -5961,13 +5905,9 @@
     <title lang="tr">Yeni Sınır</title>
     <desc lang="tr">Araştırmalarının ve teknolojik keşiflerin en yeni evresini, teleskoplardan Mars&apos;a insan yolculuklarına kadar bilimin kalbinden aktaran etkileyici belgesel serisidir.</desc>
   </programme>
-  <programme start="20261222075500 +0300" stop="20261222081500 +0300" channel="DOCU">
+  <programme start="20261222075500 +0300" stop="20261222082500 +0300" channel="DOCU">
     <title lang="tr">Dünyada Ne Var</title>
     <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
-  </programme>
-  <programme start="20261222081500 +0300" stop="20261222082500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222082500 +0300" stop="20261222085000 +0300" channel="DOCU">
     <title lang="tr">Uzayın İçinde</title>
@@ -6005,13 +5945,9 @@
     <title lang="tr">Dünyada Ne Var</title>
     <desc lang="tr">Küresel değişimleri toplumsal, ekonomik ve çevresel boyutlarıyla inceleyen güncel ve çok katmanlı bir belgesel.</desc>
   </programme>
-  <programme start="20261222110500 +0300" stop="20261222113000 +0300" channel="DOCU">
+  <programme start="20261222110500 +0300" stop="20261222115500 +0300" channel="DOCU">
     <title lang="tr">Yaratıcı Katiller</title>
     <desc lang="tr">Milyonlarca antilop ve zebra göç yolunda nehirleri aşarken dev timsahlar pusuda bekliyor.....</desc>
-  </programme>
-  <programme start="20261222113000 +0300" stop="20261222115500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222115500 +0300" stop="20261222121500 +0300" channel="DOCU">
     <title lang="tr">Göçebeler</title>
@@ -6049,13 +5985,9 @@
     <title lang="tr">Hindistanda Gezinti</title>
     <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
   </programme>
-  <programme start="20261222141000 +0300" stop="20261222143000 +0300" channel="DOCU">
+  <programme start="20261222141000 +0300" stop="20261222143500 +0300" channel="DOCU">
     <title lang="tr">Hindistanda Gezinti</title>
     <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
-  </programme>
-  <programme start="20261222143000 +0300" stop="20261222143500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222143500 +0300" stop="20261222153000 +0300" channel="DOCU">
     <title lang="tr">Brezilya&apos;nın Sahil Şeritleri</title>
@@ -6097,13 +6029,9 @@
     <title lang="tr">Avrupa Adaları</title>
     <desc lang="tr">Avrupa kıtasının farklı bölgelerinde yer alan adalar, coğrafi oluşumları, ekosistemleri ve kültürel kimlikleriyle kapsamlı biçimde inceleniyor</desc>
   </programme>
-  <programme start="20261222185500 +0300" stop="20261222190000 +0300" channel="DOCU">
+  <programme start="20261222185500 +0300" stop="20261222192000 +0300" channel="DOCU">
     <title lang="tr">Ray Mears Ile Vahşi Avustralya</title>
     <desc lang="tr">Hayatta kalma uzmanı Ray Mears, Avustralya&apos;nın zorlu ve büyüleyici doğasını keşfe çıkıyor. Yerli kültürlerden öğrenerek doğayla uyum içinde yaşamanın sırlarını paylaşıyor.</desc>
-  </programme>
-  <programme start="20261222190000 +0300" stop="20261222192000 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222192000 +0300" stop="20261222194500 +0300" channel="DOCU">
     <title lang="tr">İlginç Bilim</title>
@@ -6141,13 +6069,9 @@
     <title lang="tr">Günlük Elementler</title>
     <desc lang="tr">Helyumdan kurşuna temel elementlerin günlük yaşamı nasıl etkilediğini anlatan bilgilendirici bir bölüm.</desc>
   </programme>
-  <programme start="20261222215500 +0300" stop="20261222221000 +0300" channel="DOCU">
+  <programme start="20261222215500 +0300" stop="20261222222500 +0300" channel="DOCU">
     <title lang="tr">Hindistanda Gezinti</title>
     <desc lang="tr">Bangalore ve Ooty&apos;nin büyüleyici kültürünü, renklerini ve doğasını keşfeden etkileyici bir Hindistan yolculuğu.</desc>
-  </programme>
-  <programme start="20261222221000 +0300" stop="20261222222500 +0300" channel="DOCU">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261222222500 +0300" stop="20261222225500 +0300" channel="DOCU">
     <title lang="tr">Afrika&apos;da Gezinti</title>
@@ -7877,13 +7801,9 @@
     <title lang="tr">Yalanlar Zinciri</title>
     <desc lang="tr">28 yaşındaki bir kız bir Internet düzenbazı tarafından ilişki için baştan çıkarılır. Masum bir kızın başka bir kişinin acısının bedelini nasıl ödediğinin sapkın öyküsünü izleriz.</desc>
   </programme>
-  <programme start="20261219200000 +0300" stop="20261219203000 +0300" channel="ID">
+  <programme start="20261219200000 +0300" stop="20261219210000 +0300" channel="ID">
     <title lang="tr">Yalanlar</title>
     <desc lang="tr">Bir yangın yüzünden kilisenin arkasındaki papaz evi kül olunca, Paula&apos;nın hayatı mahvolur. Soruşturma sırasında bir itfayeci bu yangının bir tesadüf olmadığını ortaya çıkartır.</desc>
-  </programme>
-  <programme start="20261219203000 +0300" stop="20261219210000 +0300" channel="ID">
-    <title lang="tr">Documentary</title>
-    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261219210000 +0300" stop="20261219220000 +0300" channel="ID">
     <title lang="tr">Yalanlar</title>
@@ -9133,6 +9053,198 @@
     <title lang="tr">Lingerie</title>
     <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
   </programme>
+  <programme start="20261223060000 +0300" stop="20261223063000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261223063000 +0300" stop="20261223070000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261223070000 +0300" stop="20261223073000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261223073000 +0300" stop="20261223080000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261223080000 +0300" stop="20261223083000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261223083000 +0300" stop="20261223090000 +0300" channel="FTV">
+    <title lang="tr">Fashion &amp; Sports</title>
+    <desc lang="tr">Athleisure is conquering the world! Everyone looks like having just finished a work-out in the gym, while grabbing a cappuccino. If this lifestyle is yours, be first to discover the must-haves!</desc>
+  </programme>
+  <programme start="20261223090000 +0300" stop="20261223093000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261223093000 +0300" stop="20261223100000 +0300" channel="FTV">
+    <title lang="tr">Beauty</title>
+    <desc lang="tr">Get inspired with the latest trends in hairstyles, enjoy the tips and tricks of the top makeup artists and get the best use of the exclusive guide in the world of skincare products!</desc>
+  </programme>
+  <programme start="20261223100000 +0300" stop="20261223103000 +0300" channel="FTV">
+    <title lang="tr">Fashion From Uk</title>
+    <desc lang="tr">Fashion and the UK go hand-in-hand. Keep updated about the news of the British fashion famed for its historic creativity inspired by eccentricity, diversity and age-old traditions.</desc>
+  </programme>
+  <programme start="20261223103000 +0300" stop="20261223110000 +0300" channel="FTV">
+    <title lang="tr">Fashion From Uk</title>
+    <desc lang="tr">Fashion and the UK go hand-in-hand. Keep updated about the news of the British fashion famed for its historic creativity inspired by eccentricity, diversity and age-old traditions.</desc>
+  </programme>
+  <programme start="20261223110000 +0300" stop="20261223113000 +0300" channel="FTV">
+    <title lang="tr">Dior</title>
+    <desc lang="tr">Make yourself comfortable to enjoy the story of Dior, the most successful fashion designer in the world, whose brand develops his concepts into elegant, structured and infinitely feminine collections</desc>
+  </programme>
+  <programme start="20261223113000 +0300" stop="20261223120000 +0300" channel="FTV">
+    <title lang="tr">Dior</title>
+    <desc lang="tr">Make yourself comfortable to enjoy the story of Dior, the most successful fashion designer in the world, whose brand develops his concepts into elegant, structured and infinitely feminine collections</desc>
+  </programme>
+  <programme start="20261223120000 +0300" stop="20261223123000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261223123000 +0300" stop="20261223130000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261223130000 +0300" stop="20261223133000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261223133000 +0300" stop="20261223140000 +0300" channel="FTV">
+    <title lang="tr">Fashion Junior</title>
+    <desc lang="tr">Follow kids fashion trends that will be huge in the recent and coming seasons, stay tuned for the best dressed celebs&apos; kids and runway highlights!</desc>
+  </programme>
+  <programme start="20261223140000 +0300" stop="20261223143000 +0300" channel="FTV">
+    <title lang="tr">Milan Fashion Week</title>
+    <desc lang="tr">Welcome to one of the &quot;Big Four&quot;global fashion cities, Milan, for its major event - Fashion Week, a semi-annual gala for 70 top world brands and a meeting for the A-listers of the industry</desc>
+  </programme>
+  <programme start="20261223143000 +0300" stop="20261223150000 +0300" channel="FTV">
+    <title lang="tr">Milan Fashion Week</title>
+    <desc lang="tr">Welcome to one of the &quot;Big Four&quot;global fashion cities, Milan, for its major event - Fashion Week, a semi-annual gala for 70 top world brands and a meeting for the A-listers of the industry</desc>
+  </programme>
+  <programme start="20261223150000 +0300" stop="20261223153000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261223153000 +0300" stop="20261223160000 +0300" channel="FTV">
+    <title lang="tr">Designers</title>
+    <desc lang="tr">Explore stories of the top fashion designers of all time! Meet the legends, like Coco Chanel or Karl Lagerfeld and don&apos;t miss the amazingly talented young designers who shape the future of fashion now</desc>
+  </programme>
+  <programme start="20261223160000 +0300" stop="20261223163000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261223163000 +0300" stop="20261223170000 +0300" channel="FTV">
+    <title lang="tr">Bridal</title>
+    <desc lang="tr">Grab a clue on what&apos;s going on in the world of brides before you hit a salon! Enjoy a wide array of high fashion choices, undeniably romantic and decidedly feminine.</desc>
+  </programme>
+  <programme start="20261223170000 +0300" stop="20261223173000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261223173000 +0300" stop="20261223180000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261223180000 +0300" stop="20261223183000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261223183000 +0300" stop="20261223190000 +0300" channel="FTV">
+    <title lang="tr">Fashion Teens</title>
+    <desc lang="tr">Explore the latest fashion trends for teens, the cutest outfits of the A-list celebrities, mix &amp; match insights, and style tips for all occasions.</desc>
+  </programme>
+  <programme start="20261223190000 +0300" stop="20261223193000 +0300" channel="FTV">
+    <title lang="tr">Fashion Films</title>
+    <desc lang="tr">Sit back, relax and enjoy a handful of experimental narrative fashion films with top models starring, it&apos;s one of the most artistic ways to follow the latest collections!</desc>
+  </programme>
+  <programme start="20261223193000 +0300" stop="20261223200000 +0300" channel="FTV">
+    <title lang="tr">Fashion Films</title>
+    <desc lang="tr">Sit back, relax and enjoy a handful of experimental narrative fashion films with top models starring, it&apos;s one of the most artistic ways to follow the latest collections!</desc>
+  </programme>
+  <programme start="20261223200000 +0300" stop="20261223203000 +0300" channel="FTV">
+    <title lang="tr">Fashion From France</title>
+    <desc lang="tr">Enjoy the highlights from France, the Mecca of global fashion since the 17th century, to find out the recent trends in haute couture and pret-a-porte of the style-setters with fashion in their genes.</desc>
+  </programme>
+  <programme start="20261223203000 +0300" stop="20261223210000 +0300" channel="FTV">
+    <title lang="tr">Fashion From France</title>
+    <desc lang="tr">Enjoy the highlights from France, the Mecca of global fashion since the 17th century, to find out the recent trends in haute couture and pret-a-porte of the style-setters with fashion in their genes.</desc>
+  </programme>
+  <programme start="20261223210000 +0300" stop="20261223213000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261223213000 +0300" stop="20261223220000 +0300" channel="FTV">
+    <title lang="tr">Most Watched</title>
+    <desc lang="tr">Tune in to witness a curated showcase of iconic brand highlights, unforgettable collection reveals, and the most captivating celebrity fashion moments.</desc>
+  </programme>
+  <programme start="20261223220000 +0300" stop="20261223223000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261223223000 +0300" stop="20261223230000 +0300" channel="FTV">
+    <title lang="tr">Fashion News</title>
+    <desc lang="tr">Check out the inside scoop on fashion news, all the daily news you need to know, including standout fashion moments, major events, current collections and trends on and off the runway.</desc>
+  </programme>
+  <programme start="20261223230000 +0300" stop="20261223233000 +0300" channel="FTV">
+    <title lang="tr">Dior</title>
+    <desc lang="tr">Make yourself comfortable to enjoy the story of Dior, the most successful fashion designer in the world, whose brand develops his concepts into elegant, structured and infinitely feminine collections</desc>
+  </programme>
+  <programme start="20261223233000 +0300" stop="20261224000000 +0300" channel="FTV">
+    <title lang="tr">Dior</title>
+    <desc lang="tr">Make yourself comfortable to enjoy the story of Dior, the most successful fashion designer in the world, whose brand develops his concepts into elegant, structured and infinitely feminine collections</desc>
+  </programme>
+  <programme start="20261224000000 +0300" stop="20261224003000 +0300" channel="FTV">
+    <title lang="tr">Fashion Magazines</title>
+    <desc lang="tr">Explore the current array of the top fashion magazines, the vehicles of our luxury dreams and the source of inspiration. Check in for the latest updates, cutest outlooks and fashion insights</desc>
+  </programme>
+  <programme start="20261224003000 +0300" stop="20261224010000 +0300" channel="FTV">
+    <title lang="tr">Fashion Magazines</title>
+    <desc lang="tr">Explore the current array of the top fashion magazines, the vehicles of our luxury dreams and the source of inspiration. Check in for the latest updates, cutest outlooks and fashion insights</desc>
+  </programme>
+  <programme start="20261224010000 +0300" stop="20261224013000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261224013000 +0300" stop="20261224020000 +0300" channel="FTV">
+    <title lang="tr">Top Photoshoots</title>
+    <desc lang="tr">Dive into the breathtaking world of the fashion photography to discover behind-the-scenes atmosphere and enjoy the most beautiful masterpieces of the iconic photographers and their muses</desc>
+  </programme>
+  <programme start="20261224020000 +0300" stop="20261224023000 +0300" channel="FTV">
+    <title lang="tr">Lingerie</title>
+    <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
+  <programme start="20261224023000 +0300" stop="20261224030000 +0300" channel="FTV">
+    <title lang="tr">Lingerie</title>
+    <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
+  <programme start="20261224030000 +0300" stop="20261224033000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261224033000 +0300" stop="20261224040000 +0300" channel="FTV">
+    <title lang="tr">Swimwear</title>
+    <desc lang="tr">Everyone needs a great swimsuit in their wardrobe, better to have more than one. Enjoy trendsetting collections to find a reliable, well-fitted, and stylish option for your poolside excellence</desc>
+  </programme>
+  <programme start="20261224040000 +0300" stop="20261224043000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261224043000 +0300" stop="20261224050000 +0300" channel="FTV">
+    <title lang="tr">Top Models</title>
+    <desc lang="tr">Meet this season&apos;s modeling stars and those who are on their way to international fashion stardom. Most in-demand girls from around the globe and their fascinating stories!</desc>
+  </programme>
+  <programme start="20261224050000 +0300" stop="20261224053000 +0300" channel="FTV">
+    <title lang="tr">Lingerie</title>
+    <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
+  <programme start="20261224053000 +0300" stop="20261224060000 +0300" channel="FTV">
+    <title lang="tr">Lingerie</title>
+    <desc lang="tr">Don&apos;t miss the latest trends in the most sensual pieces of fashion, we&apos;re talking about the latest lingerie collections presented on the world podiums! Sizzling hot looks from top lingerie designers</desc>
+  </programme>
   <programme start="20261218210000 +0300" stop="20261219000000 +0300" channel="SZC">
     <title lang="tr">Sözcü Tv Yayını</title>
     <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
@@ -9638,6 +9750,38 @@
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
   <programme start="20261223000000 +0300" stop="20261223030000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223030000 +0300" stop="20261223060000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223060000 +0300" stop="20261223090000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223090000 +0300" stop="20261223120000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223120000 +0300" stop="20261223150000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223150000 +0300" stop="20261223180000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223180000 +0300" stop="20261223210000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261223210000 +0300" stop="20261224000000 +0300" channel="DREAM">
+    <title lang="tr">Dream TV</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261224000000 +0300" stop="20261224030000 +0300" channel="DREAM">
     <title lang="tr">Dream TV</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
