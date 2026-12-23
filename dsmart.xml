@@ -2321,6 +2321,38 @@
     <title lang="tr">Yaz&apos;ın Öyküsü</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
+  <programme start="20261228065000 +0300" stop="20261228075000 +0300" channel="DSMAX">
+    <title lang="tr">Alın Yazım</title>
+    <desc lang="tr">Zorluklarla büyüyen genç bir kadın, kaderini değiştirmek için mücadele ederken aşk, ihanet ve aile sırlarıyla yüzleşir.</desc>
+  </programme>
+  <programme start="20261228075000 +0300" stop="20261228092500 +0300" channel="DSMAX">
+    <title lang="tr">Elveda Derken</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20261228092500 +0300" stop="20261228103500 +0300" channel="DSMAX">
+    <title lang="tr">Mutfağım</title>
+    <desc lang="tr">Lezzetli tarifler ve pratik mutfak sırlarıyla dolu Mutfağım, izleyiciyi mutfağa davet ediyor.</desc>
+  </programme>
+  <programme start="20261228103500 +0300" stop="20261228122000 +0300" channel="DSMAX">
+    <title lang="tr">Kavak Yelleri</title>
+    <desc lang="tr">Gençliğin heyecanı, dostluğun gücü ve ilk aşkların karmaşası Kavak Yelleri&apos;nde Ege kasabasında kesişen hayatlarla ekrana taşınıyor.</desc>
+  </programme>
+  <programme start="20261228122000 +0300" stop="20261228145500 +0300" channel="DSMAX">
+    <title lang="tr">Zalim İstanbul</title>
+    <desc lang="tr">Gizli sırlar ve entrikalar, İstanbul&apos;un zengin ve güçlü ailelerini sararken, ihanet ve tutku dolu hikâyeler izleyiciyle buluşuyor.</desc>
+  </programme>
+  <programme start="20261228145500 +0300" stop="20261228173000 +0300" channel="DSMAX">
+    <title lang="tr">Siyah Beyaz Aşk</title>
+    <desc lang="tr">Zıt karakterlere sahip iki kişinin kesişen hayatları üzerinden gelişen dramatik bir aşk hikâyesi anlatılır.</desc>
+  </programme>
+  <programme start="20261228173000 +0300" stop="20261228192000 +0300" channel="DSMAX">
+    <title lang="tr">Kuzey Güney</title>
+    <desc lang="tr">İki kardeşin zıt karakterleri, aşk ve rekabetle sınanırken aile bağları büyük bir mücadeleye dönüşür.</desc>
+  </programme>
+  <programme start="20261228192000 +0300" stop="20261228223000 +0300" channel="DSMAX">
+    <title lang="tr">Hakan Gence ile Sıkı Muhabbet</title>
+    <desc lang="tr">Hakan Gence, gündemin sıcak konularını ve popüler meseleleri konuklarıyla samimi bir sohbet ortamında tartışıyor.</desc>
+  </programme>
   <programme start="20261222230000 +0300" stop="20261223000000 +0300" channel="NGEO">
     <title lang="tr">Will Smith İle Kutuplar Arasında</title>
     <desc lang="tr">Will Smith, dünyanın güney kutbundan kuzey kutbuna uzanan yaklaşık 42.000 kilometrelik epik bir yolculuğa çıkıyor. Buzullardan çöllere, yağmur ormanlarından bataklıklara kadar gezegenin tüm biyomlarını keşfederken, yerel topluluklarla bir araya geliyor ve doğanın gücünü, kırılganlığını ve inanılmaz çeşitliliğini açığa çıkarıyor.</desc>
@@ -8946,6 +8978,38 @@
     <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
   </programme>
   <programme start="20261228000000 +0300" stop="20261228030000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228030000 +0300" stop="20261228060000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228060000 +0300" stop="20261228090000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228090000 +0300" stop="20261228100000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228100000 +0300" stop="20261228120000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228120000 +0300" stop="20261228150000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228150000 +0300" stop="20261228180000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228180000 +0300" stop="20261228210000 +0300" channel="SZC">
+    <title lang="tr">Sözcü Tv Yayını</title>
+    <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
+  </programme>
+  <programme start="20261228210000 +0300" stop="20261229000000 +0300" channel="SZC">
     <title lang="tr">Sözcü Tv Yayını</title>
     <desc lang="tr">Sözcü TV Tekrar Yayını.</desc>
   </programme>
