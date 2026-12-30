@@ -329,9 +329,117 @@
     <title lang="tr">Arzu ile Kamber</title>
     <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
-  <programme start="20270103053000 +0300" stop="20270103070500 +0300" channel="MSCL">
+  <programme start="20270103053000 +0300" stop="20270103070000 +0300" channel="MSCL">
     <title lang="tr">Boş Çerçeve</title>
     <desc lang="tr">Boş Çerçeve, yoksulluk ve umutsuzluk içinde hayata tutunmaya çalışan bir kadının, aşk ve fedakârlıkla şekillenen hüzünlü öyküsünü anlatır.</desc>
+  </programme>
+  <programme start="20270103070000 +0300" stop="20270103084000 +0300" channel="MSCL">
+    <title lang="tr">Kaderimsin</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270103084000 +0300" stop="20270103101000 +0300" channel="MSCL">
+    <title lang="tr">İki Cambaz</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270103101000 +0300" stop="20270103115000 +0300" channel="MSCL">
+    <title lang="tr">Durdurun Dünyayı</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270103115000 +0300" stop="20270103134000 +0300" channel="MSCL">
+    <title lang="tr">Öğretmen</title>
+    <desc lang="tr">Köyünden İstanbul&apos;a ailesiyle birlikte göç eden Hüsnü Öğretmen, burada tutunmak için mücadele eder. Ancak yaşadığı geçim sıkıntısıyla psikolojik sorunlar yaşamaya başlar.</desc>
+  </programme>
+  <programme start="20270103134000 +0300" stop="20270103150000 +0300" channel="MSCL">
+    <title lang="tr">Altın Küpeler</title>
+    <desc lang="tr">Birinci Dünya Savaşı esnasında Pirot kasabasını düşmanlar ele geçirir. Kasabada esnaf olan ajan Hacı Ömer, düşmanın plânlarını bilmektedir. Hacı Ömer&apos;den plânları öğrenmesi için ajanlardan Turgut görevlendirilir. Turgut tüccar kimliğiyle kasabaya gider. Ancak aynı gün yakalanır ve bir mahzene kapatılır. Hacı Ömer&apos;in tevkif edilip Saboçay&apos;a götürüldüğünü öğrenir. Turgut, plânları öğrenebilmek için Hacı Ömer&apos;in peşinden Saboçay&apos;a gidecektir.</desc>
+  </programme>
+  <programme start="20270103150000 +0300" stop="20270103165000 +0300" channel="MSCL">
+    <title lang="tr">Huzurum Kalmadı</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270103165000 +0300" stop="20270103182000 +0300" channel="MSCL">
+    <title lang="tr">Postacı</title>
+    <desc lang="tr">Postacı Adem, evlenmek istediği Sevtap&apos;ın Almanya&apos;daki belalı ağabeyi Latif&apos;i ikna etmek için sahte bir mektup yazar. Ancak Latif&apos;in aniden Türkiye&apos;ye dönmesiyle tüm oyun altüst olur.</desc>
+  </programme>
+  <programme start="20270103182000 +0300" stop="20270103195000 +0300" channel="MSCL">
+    <title lang="tr">Battal Gazi Destanı</title>
+    <desc lang="tr">Türklerin Bizans&apos;a yerleşmelerinin ilk dönemlerinde geçen öyküde babasını kaybettikten sonra Bizans&apos;tan intikam almak için yemin eden Battal Gazi&apos;nin öyküsü anlatılıyor.</desc>
+  </programme>
+  <programme start="20270103195000 +0300" stop="20270103213000 +0300" channel="MSCL">
+    <title lang="tr">Bir Dağ Masalı</title>
+    <desc lang="tr">Lale, Anadolu&apos;da öğretmen olur ve masum bir aşkla eski yaralarıyla yüzleşir.</desc>
+  </programme>
+  <programme start="20270103213000 +0300" stop="20270103230000 +0300" channel="MSCL">
+    <title lang="tr">Cımbız Ali</title>
+    <desc lang="tr">Yoksul bir pansiyonda yaşayan Niyazi ile Sansar, hayatlarını güçlükle sürdürür. Binnaz&apos;ın yanına aldığı Gül, Niyazi&apos;nin kalbini kazanır. Ancak bir pavyonda şarkı söyleyen genç kadına Tanju&apos;nun assolistlik teklif etmesi, aşklarını sınayan bir çatışmaya dönüşür. İhanet, iki gencin kaderini değiştirir.</desc>
+  </programme>
+  <programme start="20270103230000 +0300" stop="20270104002000 +0300" channel="MSCL">
+    <title lang="tr">İki Bin Yılın Sevgilisi</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270104002000 +0300" stop="20270104015000 +0300" channel="MSCL">
+    <title lang="tr">Kaderimsin</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270104015000 +0300" stop="20270104032000 +0300" channel="MSCL">
+    <title lang="tr">Sevenler Ölmez</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270104032000 +0300" stop="20270104044000 +0300" channel="MSCL">
+    <title lang="tr">Altın Küpeler</title>
+    <desc lang="tr">Birinci Dünya Savaşı esnasında Pirot kasabasını düşmanlar ele geçirir. Kasabada esnaf olan ajan Hacı Ömer, düşmanın plânlarını bilmektedir. Hacı Ömer&apos;den plânları öğrenmesi için ajanlardan Turgut görevlendirilir. Turgut tüccar kimliğiyle kasabaya gider. Ancak aynı gün yakalanır ve bir mahzene kapatılır. Hacı Ömer&apos;in tevkif edilip Saboçay&apos;a götürüldüğünü öğrenir. Turgut, plânları öğrenebilmek için Hacı Ömer&apos;in peşinden Saboçay&apos;a gidecektir.</desc>
+  </programme>
+  <programme start="20270104044000 +0300" stop="20270104055000 +0300" channel="MSCL">
+    <title lang="tr">Haydi Gençlik Hop</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270104055000 +0300" stop="20270104070000 +0300" channel="MSCL">
+    <title lang="tr">Aman Karım Duymasın</title>
+    <desc lang="tr">Şemsi sevdiği karısına bağlı bir kocayken, İlhan gamsız bir çapkındır. İlhan&apos;ın zoruyla çapkınlık yapmaya kalkan Şemsi işi eline yüzüne bulaştırır. Barda tanıştığı Şükran&apos;ı sabah evinde bulur.</desc>
+  </programme>
+  <programme start="20270104070000 +0300" stop="20270104081000 +0300" channel="MSCL">
+    <title lang="tr">Bazıları Dayak Sever</title>
+    <desc lang="tr">Öztürk , mirası için Fatoşla evlenmek isteyen bir üçkağıtçıdır. Fatoş ise bundan habersiz, en saf duygularla Öztürk&apos;e aşık bir genç kızdır. Bu durumu bilen amca vasiyetnameye yeğeninin mirası hak etmesi için maddeler koydurur. En önemli madde Üçkağıtçı Öztürkten ayrılıp, başkasıyla evlenmesi olacaktır. Öztürk&apos;te bu maddeyi bozmak için bir plan hazırlar.</desc>
+  </programme>
+  <programme start="20270104081000 +0300" stop="20270104091000 +0300" channel="MSCL">
+    <title lang="tr">Aptal Aşıklar</title>
+    <desc lang="tr">Bir gerdanlığın peşine düşen üç gencin öyküsü.</desc>
+  </programme>
+  <programme start="20270104091000 +0300" stop="20270104104000 +0300" channel="MSCL">
+    <title lang="tr">Battal Gazi Destanı</title>
+    <desc lang="tr">Türklerin Bizans&apos;a yerleşmelerinin ilk dönemlerinde geçen öyküde babasını kaybettikten sonra Bizans&apos;tan intikam almak için yemin eden Battal Gazi&apos;nin öyküsü anlatılıyor.</desc>
+  </programme>
+  <programme start="20270104104000 +0300" stop="20270104121000 +0300" channel="MSCL">
+    <title lang="tr">Cımbız Ali</title>
+    <desc lang="tr">Yoksul bir pansiyonda yaşayan Niyazi ile Sansar, hayatlarını güçlükle sürdürür. Binnaz&apos;ın yanına aldığı Gül, Niyazi&apos;nin kalbini kazanır. Ancak bir pavyonda şarkı söyleyen genç kadına Tanju&apos;nun assolistlik teklif etmesi, aşklarını sınayan bir çatışmaya dönüşür. İhanet, iki gencin kaderini değiştirir.</desc>
+  </programme>
+  <programme start="20270104121000 +0300" stop="20270104135000 +0300" channel="MSCL">
+    <title lang="tr">Bir Dağ Masalı</title>
+    <desc lang="tr">Lale, Anadolu&apos;da öğretmen olur ve masum bir aşkla eski yaralarıyla yüzleşir.</desc>
+  </programme>
+  <programme start="20270104135000 +0300" stop="20270104151000 +0300" channel="MSCL">
+    <title lang="tr">Günahkar Kadın</title>
+    <desc lang="tr">1966 yapımı Yeşilçam klasiğinde, fedakâr iki kız kardeşin aşk, fedakârlık ve duygusal çatışmalarla dolu hikâyesi izleyiciyle buluşuyor.</desc>
+  </programme>
+  <programme start="20270104151000 +0300" stop="20270104164000 +0300" channel="MSCL">
+    <title lang="tr">İki Bin Yılın Sevgilisi</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
+  </programme>
+  <programme start="20270104164000 +0300" stop="20270104182000 +0300" channel="MSCL">
+    <title lang="tr">Ben Topraktan Bir Canım</title>
+    <desc lang="tr">Orhan, aşk ve hayat mücadelesi arasında zorlu bir yolculuk yaşar.</desc>
+  </programme>
+  <programme start="20270104182000 +0300" stop="20270104195000 +0300" channel="MSCL">
+    <title lang="tr">Kara Gurbet</title>
+    <desc lang="tr">Fakir bir ailenin oğlu olan Ferdi bir ailenin yardımıyla okur ve mühendis olur. Sevgilisi Cemile ile evlilik planları yaparken Cemile&apos;nin kardeşinin işlediği bir cinayetle hayatları kararır.</desc>
+  </programme>
+  <programme start="20270104195000 +0300" stop="20270104213000 +0300" channel="MSCL">
+    <title lang="tr">Kılıbık</title>
+    <desc lang="tr">Sıradan bir adam, yanlış anlaşılma sonucu tehlikeli biri sanılır ve hayatı bir anda tamamen değişir.</desc>
+  </programme>
+  <programme start="20270104213000 +0300" stop="20270104230000 +0300" channel="MSCL">
+    <title lang="tr">Çaresizler</title>
+    <desc lang="tr">Maddi sıkıntılar içindeki karakterler, suç ve vicdan arasında zor seçimler yapar.</desc>
   </programme>
   <programme start="20261229235000 +0300" stop="20261230020000 +0300" channel="MSTK">
     <title lang="tr">Salkım Hanımın Taneleri</title>
@@ -17357,6 +17465,1482 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <title lang="tr">Sevimliler</title>
     <desc lang="tr">BabyTV&apos;nin en sevdiği dörtlüsü &quot;Sevimliler&quot;, çocuk dünyasından bir dizi eğlenceli hikaye sunuyor. Bu dörtlü basit ikilemleri keyifli ve iş birlikçi bir şekilde çözme konusunda birbirlerine yardımcı olurken büyüleyici arkadaşlarımıza katılın ve iş birliğini, paylaşımı ve ilgiyi öğrenin.</desc>
   </programme>
+  <programme start="20270104000100 +0300" stop="20270104000400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104000400 +0300" stop="20270104000800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104000800 +0300" stop="20270104001200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104001200 +0300" stop="20270104001500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104001500 +0300" stop="20270104001900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104001900 +0300" stop="20270104002200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104002200 +0300" stop="20270104002500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104002500 +0300" stop="20270104002900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104002900 +0300" stop="20270104003300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104003300 +0300" stop="20270104003600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104003600 +0300" stop="20270104004000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104004000 +0300" stop="20270104004300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104004300 +0300" stop="20270104004700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104004700 +0300" stop="20270104005100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104005100 +0300" stop="20270104005500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104005500 +0300" stop="20270104005900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104005900 +0300" stop="20270104010300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104010300 +0300" stop="20270104010600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104010600 +0300" stop="20270104011100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104011100 +0300" stop="20270104011400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104011400 +0300" stop="20270104011900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104011900 +0300" stop="20270104012200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104012200 +0300" stop="20270104012600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104012600 +0300" stop="20270104012900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104012900 +0300" stop="20270104013300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104013300 +0300" stop="20270104013600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104013600 +0300" stop="20270104013900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104013900 +0300" stop="20270104014300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104014300 +0300" stop="20270104014600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104014600 +0300" stop="20270104015000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104015000 +0300" stop="20270104015400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104015400 +0300" stop="20270104015700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104015700 +0300" stop="20270104020000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104020000 +0300" stop="20270104020400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104020400 +0300" stop="20270104020700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104020700 +0300" stop="20270104021100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104021100 +0300" stop="20270104021500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104021500 +0300" stop="20270104021800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104021800 +0300" stop="20270104022100 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104022100 +0300" stop="20270104022400 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104022400 +0300" stop="20270104022700 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104022700 +0300" stop="20270104023000 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104023000 +0300" stop="20270104023400 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104023400 +0300" stop="20270104023700 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104023700 +0300" stop="20270104024000 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104024000 +0300" stop="20270104024300 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104024300 +0300" stop="20270104024600 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104024600 +0300" stop="20270104024900 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104024900 +0300" stop="20270104025200 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104025200 +0300" stop="20270104025500 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104025500 +0300" stop="20270104025800 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104025800 +0300" stop="20270104030100 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104030100 +0300" stop="20270104030400 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104030400 +0300" stop="20270104030800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104030800 +0300" stop="20270104031200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104031200 +0300" stop="20270104031500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104031500 +0300" stop="20270104031900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104031900 +0300" stop="20270104032200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104032200 +0300" stop="20270104032600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104032600 +0300" stop="20270104032900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104032900 +0300" stop="20270104033300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104033300 +0300" stop="20270104033600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104033600 +0300" stop="20270104034000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104034000 +0300" stop="20270104034300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104034300 +0300" stop="20270104034700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104034700 +0300" stop="20270104035100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104035100 +0300" stop="20270104035400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104035400 +0300" stop="20270104035800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104035800 +0300" stop="20270104040200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104040200 +0300" stop="20270104040600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104040600 +0300" stop="20270104041000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104041000 +0300" stop="20270104041300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104041300 +0300" stop="20270104041700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104041700 +0300" stop="20270104042200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104042200 +0300" stop="20270104042500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104042500 +0300" stop="20270104043000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104043000 +0300" stop="20270104043300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104043300 +0300" stop="20270104043700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104043700 +0300" stop="20270104044000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104044000 +0300" stop="20270104044400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104044400 +0300" stop="20270104044700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104044700 +0300" stop="20270104045000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104045000 +0300" stop="20270104045400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104045400 +0300" stop="20270104045700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104045700 +0300" stop="20270104050100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104050100 +0300" stop="20270104050500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104050500 +0300" stop="20270104050800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104050800 +0300" stop="20270104051100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104051100 +0300" stop="20270104051400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104051400 +0300" stop="20270104051800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104051800 +0300" stop="20270104052200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104052200 +0300" stop="20270104052600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104052600 +0300" stop="20270104052900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104052900 +0300" stop="20270104053200 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104053200 +0300" stop="20270104053500 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104053500 +0300" stop="20270104053800 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104053800 +0300" stop="20270104054100 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104054100 +0300" stop="20270104054400 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104054400 +0300" stop="20270104054700 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104054700 +0300" stop="20270104055000 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104055000 +0300" stop="20270104055300 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104055300 +0300" stop="20270104055600 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104055600 +0300" stop="20270104055900 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104055900 +0300" stop="20270104060300 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104060300 +0300" stop="20270104060600 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104060600 +0300" stop="20270104060900 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104060900 +0300" stop="20270104061200 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104061200 +0300" stop="20270104061500 +0300" channel="BABY">
+    <title lang="tr">Kiku Evde</title>
+    <desc lang="tr">Rahatlama, yavaşlama ve gevşeme zamanı. Sakinleştirici bir müzik eşliğindeki rahatlatıcı görüntüler uykuya hazırlanmak için çok iyi bir yoldur.</desc>
+  </programme>
+  <programme start="20270104061500 +0300" stop="20270104061900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104061900 +0300" stop="20270104062200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104062200 +0300" stop="20270104062600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104062600 +0300" stop="20270104063000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104063000 +0300" stop="20270104063300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104063300 +0300" stop="20270104063700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104063700 +0300" stop="20270104064000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104064000 +0300" stop="20270104064400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104064400 +0300" stop="20270104064700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104064700 +0300" stop="20270104065100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104065100 +0300" stop="20270104065400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104065400 +0300" stop="20270104065800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104065800 +0300" stop="20270104070100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104070100 +0300" stop="20270104070500 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104070500 +0300" stop="20270104070900 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104070900 +0300" stop="20270104071300 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104071300 +0300" stop="20270104071600 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104071600 +0300" stop="20270104072000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104072000 +0300" stop="20270104072400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104072400 +0300" stop="20270104072800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104072800 +0300" stop="20270104073200 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104073200 +0300" stop="20270104073700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104073700 +0300" stop="20270104074000 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104074000 +0300" stop="20270104074400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104074400 +0300" stop="20270104074700 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104074700 +0300" stop="20270104075100 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104075100 +0300" stop="20270104075400 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104075400 +0300" stop="20270104075800 +0300" channel="BABY">
+    <title lang="tr">Gözlerini Kapat</title>
+    <desc lang="tr">Gözlerini kapat, arkana yaslan ve rahatla. Yatağa gitme vakti.</desc>
+  </programme>
+  <programme start="20270104075800 +0300" stop="20270104080100 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104080100 +0300" stop="20270104080500 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104080500 +0300" stop="20270104081000 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104081000 +0300" stop="20270104081600 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104081600 +0300" stop="20270104082200 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104082200 +0300" stop="20270104082800 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104082800 +0300" stop="20270104083300 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104083300 +0300" stop="20270104083800 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104083800 +0300" stop="20270104084300 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104084300 +0300" stop="20270104084800 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104084800 +0300" stop="20270104085300 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104085300 +0300" stop="20270104090000 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104090000 +0300" stop="20270104090600 +0300" channel="BABY">
+    <title lang="tr">Merhaba Korsanlar</title>
+    <desc lang="tr">Korsancılık oynamak her zaman eğlencelidir. Hem kim değerli bir hazine bulmak istemez ki? Bir korsan gemisindeki üç kız korsan, değerli hazine arayışında yeni topraklar keşfediyor, çeşitli bulmacalar ve bilmeceler çözüyor. Değerli hazineler her zaman muhteşem bir parti için ihtiyaç duyulan tüm eğlenceli öğeleri içeriyor!</desc>
+  </programme>
+  <programme start="20270104090600 +0300" stop="20270104091200 +0300" channel="BABY">
+    <title lang="tr">Merhaba Korsanlar</title>
+    <desc lang="tr">Korsancılık oynamak her zaman eğlencelidir. Hem kim değerli bir hazine bulmak istemez ki? Bir korsan gemisindeki üç kız korsan, değerli hazine arayışında yeni topraklar keşfediyor, çeşitli bulmacalar ve bilmeceler çözüyor. Değerli hazineler her zaman muhteşem bir parti için ihtiyaç duyulan tüm eğlenceli öğeleri içeriyor!</desc>
+  </programme>
+  <programme start="20270104091200 +0300" stop="20270104091700 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104091700 +0300" stop="20270104092500 +0300" channel="BABY">
+    <title lang="tr">Ormanın Kitabı</title>
+    <desc lang="tr">Parti sever iki maymun, Adhira ve Indra, düt dütlerini kaybettiler. Bakalım Baloo, Gray, Leela ve Mowgli onu bulmalarına yardım edebilecek mi!</desc>
+  </programme>
+  <programme start="20270104092500 +0300" stop="20270104092900 +0300" channel="BABY">
+    <title lang="tr">Ahoy Lolipoplar</title>
+    <desc lang="tr">Katie, Jon Jon ve Beth, korsan gibi giyinip cesur oyun randevularına çıkarlar. Cesur üçlü, bilmeceleri çözer ve korkunç maceraların üstesinden gelir. Ama karşılaştıkları zorluklar ne olursa olsun, keşfettikleri en büyük hazine arkadaşlıklarının gücüdür!</desc>
+  </programme>
+  <programme start="20270104092900 +0300" stop="20270104093500 +0300" channel="BABY">
+    <title lang="tr">Lale Ki Lolu</title>
+    <desc lang="tr">Lale ve Lolu onlar için özel olarak yaratılmış bir perinin büyülü oyun dünyasında birçok maceraya atılıyorlar. Antik Mısır&apos;dan, uzak doğuya, bu iki sevimli yaratık birbirleriyle sesler kullanarak iletişime geçiyorlar, böylece çocukların hayal gücünü kullanmasına ve hikayeyi kendi kendilerine devam ettirmelerine olanak sağlıyorlar.</desc>
+  </programme>
+  <programme start="20270104093500 +0300" stop="20270104094000 +0300" channel="BABY">
+    <title lang="tr">Lale Ki Lolu</title>
+    <desc lang="tr">Lale ve Lolu onlar için özel olarak yaratılmış bir perinin büyülü oyun dünyasında birçok maceraya atılıyorlar. Antik Mısır&apos;dan, uzak doğuya, bu iki sevimli yaratık birbirleriyle sesler kullanarak iletişime geçiyorlar, böylece çocukların hayal gücünü kullanmasına ve hikayeyi kendi kendilerine devam ettirmelerine olanak sağlıyorlar.</desc>
+  </programme>
+  <programme start="20270104094000 +0300" stop="20270104094100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104094100 +0300" stop="20270104094400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104094400 +0300" stop="20270104094600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104094600 +0300" stop="20270104095100 +0300" channel="BABY">
+    <title lang="tr">Gezginler</title>
+    <desc lang="tr">Birbirinden oldukça farklı ve komik iki gezgin olan aklı başında Perry ve ele avuca sığmayan Harley, bir sorunu çözmenin birden fazla yolu olduğunu keşfederler.</desc>
+  </programme>
+  <programme start="20270104095100 +0300" stop="20270104095600 +0300" channel="BABY">
+    <title lang="tr">Pix ve Leo</title>
+    <desc lang="tr">Hareketli ve oynamayı seven küçük Tilki Pix ve onun en iyi arkadaşı uykucu ve meraklı Aslan Leo ile tanışın. Onlar gülüp oynarken ve etraflarındaki dünya hakkında bilgi edinirken ormandaki komik maceralarını takip edin. Hayvan komşuları ile tanışacaklar, farklı ortamları keşfedecekler ve sorun ne olursa olsun birbirlerinin her zaman sahip çıkmayı öğrenecekler. Bu yaratıcı dizi, küçük çocukları arkadaşlığın (iniş) çıkışlarıyla tanıştırıyor.</desc>
+  </programme>
+  <programme start="20270104095600 +0300" stop="20270104100000 +0300" channel="BABY">
+    <title lang="tr">Mowgli: Ormana Hoş Geldin</title>
+    <desc lang="tr">Mowgli Ormana Hoş Geldin, vahşi ormanda yalnız kalan cesur ve minik bir vahşi çocuk hakkında yapılmış şarkılardan oluşan eğlenceli bir seri. Tuhaf sesler, yeni yerler ve beklenmedik zorluklarla çevrili Mowgli cesur, meraklı ve nazik olmayı öğreniyor. İki sadık kurdun ve arkadaş canlısı koca bir ayının yardımıyla en vahşi ormanın bile bir yuvaya dönüşebildiğini yavaşça öğrenir.</desc>
+  </programme>
+  <programme start="20270104100000 +0300" stop="20270104100500 +0300" channel="BABY">
+    <title lang="tr">Adaya Hoş Geldin</title>
+    <desc lang="tr">Uzaklarda, küçük bir adada dört arkadaş yaşarmış. Bilge hindistan cevizi ağacı Coco, meraklı kaya Bucky, küçük çiçek Lily ve mutlu Papaya ağacı Blossom. Böyle küçük, uzak bir adada pek bir şeyler olmadığını düşünebilirsiniz fakat adada hayat, okyanusu temizlemeye gelen dost ahtapotlar, yumurtalarını bırakmaya gelen kaplumbağa veya polen aramaya gelen arı gibi adaya bazen gelen ziyaretçileri sayesinde neşe ve heyecan doludur.</desc>
+  </programme>
+  <programme start="20270104100500 +0300" stop="20270104101000 +0300" channel="BABY">
+    <title lang="tr">Adaya Hoş Geldin</title>
+    <desc lang="tr">Uzaklarda, küçük bir adada dört arkadaş yaşarmış. Bilge hindistan cevizi ağacı Coco, meraklı kaya Bucky, küçük çiçek Lily ve mutlu Papaya ağacı Blossom. Böyle küçük, uzak bir adada pek bir şeyler olmadığını düşünebilirsiniz fakat adada hayat, okyanusu temizlemeye gelen dost ahtapotlar, yumurtalarını bırakmaya gelen kaplumbağa veya polen aramaya gelen arı gibi adaya bazen gelen ziyaretçileri sayesinde neşe ve heyecan doludur.</desc>
+  </programme>
+  <programme start="20270104101000 +0300" stop="20270104101200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104101200 +0300" stop="20270104101500 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104101500 +0300" stop="20270104102100 +0300" channel="BABY">
+    <title lang="tr">Mini Matinee</title>
+    <desc lang="tr">Büyüleyici dört hayvan arkadaş, sihirli tiyatro dünyasında muhteşem oyunlar sergiliyorlar. Her bölümde, dünyanın farklı bir yerini ziyaret eden arkadaşlar çok uzaklardaki kültürlere ait gelenek ve adetler ile ilgili ilgi çekici hikayeler ve eğlenceli gerçekler anlatıyorlar.</desc>
+  </programme>
+  <programme start="20270104102100 +0300" stop="20270104102700 +0300" channel="BABY">
+    <title lang="tr">Mini Matinee</title>
+    <desc lang="tr">Büyüleyici dört hayvan arkadaş, sihirli tiyatro dünyasında muhteşem oyunlar sergiliyorlar. Her bölümde, dünyanın farklı bir yerini ziyaret eden arkadaşlar çok uzaklardaki kültürlere ait gelenek ve adetler ile ilgili ilgi çekici hikayeler ve eğlenceli gerçekler anlatıyorlar.</desc>
+  </programme>
+  <programme start="20270104102700 +0300" stop="20270104103200 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104103200 +0300" stop="20270104103700 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104103700 +0300" stop="20270104104200 +0300" channel="BABY">
+    <title lang="tr">İnşaatçı Fareler</title>
+    <desc lang="tr">İnşaatçı Fareler yeni evlerini inşa etmeye hevesle bağlılar. Bir ulak bir paketle geldiğinde, aletlerini bırakıyorlar ve paketin içinde ne olduğunu tahmin etmeye çalışıyorlar. Gizem çözüldüğünde ve nesne ait olduğu yere konulduğunda, İnşaatçı farelerin evi yavaşça birleştirilirken, hep beraber kutluyoruz.</desc>
+  </programme>
+  <programme start="20270104104200 +0300" stop="20270104104800 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104104800 +0300" stop="20270104105400 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104105400 +0300" stop="20270104105600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104105600 +0300" stop="20270104105800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104105800 +0300" stop="20270104110000 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104110000 +0300" stop="20270104110500 +0300" channel="BABY">
+    <title lang="tr">Bug&apos;n&apos;Play Kurtarmaya Geliyor</title>
+    <desc lang="tr">Bahçede bırakılan bir oyuncakla oynayan üç küçük böcek Laz, Hop ve Butterson için işler kontrolden çıkar. Her bölümde böceklerden birinin başı belaya girer ve iki arkadaş sonunda cesur bir kurtarma göreviyle günü kurtarır.</desc>
+  </programme>
+  <programme start="20270104110500 +0300" stop="20270104111000 +0300" channel="BABY">
+    <title lang="tr">Olly</title>
+    <desc lang="tr">3 yaşında oyuncu bir maymun olan Olly, iki yakın arkadaşı Kedicik, Dolly ve Salyangoz ile giyinme oyunu oynamayı çok seviyor. Olly bugün ne olacak? Otobüs şoförü mü? Doktor mu? Yoksa bir dansçı mı?</desc>
+  </programme>
+  <programme start="20270104111000 +0300" stop="20270104111500 +0300" channel="BABY">
+    <title lang="tr">Stitches</title>
+    <desc lang="tr">Minik kız, keçe oyuncakları ile beraber evcilik oynuyor. Kızın kahramanı ise kim önüne gelirse onu etkileyen küçük bir kaktüs. Her bölümde, kaktüsün karşısına çıkan zorluklar ve komik olaylarlar ile beraber bambaşka bir dünya tanıtılıyor.</desc>
+  </programme>
+  <programme start="20270104111500 +0300" stop="20270104111700 +0300" channel="BABY">
+    <title lang="tr">Lolipoplar</title>
+    <desc lang="tr">Lolipoplarla tanışın: Beth, Katie ve Jon John, mahallenin en havalı kız grubu! Grup, bir gitar, bateri ve klavyeyle her gün yaşadıkları iniş ve çıkışları eğlence, arkadaşlık ve hiddet dolu, akılda kalan pop şarkılarına dönüştürür. Kavga ve barışmalardan yıldızlık hayallerine birçok şeyden etkilenen şarkıları cesur bağlarını, yaşadıkları yoğun hisleri ve birbirlerine olan sadakatlerini konu alır. Çocukların eşlik edeceği, onları dans ettirecek ve arkadaşlığın gücüne inandıracak yepyeni bir sürü mutluluk veren şarkıya hazırlanın!</desc>
+  </programme>
+  <programme start="20270104111700 +0300" stop="20270104112000 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104112000 +0300" stop="20270104112300 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104112300 +0300" stop="20270104112600 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104112600 +0300" stop="20270104112900 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104112900 +0300" stop="20270104113000 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113000 +0300" stop="20270104113100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113100 +0300" stop="20270104113200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113200 +0300" stop="20270104113500 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113500 +0300" stop="20270104113600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113600 +0300" stop="20270104113900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104113900 +0300" stop="20270104114100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104114100 +0300" stop="20270104114200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104114200 +0300" stop="20270104114400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104114400 +0300" stop="20270104115100 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104115100 +0300" stop="20270104115800 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104115800 +0300" stop="20270104120500 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104120500 +0300" stop="20270104121000 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Şekiller</title>
+    <desc lang="tr">BabyTV&apos;nin çok başarılı yeni kavramları öğrenme formatı üçüncü serisi ile karşınızda. -Charlie &amp; Şekiller, Charlie şekil arkadaşlarına sorunları çözmede yardımcı olmaya devam ediyor ve şekil arkadaşlarından gerçek hayatta bulunan nesneler yaratarak maceralara atılıyor.</desc>
+  </programme>
+  <programme start="20270104121000 +0300" stop="20270104121600 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Şekiller</title>
+    <desc lang="tr">BabyTV&apos;nin çok başarılı yeni kavramları öğrenme formatı üçüncü serisi ile karşınızda. -Charlie &amp; Şekiller, Charlie şekil arkadaşlarına sorunları çözmede yardımcı olmaya devam ediyor ve şekil arkadaşlarından gerçek hayatta bulunan nesneler yaratarak maceralara atılıyor.</desc>
+  </programme>
+  <programme start="20270104121600 +0300" stop="20270104122000 +0300" channel="BABY">
+    <title lang="tr">Teeny &amp; Tiny&apos;nin Sınıfı</title>
+    <desc lang="tr">Teeny ve Tiny, farklı farklı bilmecelerini ve oyunlarını bizlerle paylaşan çok mutlu ve bir o kadar da haylaz iki arkadaştır. Program, yaratıcı düşünmeyi geliştiren ve zenginleştiren, hayal gücünü ve rol yapmayı destekleyen eğlenceli oyunlardan oluşuyor. Tiny ve arkadaşlarının maskaralıklarına tanık olurken birbirinden farklı şekiller, renkler ve sayılar göreceğiz.</desc>
+  </programme>
+  <programme start="20270104122000 +0300" stop="20270104122300 +0300" channel="BABY">
+    <title lang="tr">Teeny &amp; Tiny&apos;nin Sınıfı</title>
+    <desc lang="tr">Teeny ve Tiny, farklı farklı bilmecelerini ve oyunlarını bizlerle paylaşan çok mutlu ve bir o kadar da haylaz iki arkadaştır. Program, yaratıcı düşünmeyi geliştiren ve zenginleştiren, hayal gücünü ve rol yapmayı destekleyen eğlenceli oyunlardan oluşuyor. Tiny ve arkadaşlarının maskaralıklarına tanık olurken birbirinden farklı şekiller, renkler ve sayılar göreceğiz.</desc>
+  </programme>
+  <programme start="20270104122300 +0300" stop="20270104122600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104122600 +0300" stop="20270104122800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104122800 +0300" stop="20270104122900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104122900 +0300" stop="20270104123600 +0300" channel="BABY">
+    <title lang="tr">Hippa Hippa Hey</title>
+    <desc lang="tr">Oyuncak Bebek Sophie, Hipopotam Hippa ve Köpek Hav Hav adında üç oyuncağın, bilemece çözme, eşleştirme ve sıralama oyunları içeren, heyecan verici maceralara çıktıkları bir seri.</desc>
+  </programme>
+  <programme start="20270104123600 +0300" stop="20270104124300 +0300" channel="BABY">
+    <title lang="tr">Hippa Hippa Hey</title>
+    <desc lang="tr">Oyuncak Bebek Sophie, Hipopotam Hippa ve Köpek Hav Hav adında üç oyuncağın, bilemece çözme, eşleştirme ve sıralama oyunları içeren, heyecan verici maceralara çıktıkları bir seri.</desc>
+  </programme>
+  <programme start="20270104124300 +0300" stop="20270104124900 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104124900 +0300" stop="20270104125500 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104125500 +0300" stop="20270104125700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104125700 +0300" stop="20270104125900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104125900 +0300" stop="20270104130400 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104130400 +0300" stop="20270104130900 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104130900 +0300" stop="20270104131500 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104131500 +0300" stop="20270104132000 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Çiftlikte</title>
+    <desc lang="tr">Çiftlikte eğlenceli ve çılgın bir gün için, hayvanlarla tanışıp, çiftlikteki hayat hakkında bilgi edinirken Lola&apos;ya katılın. Neşeli hayvanlar her zaman mutlu olmaya, eğlenmeye ve Lola meyveleri, sebzeleri, araçları, yiyecekleri ve daha fazlasını keşfederken ona yardım etmeye hazırlar.</desc>
+  </programme>
+  <programme start="20270104132000 +0300" stop="20270104132500 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Çiftlikte</title>
+    <desc lang="tr">Çiftlikte eğlenceli ve çılgın bir gün için, hayvanlarla tanışıp, çiftlikteki hayat hakkında bilgi edinirken Lola&apos;ya katılın. Neşeli hayvanlar her zaman mutlu olmaya, eğlenmeye ve Lola meyveleri, sebzeleri, araçları, yiyecekleri ve daha fazlasını keşfederken ona yardım etmeye hazırlar.</desc>
+  </programme>
+  <programme start="20270104132500 +0300" stop="20270104132900 +0300" channel="BABY">
+    <title lang="tr">Ahoy Lolipoplar</title>
+    <desc lang="tr">Katie, Jon Jon ve Beth, korsan gibi giyinip cesur oyun randevularına çıkarlar. Cesur üçlü, bilmeceleri çözer ve korkunç maceraların üstesinden gelir. Ama karşılaştıkları zorluklar ne olursa olsun, keşfettikleri en büyük hazine arkadaşlıklarının gücüdür!</desc>
+  </programme>
+  <programme start="20270104132900 +0300" stop="20270104133400 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104133400 +0300" stop="20270104134200 +0300" channel="BABY">
+    <title lang="tr">Ormanın Kitabı</title>
+    <desc lang="tr">Parti sever iki maymun, Adhira ve Indra, düt dütlerini kaybettiler. Bakalım Baloo, Gray, Leela ve Mowgli onu bulmalarına yardım edebilecek mi!</desc>
+  </programme>
+  <programme start="20270104134200 +0300" stop="20270104134400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104134400 +0300" stop="20270104134500 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104134500 +0300" stop="20270104135000 +0300" channel="BABY">
+    <title lang="tr">Gezginler</title>
+    <desc lang="tr">Birbirinden oldukça farklı ve komik iki gezgin olan aklı başında Perry ve ele avuca sığmayan Harley, bir sorunu çözmenin birden fazla yolu olduğunu keşfederler.</desc>
+  </programme>
+  <programme start="20270104135000 +0300" stop="20270104135500 +0300" channel="BABY">
+    <title lang="tr">Pix ve Leo</title>
+    <desc lang="tr">Hareketli ve oynamayı seven küçük Tilki Pix ve onun en iyi arkadaşı uykucu ve meraklı Aslan Leo ile tanışın. Onlar gülüp oynarken ve etraflarındaki dünya hakkında bilgi edinirken ormandaki komik maceralarını takip edin. Hayvan komşuları ile tanışacaklar, farklı ortamları keşfedecekler ve sorun ne olursa olsun birbirlerinin her zaman sahip çıkmayı öğrenecekler. Bu yaratıcı dizi, küçük çocukları arkadaşlığın (iniş) çıkışlarıyla tanıştırıyor.</desc>
+  </programme>
+  <programme start="20270104135500 +0300" stop="20270104135800 +0300" channel="BABY">
+    <title lang="tr">Mowgli: Ormana Hoş Geldin</title>
+    <desc lang="tr">Mowgli Ormana Hoş Geldin, vahşi ormanda yalnız kalan cesur ve minik bir vahşi çocuk hakkında yapılmış şarkılardan oluşan eğlenceli bir seri. Tuhaf sesler, yeni yerler ve beklenmedik zorluklarla çevrili Mowgli cesur, meraklı ve nazik olmayı öğreniyor. İki sadık kurdun ve arkadaş canlısı koca bir ayının yardımıyla en vahşi ormanın bile bir yuvaya dönüşebildiğini yavaşça öğrenir.</desc>
+  </programme>
+  <programme start="20270104135800 +0300" stop="20270104140400 +0300" channel="BABY">
+    <title lang="tr">Zeina&apos;nın Dedektiflik Bürosu</title>
+    <desc lang="tr">Gündelik hayatta çok sık kullanılan bir nesne, ne işe yaradığını unutan Zeina&apos;nın kapısına geliyor. Yanıt arayan Zeina ve en iyi arkadaşı Roy, sürpriz nesne için yeni ve eğlenceli kullanım tahminlerinde bulunuyor. Bu yeni kullanımla harika bir zaman geçirirken, nesnenin gerçek kullanımını da öğreniyorlar.</desc>
+  </programme>
+  <programme start="20270104140400 +0300" stop="20270104141000 +0300" channel="BABY">
+    <title lang="tr">Zeina&apos;nın Dedektiflik Bürosu</title>
+    <desc lang="tr">Gündelik hayatta çok sık kullanılan bir nesne, ne işe yaradığını unutan Zeina&apos;nın kapısına geliyor. Yanıt arayan Zeina ve en iyi arkadaşı Roy, sürpriz nesne için yeni ve eğlenceli kullanım tahminlerinde bulunuyor. Bu yeni kullanımla harika bir zaman geçirirken, nesnenin gerçek kullanımını da öğreniyorlar.</desc>
+  </programme>
+  <programme start="20270104141000 +0300" stop="20270104141200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104141200 +0300" stop="20270104141300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104141300 +0300" stop="20270104141600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104141600 +0300" stop="20270104142200 +0300" channel="BABY">
+    <title lang="tr">Mike&apos;ın Bisikleti</title>
+    <desc lang="tr">Mike&apos;ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, &quot;ilk başta başaramazsan, tekrar tekrar dene&quot; (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
+  </programme>
+  <programme start="20270104142200 +0300" stop="20270104142700 +0300" channel="BABY">
+    <title lang="tr">Mike&apos;ın Bisikleti</title>
+    <desc lang="tr">Mike&apos;ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, &quot;ilk başta başaramazsan, tekrar tekrar dene&quot; (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
+  </programme>
+  <programme start="20270104142700 +0300" stop="20270104143300 +0300" channel="BABY">
+    <title lang="tr">Mike&apos;ın Bisikleti</title>
+    <desc lang="tr">Mike&apos;ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, &quot;ilk başta başaramazsan, tekrar tekrar dene&quot; (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
+  </programme>
+  <programme start="20270104143300 +0300" stop="20270104143900 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104143900 +0300" stop="20270104144400 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104144400 +0300" stop="20270104144900 +0300" channel="BABY">
+    <title lang="tr">İnşaatçı Fareler</title>
+    <desc lang="tr">İnşaatçı Fareler yeni evlerini inşa etmeye hevesle bağlılar. Bir ulak bir paketle geldiğinde, aletlerini bırakıyorlar ve paketin içinde ne olduğunu tahmin etmeye çalışıyorlar. Gizem çözüldüğünde ve nesne ait olduğu yere konulduğunda, İnşaatçı farelerin evi yavaşça birleştirilirken, hep beraber kutluyoruz.</desc>
+  </programme>
+  <programme start="20270104144900 +0300" stop="20270104145500 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104145500 +0300" stop="20270104150100 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104150100 +0300" stop="20270104150200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104150200 +0300" stop="20270104150400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104150400 +0300" stop="20270104150600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104150600 +0300" stop="20270104151100 +0300" channel="BABY">
+    <title lang="tr">Bug&apos;n&apos;Play Kurtarmaya Geliyor</title>
+    <desc lang="tr">Bahçede bırakılan bir oyuncakla oynayan üç küçük böcek Laz, Hop ve Butterson için işler kontrolden çıkar. Her bölümde böceklerden birinin başı belaya girer ve iki arkadaş sonunda cesur bir kurtarma göreviyle günü kurtarır.</desc>
+  </programme>
+  <programme start="20270104151100 +0300" stop="20270104151600 +0300" channel="BABY">
+    <title lang="tr">Olly</title>
+    <desc lang="tr">3 yaşında oyuncu bir maymun olan Olly, iki yakın arkadaşı Kedicik, Dolly ve Salyangoz ile giyinme oyunu oynamayı çok seviyor. Olly bugün ne olacak? Otobüs şoförü mü? Doktor mu? Yoksa bir dansçı mı?</desc>
+  </programme>
+  <programme start="20270104151600 +0300" stop="20270104152100 +0300" channel="BABY">
+    <title lang="tr">Stitches</title>
+    <desc lang="tr">Minik kız, keçe oyuncakları ile beraber evcilik oynuyor. Kızın kahramanı ise kim önüne gelirse onu etkileyen küçük bir kaktüs. Her bölümde, kaktüsün karşısına çıkan zorluklar ve komik olaylarlar ile beraber bambaşka bir dünya tanıtılıyor.</desc>
+  </programme>
+  <programme start="20270104152100 +0300" stop="20270104152300 +0300" channel="BABY">
+    <title lang="tr">Lolipoplar</title>
+    <desc lang="tr">Lolipoplarla tanışın: Beth, Katie ve Jon John, mahallenin en havalı kız grubu! Grup, bir gitar, bateri ve klavyeyle her gün yaşadıkları iniş ve çıkışları eğlence, arkadaşlık ve hiddet dolu, akılda kalan pop şarkılarına dönüştürür. Kavga ve barışmalardan yıldızlık hayallerine birçok şeyden etkilenen şarkıları cesur bağlarını, yaşadıkları yoğun hisleri ve birbirlerine olan sadakatlerini konu alır. Çocukların eşlik edeceği, onları dans ettirecek ve arkadaşlığın gücüne inandıracak yepyeni bir sürü mutluluk veren şarkıya hazırlanın!</desc>
+  </programme>
+  <programme start="20270104152300 +0300" stop="20270104152600 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104152600 +0300" stop="20270104152900 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104152900 +0300" stop="20270104153200 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104153200 +0300" stop="20270104153400 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104153400 +0300" stop="20270104153600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104153600 +0300" stop="20270104153800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104153800 +0300" stop="20270104154000 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104154000 +0300" stop="20270104154200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104154200 +0300" stop="20270104154400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104154400 +0300" stop="20270104154600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104154600 +0300" stop="20270104155100 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; İngilizce Alfabe</title>
+    <desc lang="tr">Charlie her bölümde alfabe arkadaşlarından biri ile tanışıyor. Birlikte bir maceraya atılıyorlar ve birbirlerine yardım ediyorlar. Bu seri, çocukları alfabenin harfleri ve harflerin sesleri ile tanıştırıyor ve onlara bu harflerle başlayan kelimeleri tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104155100 +0300" stop="20270104155700 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; İngilizce Alfabe</title>
+    <desc lang="tr">Charlie her bölümde alfabe arkadaşlarından biri ile tanışıyor. Birlikte bir maceraya atılıyorlar ve birbirlerine yardım ediyorlar. Bu seri, çocukları alfabenin harfleri ve harflerin sesleri ile tanıştırıyor ve onlara bu harflerle başlayan kelimeleri tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104155700 +0300" stop="20270104160300 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; İngilizce Alfabe</title>
+    <desc lang="tr">Charlie her bölümde alfabe arkadaşlarından biri ile tanışıyor. Birlikte bir maceraya atılıyorlar ve birbirlerine yardım ediyorlar. Bu seri, çocukları alfabenin harfleri ve harflerin sesleri ile tanıştırıyor ve onlara bu harflerle başlayan kelimeleri tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104160300 +0300" stop="20270104160600 +0300" channel="BABY">
+    <title lang="tr">Charlie&apos;nin Dünyası</title>
+    <desc lang="tr">Charlie&apos;nin Dünyası genç izleyicilere bir eğlence ve öğrenme dünyası yaratmak için tasarlanmış büyüleyici bir şarkı dizisidir. Canlı, enerjik bir fon müziği içeren bu şarkı dizisi, Charlie&apos;nin ve yol boyunca tanıştığı pek çok arkadaşının fillerden atlara, konuşan toplardan sayılara uzanan neşeli maceralarına odaklanıyor!</desc>
+  </programme>
+  <programme start="20270104160600 +0300" stop="20270104160900 +0300" channel="BABY">
+    <title lang="tr">Charlie&apos;nin Dünyası</title>
+    <desc lang="tr">Charlie&apos;nin Dünyası genç izleyicilere bir eğlence ve öğrenme dünyası yaratmak için tasarlanmış büyüleyici bir şarkı dizisidir. Canlı, enerjik bir fon müziği içeren bu şarkı dizisi, Charlie&apos;nin ve yol boyunca tanıştığı pek çok arkadaşının fillerden atlara, konuşan toplardan sayılara uzanan neşeli maceralarına odaklanıyor!</desc>
+  </programme>
+  <programme start="20270104160900 +0300" stop="20270104161100 +0300" channel="BABY">
+    <title lang="tr">Charlie&apos;nin Dünyası</title>
+    <desc lang="tr">Charlie&apos;nin Dünyası genç izleyicilere bir eğlence ve öğrenme dünyası yaratmak için tasarlanmış büyüleyici bir şarkı dizisidir. Canlı, enerjik bir fon müziği içeren bu şarkı dizisi, Charlie&apos;nin ve yol boyunca tanıştığı pek çok arkadaşının fillerden atlara, konuşan toplardan sayılara uzanan neşeli maceralarına odaklanıyor!</desc>
+  </programme>
+  <programme start="20270104161100 +0300" stop="20270104161600 +0300" channel="BABY">
+    <title lang="tr">Ressam Pierre</title>
+    <desc lang="tr">Tutkulu ressam Pierre çocuklarla tanışıyor ve onlara bir resim çiziyor. Resme başladığında, çocuklar ne resmi yaptığını tahmin etmeye çalışıyorlar. Çocuk tahmin etmeyi başarana kadar Pierre resme ipuçları eklemeye devam ediyor.</desc>
+  </programme>
+  <programme start="20270104161600 +0300" stop="20270104162100 +0300" channel="BABY">
+    <title lang="tr">Ressam Pierre</title>
+    <desc lang="tr">Tutkulu ressam Pierre çocuklarla tanışıyor ve onlara bir resim çiziyor. Resme başladığında, çocuklar ne resmi yaptığını tahmin etmeye çalışıyorlar. Çocuk tahmin etmeyi başarana kadar Pierre resme ipuçları eklemeye devam ediyor.</desc>
+  </programme>
+  <programme start="20270104162100 +0300" stop="20270104162300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104162300 +0300" stop="20270104162600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104162600 +0300" stop="20270104162700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104162700 +0300" stop="20270104163300 +0300" channel="BABY">
+    <title lang="tr">Robotum ve Ben</title>
+    <desc lang="tr">Kim ve Kit sebze tarlasını suluyor. Kit musluğu nasıl açacağını ve hortumu nasıl kullanacağını öğrenene kadar sebzelerin sabırla beklemeleri gerekiyor. Gelip ona yardım edin!</desc>
+  </programme>
+  <programme start="20270104163300 +0300" stop="20270104163800 +0300" channel="BABY">
+    <title lang="tr">Gee-Raffa</title>
+    <desc lang="tr">Gee-Raffa ile tanışın, o her zaman yardıma hazır, iyi yürekli bir zürafa. Tam da bu sebeple, arkadaşları ne zaman bir problemleri olsa Gee-Raffa&apos;ya danışıyorlar; bir şey kaybettiklerinde, üzgün olduklarında, dans etmeyi öğrenmek istedikleri ve hatta bir türlü uykuya dalamadıklarında. Dostları, onların problemlerini büyük bir hevesle ve komik bir şekilde çözmesi için Gee-Raffa&apos;ya güvenebilirler.</desc>
+  </programme>
+  <programme start="20270104163800 +0300" stop="20270104164300 +0300" channel="BABY">
+    <title lang="tr">Walter &amp; Dude</title>
+    <desc lang="tr">Dude ne aradığını hatırlamıyor. İyi ki, arkadaşı Walter her zaman yardıma hazır. Çift her öğeyi açıklarken dinle ve ne olduğunu tahmin edip edemeyeceğine bak.</desc>
+  </programme>
+  <programme start="20270104164300 +0300" stop="20270104164900 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104164900 +0300" stop="20270104165500 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104165500 +0300" stop="20270104165700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104165700 +0300" stop="20270104165900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104165900 +0300" stop="20270104170100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104170100 +0300" stop="20270104170700 +0300" channel="BABY">
+    <title lang="tr">Merhaba Korsanlar</title>
+    <desc lang="tr">Korsancılık oynamak her zaman eğlencelidir. Hem kim değerli bir hazine bulmak istemez ki? Bir korsan gemisindeki üç kız korsan, değerli hazine arayışında yeni topraklar keşfediyor, çeşitli bulmacalar ve bilmeceler çözüyor. Değerli hazineler her zaman muhteşem bir parti için ihtiyaç duyulan tüm eğlenceli öğeleri içeriyor!</desc>
+  </programme>
+  <programme start="20270104170700 +0300" stop="20270104171400 +0300" channel="BABY">
+    <title lang="tr">Merhaba Korsanlar</title>
+    <desc lang="tr">Korsancılık oynamak her zaman eğlencelidir. Hem kim değerli bir hazine bulmak istemez ki? Bir korsan gemisindeki üç kız korsan, değerli hazine arayışında yeni topraklar keşfediyor, çeşitli bulmacalar ve bilmeceler çözüyor. Değerli hazineler her zaman muhteşem bir parti için ihtiyaç duyulan tüm eğlenceli öğeleri içeriyor!</desc>
+  </programme>
+  <programme start="20270104171400 +0300" stop="20270104171900 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104171900 +0300" stop="20270104172600 +0300" channel="BABY">
+    <title lang="tr">Ormanın Kitabı</title>
+    <desc lang="tr">Parti sever iki maymun, Adhira ve Indra, düt dütlerini kaybettiler. Bakalım Baloo, Gray, Leela ve Mowgli onu bulmalarına yardım edebilecek mi!</desc>
+  </programme>
+  <programme start="20270104172600 +0300" stop="20270104173100 +0300" channel="BABY">
+    <title lang="tr">Ahoy Lolipoplar</title>
+    <desc lang="tr">Katie, Jon Jon ve Beth, korsan gibi giyinip cesur oyun randevularına çıkarlar. Cesur üçlü, bilmeceleri çözer ve korkunç maceraların üstesinden gelir. Ama karşılaştıkları zorluklar ne olursa olsun, keşfettikleri en büyük hazine arkadaşlıklarının gücüdür!</desc>
+  </programme>
+  <programme start="20270104173100 +0300" stop="20270104173600 +0300" channel="BABY">
+    <title lang="tr">Lale Ki Lolu</title>
+    <desc lang="tr">Lale ve Lolu onlar için özel olarak yaratılmış bir perinin büyülü oyun dünyasında birçok maceraya atılıyorlar. Antik Mısır&apos;dan, uzak doğuya, bu iki sevimli yaratık birbirleriyle sesler kullanarak iletişime geçiyorlar, böylece çocukların hayal gücünü kullanmasına ve hikayeyi kendi kendilerine devam ettirmelerine olanak sağlıyorlar.</desc>
+  </programme>
+  <programme start="20270104173600 +0300" stop="20270104174200 +0300" channel="BABY">
+    <title lang="tr">Lale Ki Lolu</title>
+    <desc lang="tr">Lale ve Lolu onlar için özel olarak yaratılmış bir perinin büyülü oyun dünyasında birçok maceraya atılıyorlar. Antik Mısır&apos;dan, uzak doğuya, bu iki sevimli yaratık birbirleriyle sesler kullanarak iletişime geçiyorlar, böylece çocukların hayal gücünü kullanmasına ve hikayeyi kendi kendilerine devam ettirmelerine olanak sağlıyorlar.</desc>
+  </programme>
+  <programme start="20270104174200 +0300" stop="20270104174300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104174300 +0300" stop="20270104174600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104174600 +0300" stop="20270104174800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104174800 +0300" stop="20270104175300 +0300" channel="BABY">
+    <title lang="tr">Gezginler</title>
+    <desc lang="tr">Birbirinden oldukça farklı ve komik iki gezgin olan aklı başında Perry ve ele avuca sığmayan Harley, bir sorunu çözmenin birden fazla yolu olduğunu keşfederler.</desc>
+  </programme>
+  <programme start="20270104175300 +0300" stop="20270104175800 +0300" channel="BABY">
+    <title lang="tr">Pix ve Leo</title>
+    <desc lang="tr">Hareketli ve oynamayı seven küçük Tilki Pix ve onun en iyi arkadaşı uykucu ve meraklı Aslan Leo ile tanışın. Onlar gülüp oynarken ve etraflarındaki dünya hakkında bilgi edinirken ormandaki komik maceralarını takip edin. Hayvan komşuları ile tanışacaklar, farklı ortamları keşfedecekler ve sorun ne olursa olsun birbirlerinin her zaman sahip çıkmayı öğrenecekler. Bu yaratıcı dizi, küçük çocukları arkadaşlığın (iniş) çıkışlarıyla tanıştırıyor.</desc>
+  </programme>
+  <programme start="20270104175800 +0300" stop="20270104180100 +0300" channel="BABY">
+    <title lang="tr">Mowgli: Ormana Hoş Geldin</title>
+    <desc lang="tr">Mowgli Ormana Hoş Geldin, vahşi ormanda yalnız kalan cesur ve minik bir vahşi çocuk hakkında yapılmış şarkılardan oluşan eğlenceli bir seri. Tuhaf sesler, yeni yerler ve beklenmedik zorluklarla çevrili Mowgli cesur, meraklı ve nazik olmayı öğreniyor. İki sadık kurdun ve arkadaş canlısı koca bir ayının yardımıyla en vahşi ormanın bile bir yuvaya dönüşebildiğini yavaşça öğrenir.</desc>
+  </programme>
+  <programme start="20270104180100 +0300" stop="20270104180700 +0300" channel="BABY">
+    <title lang="tr">Adaya Hoş Geldin</title>
+    <desc lang="tr">Uzaklarda, küçük bir adada dört arkadaş yaşarmış. Bilge hindistan cevizi ağacı Coco, meraklı kaya Bucky, küçük çiçek Lily ve mutlu Papaya ağacı Blossom. Böyle küçük, uzak bir adada pek bir şeyler olmadığını düşünebilirsiniz fakat adada hayat, okyanusu temizlemeye gelen dost ahtapotlar, yumurtalarını bırakmaya gelen kaplumbağa veya polen aramaya gelen arı gibi adaya bazen gelen ziyaretçileri sayesinde neşe ve heyecan doludur.</desc>
+  </programme>
+  <programme start="20270104180700 +0300" stop="20270104181200 +0300" channel="BABY">
+    <title lang="tr">Adaya Hoş Geldin</title>
+    <desc lang="tr">Uzaklarda, küçük bir adada dört arkadaş yaşarmış. Bilge hindistan cevizi ağacı Coco, meraklı kaya Bucky, küçük çiçek Lily ve mutlu Papaya ağacı Blossom. Böyle küçük, uzak bir adada pek bir şeyler olmadığını düşünebilirsiniz fakat adada hayat, okyanusu temizlemeye gelen dost ahtapotlar, yumurtalarını bırakmaya gelen kaplumbağa veya polen aramaya gelen arı gibi adaya bazen gelen ziyaretçileri sayesinde neşe ve heyecan doludur.</desc>
+  </programme>
+  <programme start="20270104181200 +0300" stop="20270104181400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104181400 +0300" stop="20270104181600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104181600 +0300" stop="20270104182200 +0300" channel="BABY">
+    <title lang="tr">Mini Matinee</title>
+    <desc lang="tr">Büyüleyici dört hayvan arkadaş, sihirli tiyatro dünyasında muhteşem oyunlar sergiliyorlar. Her bölümde, dünyanın farklı bir yerini ziyaret eden arkadaşlar çok uzaklardaki kültürlere ait gelenek ve adetler ile ilgili ilgi çekici hikayeler ve eğlenceli gerçekler anlatıyorlar.</desc>
+  </programme>
+  <programme start="20270104182200 +0300" stop="20270104182800 +0300" channel="BABY">
+    <title lang="tr">Mini Matinee</title>
+    <desc lang="tr">Büyüleyici dört hayvan arkadaş, sihirli tiyatro dünyasında muhteşem oyunlar sergiliyorlar. Her bölümde, dünyanın farklı bir yerini ziyaret eden arkadaşlar çok uzaklardaki kültürlere ait gelenek ve adetler ile ilgili ilgi çekici hikayeler ve eğlenceli gerçekler anlatıyorlar.</desc>
+  </programme>
+  <programme start="20270104182800 +0300" stop="20270104183300 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104183300 +0300" stop="20270104183800 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104183800 +0300" stop="20270104184300 +0300" channel="BABY">
+    <title lang="tr">İnşaatçı Fareler</title>
+    <desc lang="tr">İnşaatçı Fareler yeni evlerini inşa etmeye hevesle bağlılar. Bir ulak bir paketle geldiğinde, aletlerini bırakıyorlar ve paketin içinde ne olduğunu tahmin etmeye çalışıyorlar. Gizem çözüldüğünde ve nesne ait olduğu yere konulduğunda, İnşaatçı farelerin evi yavaşça birleştirilirken, hep beraber kutluyoruz.</desc>
+  </programme>
+  <programme start="20270104184300 +0300" stop="20270104184900 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104184900 +0300" stop="20270104185600 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104185600 +0300" stop="20270104185800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104185800 +0300" stop="20270104185900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104185900 +0300" stop="20270104190100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104190100 +0300" stop="20270104190600 +0300" channel="BABY">
+    <title lang="tr">Bug&apos;n&apos;Play Kurtarmaya Geliyor</title>
+    <desc lang="tr">Bahçede bırakılan bir oyuncakla oynayan üç küçük böcek Laz, Hop ve Butterson için işler kontrolden çıkar. Her bölümde böceklerden birinin başı belaya girer ve iki arkadaş sonunda cesur bir kurtarma göreviyle günü kurtarır.</desc>
+  </programme>
+  <programme start="20270104190600 +0300" stop="20270104191200 +0300" channel="BABY">
+    <title lang="tr">Olly</title>
+    <desc lang="tr">3 yaşında oyuncu bir maymun olan Olly, iki yakın arkadaşı Kedicik, Dolly ve Salyangoz ile giyinme oyunu oynamayı çok seviyor. Olly bugün ne olacak? Otobüs şoförü mü? Doktor mu? Yoksa bir dansçı mı?</desc>
+  </programme>
+  <programme start="20270104191200 +0300" stop="20270104191600 +0300" channel="BABY">
+    <title lang="tr">Stitches</title>
+    <desc lang="tr">Minik kız, keçe oyuncakları ile beraber evcilik oynuyor. Kızın kahramanı ise kim önüne gelirse onu etkileyen küçük bir kaktüs. Her bölümde, kaktüsün karşısına çıkan zorluklar ve komik olaylarlar ile beraber bambaşka bir dünya tanıtılıyor.</desc>
+  </programme>
+  <programme start="20270104191600 +0300" stop="20270104191900 +0300" channel="BABY">
+    <title lang="tr">Billy Bam Bam&apos;in Kendin Yap Kulübü</title>
+    <desc lang="tr">Sevilen karakterler Billy ve Bambam, evde kendiniz yapabileceğiniz çeşitli oyun ve yaratıcı projeleri sizlere tanıtıyor. Anne, baba ve çocukları yaratıcılık, oyunlar ve macera eşliğinde kaliteli zaman geçirmeye teşvik eden neşeli ve keyifli bir şarkı serisi.</desc>
+  </programme>
+  <programme start="20270104191900 +0300" stop="20270104192200 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104192200 +0300" stop="20270104192400 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104192400 +0300" stop="20270104192700 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104192700 +0300" stop="20270104193000 +0300" channel="BABY">
+    <title lang="tr">Giggle Wiggle</title>
+    <desc lang="tr">BabyTV ile hareket ve dans edin! Bu dizi, çocukları ekranda gördükleri dans hareketlerini taklit ederek eğlenceye katılmaya teşvik ediyor. Neşeli şarkılar ve tekerlemeler ile küçük çocuğunuz yerinde duramayacak!</desc>
+  </programme>
+  <programme start="20270104193000 +0300" stop="20270104193100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104193100 +0300" stop="20270104193300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104193300 +0300" stop="20270104193400 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104193400 +0300" stop="20270104193600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104193600 +0300" stop="20270104193800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104193800 +0300" stop="20270104194000 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104194000 +0300" stop="20270104194200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104194200 +0300" stop="20270104194300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104194300 +0300" stop="20270104194600 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104194600 +0300" stop="20270104195300 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104195300 +0300" stop="20270104195900 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104195900 +0300" stop="20270104200600 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Sayılar</title>
+    <desc lang="tr">Sayılar ve hesaplama, Charlie, sayıların hüküm sürdüğü sihirli bir dünya olan Sayılar Krallığı&apos;nı ziyaret ettiğinde eğlenceli bir maceraya dönüşüyor. Charlie her bir büyüleyici sayıyla tanışırken ona katılın ve şarkıların, dansın ve tabii ki bu çekici diziyle hayat bulan sayma ve hesaplama işlemlerinin tadını çıkarın.</desc>
+  </programme>
+  <programme start="20270104200600 +0300" stop="20270104201200 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Şekiller</title>
+    <desc lang="tr">BabyTV&apos;nin çok başarılı yeni kavramları öğrenme formatı üçüncü serisi ile karşınızda. -Charlie &amp; Şekiller, Charlie şekil arkadaşlarına sorunları çözmede yardımcı olmaya devam ediyor ve şekil arkadaşlarından gerçek hayatta bulunan nesneler yaratarak maceralara atılıyor.</desc>
+  </programme>
+  <programme start="20270104201200 +0300" stop="20270104201700 +0300" channel="BABY">
+    <title lang="tr">Charlie &amp; Şekiller</title>
+    <desc lang="tr">BabyTV&apos;nin çok başarılı yeni kavramları öğrenme formatı üçüncü serisi ile karşınızda. -Charlie &amp; Şekiller, Charlie şekil arkadaşlarına sorunları çözmede yardımcı olmaya devam ediyor ve şekil arkadaşlarından gerçek hayatta bulunan nesneler yaratarak maceralara atılıyor.</desc>
+  </programme>
+  <programme start="20270104201700 +0300" stop="20270104202100 +0300" channel="BABY">
+    <title lang="tr">Teeny &amp; Tiny&apos;nin Sınıfı</title>
+    <desc lang="tr">Teeny ve Tiny, farklı farklı bilmecelerini ve oyunlarını bizlerle paylaşan çok mutlu ve bir o kadar da haylaz iki arkadaştır. Program, yaratıcı düşünmeyi geliştiren ve zenginleştiren, hayal gücünü ve rol yapmayı destekleyen eğlenceli oyunlardan oluşuyor. Tiny ve arkadaşlarının maskaralıklarına tanık olurken birbirinden farklı şekiller, renkler ve sayılar göreceğiz.</desc>
+  </programme>
+  <programme start="20270104202100 +0300" stop="20270104202500 +0300" channel="BABY">
+    <title lang="tr">Teeny &amp; Tiny&apos;nin Sınıfı</title>
+    <desc lang="tr">Teeny ve Tiny, farklı farklı bilmecelerini ve oyunlarını bizlerle paylaşan çok mutlu ve bir o kadar da haylaz iki arkadaştır. Program, yaratıcı düşünmeyi geliştiren ve zenginleştiren, hayal gücünü ve rol yapmayı destekleyen eğlenceli oyunlardan oluşuyor. Tiny ve arkadaşlarının maskaralıklarına tanık olurken birbirinden farklı şekiller, renkler ve sayılar göreceğiz.</desc>
+  </programme>
+  <programme start="20270104202500 +0300" stop="20270104202700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104202700 +0300" stop="20270104202900 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104202900 +0300" stop="20270104203100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104203100 +0300" stop="20270104203800 +0300" channel="BABY">
+    <title lang="tr">Hippa Hippa Hey</title>
+    <desc lang="tr">Oyuncak Bebek Sophie, Hipopotam Hippa ve Köpek Hav Hav adında üç oyuncağın, bilemece çözme, eşleştirme ve sıralama oyunları içeren, heyecan verici maceralara çıktıkları bir seri.</desc>
+  </programme>
+  <programme start="20270104203800 +0300" stop="20270104204500 +0300" channel="BABY">
+    <title lang="tr">Hippa Hippa Hey</title>
+    <desc lang="tr">Oyuncak Bebek Sophie, Hipopotam Hippa ve Köpek Hav Hav adında üç oyuncağın, bilemece çözme, eşleştirme ve sıralama oyunları içeren, heyecan verici maceralara çıktıkları bir seri.</desc>
+  </programme>
+  <programme start="20270104204500 +0300" stop="20270104205100 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104205100 +0300" stop="20270104205600 +0300" channel="BABY">
+    <title lang="tr">Choopies</title>
+    <desc lang="tr">Maceracı birer izci olan Choopies, her bölüm çeşitli nesneleri bulmak için farklı görevlere çıkıyorlar. İhtiyaçları olan tüm nesneleri bulduktan sonra, onları birleştiriyor, görevi tamamlıyor ve ortaya çıkanın keyfini çıkartıyorlar.</desc>
+  </programme>
+  <programme start="20270104205600 +0300" stop="20270104205800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104205800 +0300" stop="20270104210100 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104210100 +0300" stop="20270104210600 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104210600 +0300" stop="20270104211100 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104211100 +0300" stop="20270104211600 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Şehirde</title>
+    <desc lang="tr">Şehirde kaykayları, itfaiye araçlarını, karşıdan karşıya geçmeyi, taksiye binmeyi ve daha fazlasını keşfetme macerasında Lola&apos;nın eğlencesine katılın! Bu dizi, Lola ve arkadaşları ile şehir ortamını ve aktivitelerini güvenli ve keyifli bir şekilde tanıtıyor.</desc>
+  </programme>
+  <programme start="20270104211600 +0300" stop="20270104212100 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Çiftlikte</title>
+    <desc lang="tr">Çiftlikte eğlenceli ve çılgın bir gün için, hayvanlarla tanışıp, çiftlikteki hayat hakkında bilgi edinirken Lola&apos;ya katılın. Neşeli hayvanlar her zaman mutlu olmaya, eğlenmeye ve Lola meyveleri, sebzeleri, araçları, yiyecekleri ve daha fazlasını keşfederken ona yardım etmeye hazırlar.</desc>
+  </programme>
+  <programme start="20270104212100 +0300" stop="20270104212600 +0300" channel="BABY">
+    <title lang="tr">Küçük Lola Çiftlikte</title>
+    <desc lang="tr">Çiftlikte eğlenceli ve çılgın bir gün için, hayvanlarla tanışıp, çiftlikteki hayat hakkında bilgi edinirken Lola&apos;ya katılın. Neşeli hayvanlar her zaman mutlu olmaya, eğlenmeye ve Lola meyveleri, sebzeleri, araçları, yiyecekleri ve daha fazlasını keşfederken ona yardım etmeye hazırlar.</desc>
+  </programme>
+  <programme start="20270104212600 +0300" stop="20270104213000 +0300" channel="BABY">
+    <title lang="tr">Ahoy Lolipoplar</title>
+    <desc lang="tr">Katie, Jon Jon ve Beth, korsan gibi giyinip cesur oyun randevularına çıkarlar. Cesur üçlü, bilmeceleri çözer ve korkunç maceraların üstesinden gelir. Ama karşılaştıkları zorluklar ne olursa olsun, keşfettikleri en büyük hazine arkadaşlıklarının gücüdür!</desc>
+  </programme>
+  <programme start="20270104213000 +0300" stop="20270104213500 +0300" channel="BABY">
+    <title lang="tr">Salyangoz İzi</title>
+    <desc lang="tr">Bay Salyangoz vahşi doğayı incelemek için dışarıya çıkıp, maceralara atılan bir kaşif. Seyahatlerinde Bay Salyangoz farklı hayvanlarla tanışıyor ve onlara bazı komik sorular sorarak, hayat tarzları ve alışkanlıkları ile ilgili önemli keşifler yapıyor.</desc>
+  </programme>
+  <programme start="20270104213500 +0300" stop="20270104214300 +0300" channel="BABY">
+    <title lang="tr">Ormanın Kitabı</title>
+    <desc lang="tr">Parti sever iki maymun, Adhira ve Indra, düt dütlerini kaybettiler. Bakalım Baloo, Gray, Leela ve Mowgli onu bulmalarına yardım edebilecek mi!</desc>
+  </programme>
+  <programme start="20270104214300 +0300" stop="20270104214500 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104214500 +0300" stop="20270104214700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104214700 +0300" stop="20270104215200 +0300" channel="BABY">
+    <title lang="tr">Gezginler</title>
+    <desc lang="tr">Birbirinden oldukça farklı ve komik iki gezgin olan aklı başında Perry ve ele avuca sığmayan Harley, bir sorunu çözmenin birden fazla yolu olduğunu keşfederler.</desc>
+  </programme>
+  <programme start="20270104215200 +0300" stop="20270104215600 +0300" channel="BABY">
+    <title lang="tr">Pix ve Leo</title>
+    <desc lang="tr">Hareketli ve oynamayı seven küçük Tilki Pix ve onun en iyi arkadaşı uykucu ve meraklı Aslan Leo ile tanışın. Onlar gülüp oynarken ve etraflarındaki dünya hakkında bilgi edinirken ormandaki komik maceralarını takip edin. Hayvan komşuları ile tanışacaklar, farklı ortamları keşfedecekler ve sorun ne olursa olsun birbirlerinin her zaman sahip çıkmayı öğrenecekler. Bu yaratıcı dizi, küçük çocukları arkadaşlığın (iniş) çıkışlarıyla tanıştırıyor.</desc>
+  </programme>
+  <programme start="20270104215600 +0300" stop="20270104220000 +0300" channel="BABY">
+    <title lang="tr">Mowgli: Ormana Hoş Geldin</title>
+    <desc lang="tr">Mowgli Ormana Hoş Geldin, vahşi ormanda yalnız kalan cesur ve minik bir vahşi çocuk hakkında yapılmış şarkılardan oluşan eğlenceli bir seri. Tuhaf sesler, yeni yerler ve beklenmedik zorluklarla çevrili Mowgli cesur, meraklı ve nazik olmayı öğreniyor. İki sadık kurdun ve arkadaş canlısı koca bir ayının yardımıyla en vahşi ormanın bile bir yuvaya dönüşebildiğini yavaşça öğrenir.</desc>
+  </programme>
+  <programme start="20270104220000 +0300" stop="20270104220500 +0300" channel="BABY">
+    <title lang="tr">Zeina&apos;nın Dedektiflik Bürosu</title>
+    <desc lang="tr">Gündelik hayatta çok sık kullanılan bir nesne, ne işe yaradığını unutan Zeina&apos;nın kapısına geliyor. Yanıt arayan Zeina ve en iyi arkadaşı Roy, sürpriz nesne için yeni ve eğlenceli kullanım tahminlerinde bulunuyor. Bu yeni kullanımla harika bir zaman geçirirken, nesnenin gerçek kullanımını da öğreniyorlar.</desc>
+  </programme>
+  <programme start="20270104220500 +0300" stop="20270104221100 +0300" channel="BABY">
+    <title lang="tr">Zeina&apos;nın Dedektiflik Bürosu</title>
+    <desc lang="tr">Gündelik hayatta çok sık kullanılan bir nesne, ne işe yaradığını unutan Zeina&apos;nın kapısına geliyor. Yanıt arayan Zeina ve en iyi arkadaşı Roy, sürpriz nesne için yeni ve eğlenceli kullanım tahminlerinde bulunuyor. Bu yeni kullanımla harika bir zaman geçirirken, nesnenin gerçek kullanımını da öğreniyorlar.</desc>
+  </programme>
+  <programme start="20270104221100 +0300" stop="20270104221300 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104221300 +0300" stop="20270104221500 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104221500 +0300" stop="20270104221700 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104221700 +0300" stop="20270104222300 +0300" channel="BABY">
+    <title lang="tr">Mike&apos;ın Bisikleti</title>
+    <desc lang="tr">Mike&apos;ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, &quot;ilk başta başaramazsan, tekrar tekrar dene&quot; (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
+  </programme>
+  <programme start="20270104222300 +0300" stop="20270104222900 +0300" channel="BABY">
+    <title lang="tr">Mike&apos;ın Bisikleti</title>
+    <desc lang="tr">Mike&apos;ın bisiklet dükkânı, herkesin çözmesi gereken bir sorunu olduğunda gittiği bir yerdir. İster büyük olsun ister küçük, Mike herkesin yüzünü güldüren eşsiz, acayip ve eğlenceli icatlarıyla arkadaşlarına yardım etmek için her zaman oradadır. Dizi, &quot;ilk başta başaramazsan, tekrar tekrar dene&quot; (defalarca) ifadesine yeni bir bakış açısı getiriyor.</desc>
+  </programme>
+  <programme start="20270104222900 +0300" stop="20270104223400 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104223400 +0300" stop="20270104223900 +0300" channel="BABY">
+    <title lang="tr">Mona &amp; Sketch</title>
+    <desc lang="tr">Mona ile tanışın; Sketch isminde çok özel bir arkadaşı olan, meraklı ve maceracı bir kız. Her bölümde Mona&apos;nın istediğini düşünmek için hayal gücünü kullandığı yeni bir macera var. Sketch maceracı Mona ile dalga geçmekten hoşlanıyor, ama eninde sonunda Mona&apos;nın isteklerini gerçekleştiriyor.</desc>
+  </programme>
+  <programme start="20270104223900 +0300" stop="20270104224400 +0300" channel="BABY">
+    <title lang="tr">İnşaatçı Fareler</title>
+    <desc lang="tr">İnşaatçı Fareler yeni evlerini inşa etmeye hevesle bağlılar. Bir ulak bir paketle geldiğinde, aletlerini bırakıyorlar ve paketin içinde ne olduğunu tahmin etmeye çalışıyorlar. Gizem çözüldüğünde ve nesne ait olduğu yere konulduğunda, İnşaatçı farelerin evi yavaşça birleştirilirken, hep beraber kutluyoruz.</desc>
+  </programme>
+  <programme start="20270104224400 +0300" stop="20270104225000 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104225000 +0300" stop="20270104225600 +0300" channel="BABY">
+    <title lang="tr">Billy BamBam</title>
+    <desc lang="tr">Billy ve Bam Bam, evde ve parkta buldukları günlük nesnelerle, bir kağıt rulosu bir çuf çuf tren, tencere kapakları müzik aleti olabilir, kardeşler gibi birlikte oynayarak, şarkı söyleyerek ve eğlenerek yaratıcı ve ilham verici aktivitelerin sonsuz fikirlerini keşfetmeyi seven, sevimli küçük çılgın kardeşlerin yer aldığı enerjik ve heyecan verici bir programdır.</desc>
+  </programme>
+  <programme start="20270104225600 +0300" stop="20270104225800 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104225800 +0300" stop="20270104230000 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104230000 +0300" stop="20270104230200 +0300" channel="BABY">
+    <title lang="tr">Şarkılar &amp; Kafiyeler</title>
+    <desc lang="tr">BabyTV&apos;nin dünya şarkıları ve kafiyeleri koleksiyonunun tadını çıkar! Merhaba Şarkısı ile beraber 10 farklı dilde merhaba demeyi öğren, aynı zamanda &quot;Ben küçük bir çaydanlığım&quot; ve &quot;Mee Mee Kara Koyun&quot; gibi klasik şarkılarımıza eşlik et.</desc>
+  </programme>
+  <programme start="20270104230200 +0300" stop="20270104230600 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104230600 +0300" stop="20270104231100 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104231100 +0300" stop="20270104231500 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104231500 +0300" stop="20270104231900 +0300" channel="BABY">
+    <title lang="tr">Neşeli Hayvanlar</title>
+    <desc lang="tr">Bebek kelebek ve hayvan arkadaşları birlikte yaşadıkları eğlenceli günleri anıyorlar, örneğin kumsala gittikleri günü, birlikte sihir numaraları yaptıkları veya bir müzik grubunda çaldıkları zamanları! Karşılaştıkları problemleri çözüyorlar, çünkü en önemli şeyin arkadaş kalmak olduğunu biliyorlar!</desc>
+  </programme>
+  <programme start="20270104231900 +0300" stop="20270104232400 +0300" channel="BABY">
+    <title lang="tr">Küvet Hayvancıkları</title>
+    <desc lang="tr">Yeni favori banyo oyuncaklarınız Ellie, Kurbağacık &amp; Ördekçik ile suları sıçratın, sıçratın ve banyo zamanı macerasına hazır olun! Yüzerken onlara katılın, uçuşan baloncuklarla oynayın ve eğlenceli banyoda sabun ve şampuan şişeleriyle yeni oyunlar icat edin!</desc>
+  </programme>
+  <programme start="20270104232400 +0300" stop="20270104233000 +0300" channel="BABY">
+    <title lang="tr">Küvet Hayvancıkları</title>
+    <desc lang="tr">Yeni favori banyo oyuncaklarınız Ellie, Kurbağacık &amp; Ördekçik ile suları sıçratın, sıçratın ve banyo zamanı macerasına hazır olun! Yüzerken onlara katılın, uçuşan baloncuklarla oynayın ve eğlenceli banyoda sabun ve şampuan şişeleriyle yeni oyunlar icat edin!</desc>
+  </programme>
+  <programme start="20270104233000 +0300" stop="20270104233500 +0300" channel="BABY">
+    <title lang="tr">Küvet Hayvancıkları</title>
+    <desc lang="tr">Ducky, Ellie ve Froggy banyo yapmak istiyor ama küvetin içi boş! Bulut, yağmurla doldurmak için gelir ama su akar gider! Gel ve suyu küvette tutmak için tıpayı bulmaya yardım et!</desc>
+  </programme>
+  <programme start="20270104233500 +0300" stop="20270104234000 +0300" channel="BABY">
+    <title lang="tr">Bak Ne Buldum</title>
+    <desc lang="tr">Küçük bir çocuk bir odaya girer ve evdeki bir nesneyi keşfeder. Hikaye hem odanın içinde, hem de her nesnenin şaşırtıcı ve eğlenceli bir şeye dönüştüğü oğlan çocuğunun hayal gücünde gerçekleşiyor. Örneğin bir ayakkabı arabaya, bir kağıt parçası bir uçağa dönüşüyor! Bu seri bize bir çocuğun hayal gücü de işin içine girdiğinde, basit şeylerle etkileşime girmenin gündelik nesneleri aklımızın alamayacağı şeylere dönüştürebileceğini gösteriyor!</desc>
+  </programme>
+  <programme start="20270104234000 +0300" stop="20270104234500 +0300" channel="BABY">
+    <title lang="tr">Bak Ne Buldum</title>
+    <desc lang="tr">Küçük bir çocuk bir odaya girer ve evdeki bir nesneyi keşfeder. Hikaye hem odanın içinde, hem de her nesnenin şaşırtıcı ve eğlenceli bir şeye dönüştüğü oğlan çocuğunun hayal gücünde gerçekleşiyor. Örneğin bir ayakkabı arabaya, bir kağıt parçası bir uçağa dönüşüyor! Bu seri bize bir çocuğun hayal gücü de işin içine girdiğinde, basit şeylerle etkileşime girmenin gündelik nesneleri aklımızın alamayacağı şeylere dönüştürebileceğini gösteriyor!</desc>
+  </programme>
+  <programme start="20270104234500 +0300" stop="20270104235000 +0300" channel="BABY">
+    <title lang="tr">Bak Ne Buldum</title>
+    <desc lang="tr">Küçük bir çocuk bir odaya girer ve evdeki bir nesneyi keşfeder. Hikaye hem odanın içinde, hem de her nesnenin şaşırtıcı ve eğlenceli bir şeye dönüştüğü oğlan çocuğunun hayal gücünde gerçekleşiyor. Örneğin bir ayakkabı arabaya, bir kağıt parçası bir uçağa dönüşüyor! Bu seri bize bir çocuğun hayal gücü de işin içine girdiğinde, basit şeylerle etkileşime girmenin gündelik nesneleri aklımızın alamayacağı şeylere dönüştürebileceğini gösteriyor!</desc>
+  </programme>
+  <programme start="20270104235000 +0300" stop="20270104235600 +0300" channel="BABY">
+    <title lang="tr">Sevimliler</title>
+    <desc lang="tr">BabyTV&apos;nin en sevdiği dörtlüsü &quot;Sevimliler&quot;, çocuk dünyasından bir dizi eğlenceli hikaye sunuyor. Bu dörtlü basit ikilemleri keyifli ve iş birlikçi bir şekilde çözme konusunda birbirlerine yardımcı olurken büyüleyici arkadaşlarımıza katılın ve iş birliğini, paylaşımı ve ilgiyi öğrenin.</desc>
+  </programme>
   <programme start="20261229235600 +0300" stop="20261230004200 +0300" channel="AZOOMEE">
     <title lang="tr">Kaptan Pin&apos;le Uzay Yolculuğu</title>
     <desc lang="tr">Rosa, Bayan Makrokozmos seçiliyor. Güzellik standartlarına sahip olmayı, ya da evren gibi olup kendini kabullenmeyi seçmek zorunda.</desc>
@@ -21501,35 +23085,35 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <title lang="tr">Karakuyu</title>
     <desc lang="tr">Gizemli olayların, geçmişten gelen sırların ve beklenmedik gelişmelerin iç içe geçtiği sürükleyici bir hikâye.</desc>
   </programme>
-  <programme start="20261231231500 +0300" stop="20270101011500 +0300" channel="KANALD">
+  <programme start="20261231231500 +0300" stop="20261231234500 +0300" channel="KANALD">
     <title lang="tr">Milli Piyango</title>
     <desc lang="tr">Şanslı numaralar canlı yayında belirleniyor. Büyük ikramiyenin sahibini aradığı Şans Topu çekilişi ekranlara geliyor.</desc>
   </programme>
-  <programme start="20270101011500 +0300" stop="20270101030000 +0300" channel="KANALD">
-    <title lang="tr">Karanlık Sular</title>
-    <desc lang="tr">Issız bir koyda sörf yapan genç kadın, aç bir köpek balığıyla karşı karşıya kalır. Hayatta kalmak için zamana karşı yarışır.</desc>
+  <programme start="20261231234500 +0300" stop="20270101023000 +0300" channel="KANALD">
+    <title lang="tr">Daha 17</title>
+    <desc lang="tr">17 yaşındaki bir grup gencin lise yıllarında yaşadığı dostluklar, ilk aşklar ve hayal kırıklıkları etrafında şekillenen bir dizi.</desc>
   </programme>
-  <programme start="20270101030000 +0300" stop="20270101050000 +0300" channel="KANALD">
+  <programme start="20270101023000 +0300" stop="20270101043000 +0300" channel="KANALD">
     <title lang="tr">Gelinim Mutfakta</title>
     <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
   </programme>
-  <programme start="20270101050000 +0300" stop="20270101070000 +0300" channel="KANALD">
+  <programme start="20270101043000 +0300" stop="20270101070000 +0300" channel="KANALD">
     <title lang="tr">Üç Kız Kardeş</title>
     <desc lang="tr">Satış rekorları kıran romandan uyarlanan dizi, üç kız kardeşin hayat mücadelesini, aile bağlarını ve sırlarla dolu geçmişlerini etkileyici bir dille anlatıyor.</desc>
   </programme>
   <programme start="20270101070000 +0300" stop="20270101090000 +0300" channel="KANALD">
-    <title lang="tr">Öyle Bir Geçer Zaman Ki</title>
-    <desc lang="tr">Aile bağları ve yaşam mücadelelerini ekrana taşıyan film, Ayça Bingöl&apos;ın güçlü performansıyla izleyiciye duygusal bir yolculuk sunuyor.</desc>
+    <title lang="tr">Küçük Ağa</title>
+    <desc lang="tr">Boşanma kararı alan anne ve babasını yeniden bir araya getirmeye çalışan 6 yaşındaki Mehmet Can&apos;ın hikâyesini konu alıyor.</desc>
   </programme>
   <programme start="20270101090000 +0300" stop="20270101110000 +0300" channel="KANALD">
     <title lang="tr">Neler Oluyor Hayatta?</title>
     <desc lang="tr">Kanal D&apos;nin sevilen sabah programı &quot;Neler Oluyor Hayatta&quot; hafta içi her gün canlı yayınla ekrana gelmeye devam ediyor.</desc>
   </programme>
-  <programme start="20270101110000 +0300" stop="20270101140000 +0300" channel="KANALD">
+  <programme start="20270101110000 +0300" stop="20270101134500 +0300" channel="KANALD">
     <title lang="tr">Yaprak Dökümü</title>
     <desc lang="tr">Yaprak Dökümü Ali Rıza Bey ve ailesinin İstanbul&apos;a taşınmasıyla başlayan, ahlaki değerlerin zamanla sınandığı dramatik bir aile hikayesini konu alır.</desc>
   </programme>
-  <programme start="20270101140000 +0300" stop="20270101164500 +0300" channel="KANALD">
+  <programme start="20270101134500 +0300" stop="20270101164500 +0300" channel="KANALD">
     <title lang="tr">Gelinim Mutfakta</title>
     <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
   </programme>
@@ -21541,19 +23125,23 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <title lang="tr">Kanal D Ana Haber</title>
     <desc lang="tr">Günün öne çıkan gelişmeleri Türkiye ve dünyanın gündemiyle Kanal D Ana Haberde izleyiciyle buluşuyor. Siyaset ekonomi ve toplumdan önemli başlıklar ekrana taşınıyor.</desc>
   </programme>
-  <programme start="20270101200000 +0300" stop="20270102001500 +0300" channel="KANALD">
-    <title lang="tr">Arka Sokaklar</title>
-    <desc lang="tr">Arka Sokaklar İstanbul emniyetinde görev yapan bir polis ekibinin suçla mücadelesini anlatan bir dizidir.</desc>
+  <programme start="20270101200000 +0300" stop="20270101231500 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
-  <programme start="20270102001500 +0300" stop="20270102023000 +0300" channel="KANALD">
-    <title lang="tr">Güller Ve Günahlar</title>
-    <desc lang="tr">Güller ve Günahlar, tutkulu aşklar, karanlık sırlar ve ihanetler etrafında örülen bir aile ve toplumsal dramı izleyiciyle buluşturan duygusal bir Türk dizisidir.</desc>
+  <programme start="20270101231500 +0300" stop="20270102013000 +0300" channel="KANALD">
+    <title lang="tr">Karakuyu</title>
+    <desc lang="tr">Gizemli olayların, geçmişten gelen sırların ve beklenmedik gelişmelerin iç içe geçtiği sürükleyici bir hikâye.</desc>
   </programme>
-  <programme start="20270102023000 +0300" stop="20270102043000 +0300" channel="KANALD">
-    <title lang="tr">Siyah Beyaz Aşk</title>
-    <desc lang="tr">Zıt karakterlere sahip iki kişinin kesişen hayatları üzerinden gelişen dramatik bir aşk hikâyesi anlatılır.</desc>
+  <programme start="20270102013000 +0300" stop="20270102033000 +0300" channel="KANALD">
+    <title lang="tr">Uzaylı İstilası</title>
+    <desc lang="tr">Program açıklaması bulunmuyor.</desc>
   </programme>
-  <programme start="20270102043000 +0300" stop="20270102070000 +0300" channel="KANALD">
+  <programme start="20270102033000 +0300" stop="20270102053000 +0300" channel="KANALD">
+    <title lang="tr">Gelinim Mutfakta</title>
+    <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
+  </programme>
+  <programme start="20270102053000 +0300" stop="20270102070000 +0300" channel="KANALD">
     <title lang="tr">Üç Kız Kardeş</title>
     <desc lang="tr">Satış rekorları kıran romandan uyarlanan dizi, üç kız kardeşin hayat mücadelesini, aile bağlarını ve sırlarla dolu geçmişlerini etkileyici bir dille anlatıyor.</desc>
   </programme>
@@ -21573,11 +23161,11 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <title lang="tr">Arda&apos;nın Mutfağı</title>
     <desc lang="tr">Arda&apos;nın Mutfağı, ünlü şef Arda Türkmen&apos;in lezzetli tariflerini, pratik yemek önerilerini ve mutfak sırlarını izleyiciye sunduğu keyifli bir programdır.</desc>
   </programme>
-  <programme start="20270102140000 +0300" stop="20270102160000 +0300" channel="KANALD">
-    <title lang="tr">Uzak Şehir</title>
-    <desc lang="tr">Uzak Şehir, geçmişlerinden kaçmaya çalışan insanların yeni bir şehirde tutunma mücadelesini konu alıyor. Aşk, sırlar ve yüzleşmeler iç içe geçiyor.</desc>
+  <programme start="20270102140000 +0300" stop="20270102163000 +0300" channel="KANALD">
+    <title lang="tr">Susuz Yaz</title>
+    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
   </programme>
-  <programme start="20270102160000 +0300" stop="20270102190000 +0300" channel="KANALD">
+  <programme start="20270102163000 +0300" stop="20270102190000 +0300" channel="KANALD">
     <title lang="tr">Karakuyu</title>
     <desc lang="tr">Gizemli olayların, geçmişten gelen sırların ve beklenmedik gelişmelerin iç içe geçtiği sürükleyici bir hikâye.</desc>
   </programme>
@@ -21585,15 +23173,19 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <title lang="tr">Kanal D Haber Hafta Sonu</title>
     <desc lang="tr">Hafta sonu gündemindeki son dakika haberleri, ekonomi, siyaset ve yerel gelişmeler, deneyimli muhabirler eşliğinde hızlı ve güvenilir şekilde izleyiciye ulaştırılıyor.</desc>
   </programme>
-  <programme start="20270102200000 +0300" stop="20270103001500 +0300" channel="KANALD">
+  <programme start="20270102200000 +0300" stop="20270102231500 +0300" channel="KANALD">
     <title lang="tr">Güller Ve Günahlar</title>
     <desc lang="tr">Güller ve Günahlar, tutkulu aşklar, karanlık sırlar ve ihanetler etrafında örülen bir aile ve toplumsal dramı izleyiciyle buluşturan duygusal bir Türk dizisidir.</desc>
   </programme>
-  <programme start="20270103001500 +0300" stop="20270103024500 +0300" channel="KANALD">
-    <title lang="tr">Uzak Şehir</title>
-    <desc lang="tr">Uzak Şehir, geçmişlerinden kaçmaya çalışan insanların yeni bir şehirde tutunma mücadelesini konu alıyor. Aşk, sırlar ve yüzleşmeler iç içe geçiyor.</desc>
+  <programme start="20270102231500 +0300" stop="20270103010000 +0300" channel="KANALD">
+    <title lang="tr">Venom: Zehirli Öfke 2</title>
+    <desc lang="tr">Eddie Brock, Venom&apos;la birlikte yaşarken gazeteciliğe dönmek ister. Ancak seri katil Cletus Kasady ile yaptığı röportaj, onu yeni bir tehdidin içine sürükler.</desc>
   </programme>
-  <programme start="20270103024500 +0300" stop="20270103034500 +0300" channel="KANALD">
+  <programme start="20270103010000 +0300" stop="20270103023000 +0300" channel="KANALD">
+    <title lang="tr">Venom: Zehirli Öfke 2</title>
+    <desc lang="tr">Eddie Brock, Venom&apos;la birlikte yaşarken gazeteciliğe dönmek ister. Ancak seri katil Cletus Kasady ile yaptığı röportaj, onu yeni bir tehdidin içine sürükler.</desc>
+  </programme>
+  <programme start="20270103023000 +0300" stop="20270103034500 +0300" channel="KANALD">
     <title lang="tr">Müzik Arası</title>
     <desc lang="tr">Müzik programı, farklı müzik dünyalarına açılan keyifli bir pencere sunar; Müzik Arası ve yeni şarkılarla gününüz daha iyi başlar.</desc>
   </programme>
@@ -21626,28 +23218,52 @@ Usta tamirci Fuzz ve sunucu Tim Shaw, sahipleri tarafından oldukça değer veri
     <desc lang="tr">Güller ve Günahlar, tutkulu aşklar, karanlık sırlar ve ihanetler etrafında örülen bir aile ve toplumsal dramı izleyiciyle buluşturan duygusal bir Türk dizisidir.</desc>
   </programme>
   <programme start="20270103163000 +0300" stop="20270103190000 +0300" channel="KANALD">
-    <title lang="tr">Susuz Yaz</title>
-    <desc lang="tr">Kuraklığın gölgesinde su mücadelesi veren insanların hikâyesi, hırs, adalet ve vicdan arasındaki çatışmayı gözler önüne seriyor.</desc>
+    <title lang="tr">Karakuyu</title>
+    <desc lang="tr">Gizemli olayların, geçmişten gelen sırların ve beklenmedik gelişmelerin iç içe geçtiği sürükleyici bir hikâye.</desc>
   </programme>
   <programme start="20270103190000 +0300" stop="20270103200000 +0300" channel="KANALD">
     <title lang="tr">Kanal D Haber Hafta Sonu</title>
     <desc lang="tr">Hafta sonu gündemindeki son dakika haberleri, ekonomi, siyaset ve yerel gelişmeler, deneyimli muhabirler eşliğinde hızlı ve güvenilir şekilde izleyiciye ulaştırılıyor.</desc>
   </programme>
-  <programme start="20270103200000 +0300" stop="20270104001500 +0300" channel="KANALD">
+  <programme start="20270103200000 +0300" stop="20270103231500 +0300" channel="KANALD">
     <title lang="tr">Daha 17</title>
     <desc lang="tr">17 yaşındaki bir grup gencin lise yıllarında yaşadığı dostluklar, ilk aşklar ve hayal kırıklıkları etrafında şekillenen bir dizi.</desc>
   </programme>
-  <programme start="20270104001500 +0300" stop="20270104023000 +0300" channel="KANALD">
-    <title lang="tr">Karakuyu</title>
-    <desc lang="tr">Gizemli olayların, geçmişten gelen sırların ve beklenmedik gelişmelerin iç içe geçtiği sürükleyici bir hikâye.</desc>
+  <programme start="20270103231500 +0300" stop="20270104014500 +0300" channel="KANALD">
+    <title lang="tr">Hızlı Ve Öfkeli 5: Rio Soygunu</title>
+    <desc lang="tr">Büyük bir soygun planı için bir araya gelen ekip, yüksek tempolu kovalamacalar ve zorlu mücadelelerle karşı karşıya kalıyor.</desc>
   </programme>
-  <programme start="20270104023000 +0300" stop="20270104050000 +0300" channel="KANALD">
-    <title lang="tr">Güller Ve Günahlar</title>
-    <desc lang="tr">Güller ve Günahlar, tutkulu aşklar, karanlık sırlar ve ihanetler etrafında örülen bir aile ve toplumsal dramı izleyiciyle buluşturan duygusal bir Türk dizisidir.</desc>
+  <programme start="20270104014500 +0300" stop="20270104034500 +0300" channel="KANALD">
+    <title lang="tr">Hızlı Ve Öfkeli 5: Rio Soygunu</title>
+    <desc lang="tr">Büyük bir soygun planı için bir araya gelen ekip, yüksek tempolu kovalamacalar ve zorlu mücadelelerle karşı karşıya kalıyor.</desc>
   </programme>
-  <programme start="20270104050000 +0300" stop="20270104070000 +0300" channel="KANALD">
+  <programme start="20270104034500 +0300" stop="20270104070000 +0300" channel="KANALD">
     <title lang="tr">Üç Kız Kardeş</title>
     <desc lang="tr">Satış rekorları kıran romandan uyarlanan dizi, üç kız kardeşin hayat mücadelesini, aile bağlarını ve sırlarla dolu geçmişlerini etkileyici bir dille anlatıyor.</desc>
+  </programme>
+  <programme start="20270104070000 +0300" stop="20270104090000 +0300" channel="KANALD">
+    <title lang="tr">Küçük Ağa</title>
+    <desc lang="tr">Boşanma kararı alan anne ve babasını yeniden bir araya getirmeye çalışan 6 yaşındaki Mehmet Can&apos;ın hikâyesini konu alıyor.</desc>
+  </programme>
+  <programme start="20270104090000 +0300" stop="20270104110000 +0300" channel="KANALD">
+    <title lang="tr">Neler Oluyor Hayatta?</title>
+    <desc lang="tr">Kanal D&apos;nin sevilen sabah programı &quot;Neler Oluyor Hayatta&quot; hafta içi her gün canlı yayınla ekrana gelmeye devam ediyor.</desc>
+  </programme>
+  <programme start="20270104110000 +0300" stop="20270104134500 +0300" channel="KANALD">
+    <title lang="tr">Yaprak Dökümü</title>
+    <desc lang="tr">Yaprak Dökümü Ali Rıza Bey ve ailesinin İstanbul&apos;a taşınmasıyla başlayan, ahlaki değerlerin zamanla sınandığı dramatik bir aile hikayesini konu alır.</desc>
+  </programme>
+  <programme start="20270104134500 +0300" stop="20270104164500 +0300" channel="KANALD">
+    <title lang="tr">Gelinim Mutfakta</title>
+    <desc lang="tr">Gelinlerin mutfakta hazırladığı yemeklerin kayınvalideler tarafından puanlandığı eğlenceli ve rekabet dolu bir yarışmayı ekrana taşıyor.</desc>
+  </programme>
+  <programme start="20270104164500 +0300" stop="20270104190000 +0300" channel="KANALD">
+    <title lang="tr">Daha 17</title>
+    <desc lang="tr">17 yaşındaki bir grup gencin lise yıllarında yaşadığı dostluklar, ilk aşklar ve hayal kırıklıkları etrafında şekillenen bir dizi.</desc>
+  </programme>
+  <programme start="20270104190000 +0300" stop="20270104200000 +0300" channel="KANALD">
+    <title lang="tr">Kanal D Ana Haber</title>
+    <desc lang="tr">Günün öne çıkan gelişmeleri Türkiye ve dünyanın gündemiyle Kanal D Ana Haberde izleyiciyle buluşuyor. Siyaset ekonomi ve toplumdan önemli başlıklar ekrana taşınıyor.</desc>
   </programme>
   <programme start="20261229231000 +0300" stop="20261230000000 +0300" channel="FX">
     <title lang="tr">High Potential</title>
